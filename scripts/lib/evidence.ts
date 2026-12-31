@@ -2,6 +2,7 @@
 // citations come from the employers' own sites, jobs still open first, then closed ones as a reference.
 
 import { isEmployerPosting, jobUrl, type JobRow } from "./db.ts";
+import { roadmapCertifications, type CertificationMatcher } from "./certifications.ts";
 import { htmlToLines } from "./html.ts";
 import { findQuote, termPattern, type TermPattern } from "./quote.ts";
 import type { Taxonomy } from "./taxonomy.ts";
@@ -267,6 +268,7 @@ export function roadmapEvidence(
   abroadCollectedAt?: string,
   /** The days the jobs really cover, see coveredDays. */
   windowDays: number = DEMAND_WINDOW_DAYS,
+  certifications?: CertificationMatcher[],
 ): RoadmapEvidence {
   const texts = new JobTextCache();
   const jobsBySeniority = emptyBands();
@@ -299,6 +301,7 @@ export function roadmapEvidence(
     jobs_by_seniority: jobsBySeniority,
     ranked_levels: levels,
     jobs_by_role: jobsByRole,
+    ...(certifications ? { certifications: roadmapCertifications(jobs, certifications) } : {}),
     topics,
   };
 }

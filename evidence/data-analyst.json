@@ -27,6 +27,301 @@
     "BI Analyst / BI Developer": 81,
     "Product Analyst": 52
   },
+  "certifications": {
+    "jobs": 476,
+    "jobs_any": 26,
+    "rare": true,
+    "professional": [
+      {
+        "id": "cfa",
+        "jobs": 14,
+        "jobs_plus": 13,
+        "companies": 13,
+        "citations": [
+          {
+            "job_id": 4128316,
+            "company_slug": "vietcap",
+            "company_name": "Vietcap Securities",
+            "external_id": "research-junior-analyst-energy-utilities-sector",
+            "title": "RESEARCH JUNIOR/ ANALYST – ENERGY & UTILITIES SECTOR",
+            "url": "https://techjobs.vn/companies/vietcap/jobs/research-junior-analyst-energy-utilities-sector",
+            "apply_url": "https://www.vietcap.com.vn/co-hoi-nghe-nghiep/research-junior-analyst-energy-utilities-sector",
+            "kind": "nice",
+            "seniority": "junior",
+            "seen_at": "2026-12-22",
+            "quote": "MBA or CFA qualifications desirable."
+          },
+          {
+            "job_id": 4097857,
+            "company_slug": "hd-securities",
+            "company_name": "HD Securities (HDS)",
+            "external_id": "35ac2577",
+            "title": "Senior Equity Research Analyst | Financials & Consumer",
+            "url": "https://techjobs.vn/companies/hd-securities/jobs/35ac2577",
+            "apply_url": "https://tuyendung.hdbs.vn/viec-lam/senior-equity-research-analyst-financials-consumer.35ac2577.html",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-10",
+            "quote": "Sở hữu các chứng chỉ chuyên môn như CFA, ACCA/CPA hoặc Chứng chỉ hành nghề Chứng khoán là một lợi thế."
+          },
+          {
+            "job_id": 1214860,
+            "company_slug": "vndirect",
+            "company_name": "VNDIRECT",
+            "external_id": "35abcf71",
+            "title": "Chuyên Viên/ CVCC Phân Tích Dữ Liệu (Data Analyst)",
+            "url": "https://techjobs.vn/companies/vndirect/jobs/35abcf71",
+            "apply_url": "https://vndirectcareers.com/viec-lam/chuyen-vien-cvcc-phan-tich-du-lieu-data-analyst.35abcf71.html",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-08-17",
+            "quote": "Tốt nghiệp đại học chuyên ngành quản trị kinh tế, công nghệ thông tin, tài chính ngân hàng, có các chứng chỉ quốc tế như CFA, CAAC là 1 lợi thế."
+          }
+        ]
+      },
+      {
+        "id": "acca",
+        "jobs": 8,
+        "jobs_plus": 6,
+        "companies": 6,
+        "citations": [
+          {
+            "job_id": 4097857,
+            "company_slug": "hd-securities",
+            "company_name": "HD Securities (HDS)",
+            "external_id": "35ac2577",
+            "title": "Senior Equity Research Analyst | Financials & Consumer",
+            "url": "https://techjobs.vn/companies/hd-securities/jobs/35ac2577",
+            "apply_url": "https://tuyendung.hdbs.vn/viec-lam/senior-equity-research-analyst-financials-consumer.35ac2577.html",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-10",
+            "quote": "Sở hữu các chứng chỉ chuyên môn như CFA, ACCA/CPA hoặc Chứng chỉ hành nghề Chứng khoán là một lợi thế."
+          },
+          {
+            "job_id": 952313,
+            "company_slug": "ey",
+            "company_name": "EY",
+            "external_id": "1396548133",
+            "title": "Manager - Valuation, Modeling and Economics (VME) - Hanoi Office",
+            "url": "https://techjobs.vn/companies/ey/jobs/1396548133",
+            "apply_url": "https://careers.ey.com/ey/job/Ha-Noi-Manager-Valuation%2C-Modeling-and-Economics-%28VME%29-Hanoi-Office/1396548133/",
+            "kind": "must",
+            "seniority": "lead_plus",
+            "seen_at": "2026-08-13",
+            "quote": "CPA or ACCA or CFA",
+            "closed": true
+          },
+          {
+            "job_id": 71892,
+            "company_slug": "techcombank",
+            "company_name": "Techcombank",
+            "external_id": "58426744",
+            "title": "Expert, IT Administration (40001107) (TP. Ha Noi, VN)",
+            "url": "https://techjobs.vn/companies/techcombank/jobs/58426744",
+            "apply_url": "https://www.techcombankjobs.com/job/TP_-Ha-Noi-Expert%2C-IT-Administration-%2840001107%29/58426744/",
+            "kind": "nice",
+            "seniority": "unknown",
+            "seen_at": "2026-08-01",
+            "quote": "Professional qualification such as ACCA, CPA, CFA, CMA or MBA is an advantage, not mandatory.",
+            "closed": true
+          }
+        ]
+      },
+      {
+        "id": "frm",
+        "jobs": 6,
+        "jobs_plus": 6,
+        "companies": 5,
+        "citations": [
+          {
+            "job_id": 4055145,
+            "company_slug": "vpbank",
+            "company_name": "VPBank",
+            "external_id": "1370760566",
+            "title": "CG/CVCC Quản trị rủi ro tích hợp (Capital Governance) - Hà Nội - TA205 (Hà Nội, VN)",
+            "url": "https://techjobs.vn/companies/vpbank/jobs/1370760566",
+            "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-CGCVCC-Qu%E1%BA%A3n-tr%E1%BB%8B-r%E1%BB%A7i-ro-t%C3%ADch-h%E1%BB%A3p-%28Capital-Governance%29-H%C3%A0-N%E1%BB%99i-TA205/1370760566/",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-11-23",
+            "quote": "Tốt nghiệp đại học các chuyên ngành về Tài chính ngân hàng, Toán Tài chính, Tài chính doanh nghiệp, Hệ thống thông tin quản lý, Kinh tế đối ngoại… và các chuyên ngành liên quan FRM là một lợi thế"
+          },
+          {
+            "job_id": 3932846,
+            "company_slug": "vietcombank",
+            "company_name": "Vietcombank",
+            "external_id": "60444244",
+            "title": "[QUANT]_Chuyên viên phân tích định lượng - Nhóm Phân tích rủi ro tín dụng",
+            "url": "https://techjobs.vn/companies/vietcombank/jobs/60444244",
+            "apply_url": "https://tuyendung.vietcombank.com.vn/job/H%C3%A0-N%E1%BB%99i-QUANT_Chuy%C3%AAn-vi%C3%AAn-ph%C3%A2n-t%C3%ADch-%C4%91%E1%BB%8Bnh-l%C6%B0%E1%BB%A3ng-Nh%C3%B3m-Ph%C3%A2n-t%C3%ADch-r%E1%BB%A7i-ro-t%C3%ADn-d%E1%BB%A5ng/60444244/",
+            "kind": "nice",
+            "seniority": "junior",
+            "seen_at": "2026-10-07",
+            "quote": "Có chứng chỉ chuyên môn quốc tế (FRM, PRM, CQF, CFA,…)",
+            "closed": true
+          },
+          {
+            "job_id": 2471804,
+            "company_slug": "abbank",
+            "company_name": "ABBank",
+            "external_id": "11658",
+            "title": "Khối nguồn vốn - CVCC Phát triển sản phẩm cấu trúc & mô hình tài chính",
+            "url": "https://techjobs.vn/companies/abbank/jobs/11658",
+            "apply_url": "https://abbank.talent.vn/job/khoi-nguon-von-cvcc-phat-trien-san-pham-cau-truc-mo-hinh-tai-chinh-11658",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-09-09",
+            "quote": "Có chứng chỉ CFA, FRM hoặc các chứng chỉ chuyên môn liên quan là một lợi thế.",
+            "closed": true
+          }
+        ]
+      },
+      {
+        "id": "power-bi",
+        "jobs": 5,
+        "jobs_plus": 2,
+        "companies": 4,
+        "citations": [
+          {
+            "job_id": 4137105,
+            "company_slug": "amaris",
+            "company_name": "Amaris Consulting",
+            "external_id": "46160",
+            "title": "Business Intelligence Analyst Consultant | Microsoft Fabric | On-site",
+            "url": "https://techjobs.vn/companies/amaris/jobs/46160",
+            "apply_url": "https://careers.amaris.com/jobs/46160",
+            "kind": "nice",
+            "seniority": "unknown",
+            "seen_at": "2026-12-25",
+            "quote": "PL-300 or DP-600 certification."
+          },
+          {
+            "job_id": 4038469,
+            "company_slug": "smartosc",
+            "company_name": "SmartOSC",
+            "external_id": "33332",
+            "title": "Data Analyst (Power BI)",
+            "url": "https://techjobs.vn/companies/smartosc/jobs/33332",
+            "apply_url": "https://careers.smartosc.com/job/data-analyst-power-bi/",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-11-17",
+            "quote": "Microsoft PL-300 (Power BI Data Analyst) certification."
+          },
+          {
+            "job_id": 3960263,
+            "company_slug": "hitachi-vantara-vn",
+            "company_name": "Hitachi Vantara Vietnam",
+            "external_id": "R0148414",
+            "title": "Data Analyst",
+            "url": "https://techjobs.vn/companies/hitachi-vantara-vn/jobs/R0148414",
+            "apply_url": "https://careers.hitachi.com/jobs/data-analyst/job/R0148414",
+            "kind": "must",
+            "seniority": "mid",
+            "seen_at": "2026-10-16",
+            "quote": "Current and valid Microsoft Certified: Power BI Data Analyst Associate (PL-300) certification."
+          }
+        ]
+      }
+    ],
+    "language": [
+      {
+        "id": "ielts",
+        "jobs": 21,
+        "jobs_plus": 4,
+        "companies": 11,
+        "citations": [
+          {
+            "job_id": 4133431,
+            "company_slug": "everlastify-co-ltd",
+            "company_name": "Everlastify Co Ltd",
+            "external_id": "product-research-executive",
+            "title": "Product Research Executive",
+            "url": "https://techjobs.vn/companies/everlastify-co-ltd/jobs/product-research-executive",
+            "apply_url": "https://everlastify.com/en/blog/tuyen-dung/product-research-executive/",
+            "kind": "must",
+            "seniority": "intern_fresher",
+            "seen_at": "2026-12-24",
+            "quote": "Good English reading comprehension; preference for candidates with IELTS, TOEIC or similar certificates."
+          },
+          {
+            "job_id": 4132351,
+            "company_slug": "rmit",
+            "company_name": "RMIT University",
+            "external_id": "JR52799",
+            "title": "Project Support - Data Coordinator (6 months & Third-Party Contract)",
+            "url": "https://techjobs.vn/companies/rmit/jobs/JR52799",
+            "apply_url": "https://rmit.wd3.myworkdayjobs.com/en-US/RMIT_Careers/job/Ho-Chi-Minh-City/Project-Support--Data-Coordinator--6-months---Third-Party-Contract-_JR52799",
+            "kind": "must",
+            "seniority": "junior",
+            "seen_at": "2026-12-23",
+            "quote": "For this role, the minimum requirement is IELTS (General) with a score of at least 6.0 (or equivalent, as outlined in the Recruitment, Selection and Onboarding Guidelines)."
+          },
+          {
+            "job_id": 4011000,
+            "company_slug": "viettel",
+            "company_name": "Viettel Group",
+            "external_id": "44482",
+            "title": "Chuyên viên Phân tích dữ liệu Phòng Di động",
+            "url": "https://techjobs.vn/companies/viettel/jobs/44482",
+            "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/44482",
+            "kind": "must",
+            "seniority": "senior",
+            "seen_at": "2026-11-06",
+            "quote": "Ngoại ngữ: Tiếng Anh IELTS từ 7.5 trở lên hoặc tương đương."
+          }
+        ]
+      },
+      {
+        "id": "toeic",
+        "jobs": 9,
+        "jobs_plus": 1,
+        "companies": 6,
+        "citations": [
+          {
+            "job_id": 4133431,
+            "company_slug": "everlastify-co-ltd",
+            "company_name": "Everlastify Co Ltd",
+            "external_id": "product-research-executive",
+            "title": "Product Research Executive",
+            "url": "https://techjobs.vn/companies/everlastify-co-ltd/jobs/product-research-executive",
+            "apply_url": "https://everlastify.com/en/blog/tuyen-dung/product-research-executive/",
+            "kind": "must",
+            "seniority": "intern_fresher",
+            "seen_at": "2026-12-24",
+            "quote": "Good English reading comprehension; preference for candidates with IELTS, TOEIC or similar certificates."
+          },
+          {
+            "job_id": 4049327,
+            "company_slug": "tma-solutions",
+            "company_name": "Tma Solutions",
+            "external_id": "1077",
+            "title": "Power BI Senior Developer",
+            "url": "https://techjobs.vn/companies/tma-solutions/jobs/1077",
+            "apply_url": "https://www.tma.vn/tuyen-dung/chi-tiet/power-bi-senior-developer-1077",
+            "kind": "must",
+            "seniority": "senior",
+            "seen_at": "2026-09-28",
+            "quote": "TOEIC score of 650 or higher, with good English communication skills"
+          },
+          {
+            "job_id": 1510739,
+            "company_slug": "tpbank",
+            "company_name": "TPBank - Ngân hàng TMCP Tiên Phong",
+            "external_id": "01000000-942a-aad3-b416-08de7fe2cf84",
+            "title": "[Hội sở] CV/CVC/CVCC Phân tích dữ liệu  -  Khối Ngân hàng Cá nhân",
+            "url": "https://techjobs.vn/companies/tpbank/jobs/01000000-942a-aad3-b416-08de7fe2cf84",
+            "apply_url": "https://tuyendung.tpb.vn/vi/jobs/Rlda4R",
+            "kind": "must",
+            "seniority": "junior",
+            "seen_at": "2026-08-23",
+            "quote": "500 điểm TOEIC đối với Chuyên viên, 550 điểm TOEIC đối với Chuyên viên chính, 600 điểm TOEIC đối với Chuyên viên cao cấp"
+          }
+        ]
+      }
+    ]
+  },
   "topics": {
     "excel": {
       "skills": [

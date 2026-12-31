@@ -1,0 +1,686 @@
+{
+  "certifications": [
+    {
+      "id": "pmp",
+      "name": "PMP",
+      "issuer": "PMI",
+      "url": "https://www.pmi.org/certifications/project-management-pmp",
+      "kind": "professional",
+      "terms": [
+        "PMP"
+      ]
+    },
+    {
+      "id": "capm",
+      "name": "CAPM",
+      "issuer": "PMI",
+      "url": "https://www.pmi.org/certifications/certified-associate-capm",
+      "kind": "professional",
+      "terms": [
+        "CAPM"
+      ]
+    },
+    {
+      "id": "pmi-acp",
+      "name": "PMI-ACP",
+      "issuer": "PMI",
+      "url": "https://www.pmi.org/certifications/agile-acp",
+      "kind": "professional",
+      "terms": [
+        "PMI-ACP",
+        "PMI ACP"
+      ]
+    },
+    {
+      "id": "pmi-pba",
+      "name": "PMI-PBA",
+      "issuer": "PMI",
+      "url": "https://www.pmi.org/certifications/business-analysis-pba",
+      "kind": "professional",
+      "terms": [
+        "PMI-PBA",
+        "PMI PBA"
+      ]
+    },
+    {
+      "id": "prince2",
+      "name": "PRINCE2",
+      "issuer": "PeopleCert",
+      "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2",
+      "kind": "professional",
+      "terms": [
+        "PRINCE2",
+        "Prince2"
+      ],
+      "needs_word": true
+    },
+    {
+      "id": "psm",
+      "name": "PSM (Professional Scrum Master)",
+      "issuer": "Scrum.org",
+      "url": "https://www.scrum.org/assessments/professional-scrum-master-i-certification",
+      "kind": "professional",
+      "terms": [
+        "PSM",
+        "PSM I",
+        "PSM1",
+        "Professional Scrum Master"
+      ]
+    },
+    {
+      "id": "csm",
+      "name": "CSM (Certified ScrumMaster)",
+      "issuer": "Scrum Alliance",
+      "url": "https://www.scrumalliance.org/get-certified/scrum-master-track/certified-scrummaster",
+      "kind": "professional",
+      "terms": [
+        "CSM",
+        "Certified ScrumMaster",
+        "Certified Scrum Master"
+      ],
+      "needs_word": true
+    },
+    {
+      "id": "pspo",
+      "name": "PSPO (Professional Scrum Product Owner)",
+      "issuer": "Scrum.org",
+      "url": "https://www.scrum.org/assessments/professional-scrum-product-owner-i-certification",
+      "kind": "professional",
+      "terms": [
+        "PSPO",
+        "Professional Scrum Product Owner"
+      ]
+    },
+    {
+      "id": "cspo",
+      "name": "CSPO (Certified Scrum Product Owner)",
+      "issuer": "Scrum Alliance",
+      "url": "https://www.scrumalliance.org/get-certified/product-owner-track/certified-scrum-product-owner",
+      "kind": "professional",
+      "terms": [
+        "CSPO",
+        "Certified Scrum Product Owner"
+      ]
+    },
+    {
+      "id": "safe",
+      "name": "SAFe",
+      "issuer": "Scaled Agile",
+      "url": "https://training.scaledagile.com/",
+      "kind": "professional",
+      "terms": [
+        "SAFe"
+      ],
+      "needs_word": true
+    },
+    {
+      "id": "cbap",
+      "name": "CBAP",
+      "issuer": "IIBA",
+      "url": "https://www.iiba.org/business-analysis-certifications/cbap/",
+      "kind": "professional",
+      "terms": [
+        "CBAP"
+      ]
+    },
+    {
+      "id": "ccba",
+      "name": "CCBA",
+      "issuer": "IIBA",
+      "url": "https://www.iiba.org/business-analysis-certifications/ccba/",
+      "kind": "professional",
+      "terms": [
+        "CCBA"
+      ]
+    },
+    {
+      "id": "ecba",
+      "name": "ECBA",
+      "issuer": "IIBA",
+      "url": "https://www.iiba.org/business-analysis-certifications/ecba/",
+      "kind": "professional",
+      "terms": [
+        "ECBA"
+      ]
+    },
+    {
+      "id": "six-sigma",
+      "name": "Six Sigma",
+      "issuer": "ASQ",
+      "url": "https://www.asq.org/cert/six-sigma-green-belt",
+      "kind": "professional",
+      "terms": [
+        "Six Sigma",
+        "6 Sigma"
+      ],
+      "needs_word": true
+    },
+    {
+      "id": "istqb",
+      "name": "ISTQB",
+      "issuer": "ISTQB",
+      "url": "https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0/",
+      "kind": "professional",
+      "terms": [
+        "ISTQB",
+        "CTFL"
+      ]
+    },
+    {
+      "id": "togaf",
+      "name": "TOGAF",
+      "issuer": "The Open Group",
+      "url": "https://www.opengroup.org/certifications/togaf-certification-portfolio",
+      "kind": "professional",
+      "terms": [
+        "TOGAF"
+      ],
+      "needs_word": true
+    },
+    {
+      "id": "itil",
+      "name": "ITIL",
+      "issuer": "PeopleCert",
+      "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1",
+      "kind": "professional",
+      "terms": [
+        "ITIL"
+      ],
+      "needs_word": true
+    },
+    {
+      "id": "cobit",
+      "name": "COBIT",
+      "issuer": "ISACA",
+      "url": "https://www.isaca.org/resources/cobit",
+      "kind": "professional",
+      "terms": [
+        "COBIT"
+      ],
+      "needs_word": true
+    },
+    {
+      "id": "cisa",
+      "name": "CISA",
+      "issuer": "ISACA",
+      "url": "https://www.isaca.org/credentialing/cisa",
+      "kind": "professional",
+      "terms": [
+        "CISA"
+      ]
+    },
+    {
+      "id": "cism",
+      "name": "CISM",
+      "issuer": "ISACA",
+      "url": "https://www.isaca.org/credentialing/cism",
+      "kind": "professional",
+      "terms": [
+        "CISM"
+      ]
+    },
+    {
+      "id": "crisc",
+      "name": "CRISC",
+      "issuer": "ISACA",
+      "url": "https://www.isaca.org/credentialing/crisc",
+      "kind": "professional",
+      "terms": [
+        "CRISC"
+      ]
+    },
+    {
+      "id": "cgeit",
+      "name": "CGEIT",
+      "issuer": "ISACA",
+      "url": "https://www.isaca.org/credentialing/cgeit",
+      "kind": "professional",
+      "terms": [
+        "CGEIT"
+      ]
+    },
+    {
+      "id": "iso-27001",
+      "name": "ISO/IEC 27001 Lead Auditor / Lead Implementer",
+      "issuer": "PECB",
+      "url": "https://pecb.com/en/education-and-certification-for-individuals/iso-iec-27001",
+      "kind": "professional",
+      "terms": [
+        "Lead Auditor",
+        "Lead Implementer",
+        "ISO 27001 LA",
+        "ISO 27001 LI"
+      ]
+    },
+    {
+      "id": "frm",
+      "name": "FRM",
+      "issuer": "GARP",
+      "url": "https://www.garp.org/frm",
+      "kind": "professional",
+      "terms": [
+        "FRM"
+      ]
+    },
+    {
+      "id": "cfa",
+      "name": "CFA",
+      "issuer": "CFA Institute",
+      "url": "https://www.cfainstitute.org/programs/cfa-program",
+      "kind": "professional",
+      "terms": [
+        "CFA"
+      ]
+    },
+    {
+      "id": "acca",
+      "name": "ACCA",
+      "issuer": "ACCA",
+      "url": "https://www.accaglobal.com/gb/en/qualifications/glance/acca.html",
+      "kind": "professional",
+      "terms": [
+        "ACCA"
+      ]
+    },
+    {
+      "id": "cissp",
+      "name": "CISSP",
+      "issuer": "ISC2",
+      "url": "https://www.isc2.org/certifications/cissp",
+      "kind": "professional",
+      "terms": [
+        "CISSP"
+      ]
+    },
+    {
+      "id": "ccsp",
+      "name": "CCSP",
+      "issuer": "ISC2",
+      "url": "https://www.isc2.org/certifications/ccsp",
+      "kind": "professional",
+      "terms": [
+        "CCSP"
+      ]
+    },
+    {
+      "id": "ceh",
+      "name": "CEH",
+      "issuer": "EC-Council",
+      "url": "https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh/",
+      "kind": "professional",
+      "terms": [
+        "CEH"
+      ]
+    },
+    {
+      "id": "oscp",
+      "name": "OSCP",
+      "issuer": "OffSec",
+      "url": "https://www.offsec.com/courses/pen-200/",
+      "kind": "professional",
+      "terms": [
+        "OSCP",
+        "OSCP+"
+      ]
+    },
+    {
+      "id": "oswe",
+      "name": "OSWE",
+      "issuer": "OffSec",
+      "url": "https://www.offsec.com/courses/web-300/",
+      "kind": "professional",
+      "terms": [
+        "OSWE"
+      ]
+    },
+    {
+      "id": "osep",
+      "name": "OSEP",
+      "issuer": "OffSec",
+      "url": "https://www.offsec.com/courses/pen-300/",
+      "kind": "professional",
+      "terms": [
+        "OSEP"
+      ]
+    },
+    {
+      "id": "security-plus",
+      "name": "CompTIA Security+",
+      "issuer": "CompTIA",
+      "url": "https://www.comptia.org/en-us/certifications/security/",
+      "kind": "professional",
+      "terms": [
+        "Security+",
+        "CompTIA Security"
+      ]
+    },
+    {
+      "id": "gcih",
+      "name": "GCIH",
+      "issuer": "GIAC",
+      "url": "https://www.giac.org/certifications/certified-incident-handler-gcih/",
+      "kind": "professional",
+      "terms": [
+        "GCIH"
+      ]
+    },
+    {
+      "id": "gpen",
+      "name": "GPEN",
+      "issuer": "GIAC",
+      "url": "https://www.giac.org/certifications/penetration-tester-gpen/",
+      "kind": "professional",
+      "terms": [
+        "GPEN"
+      ]
+    },
+    {
+      "id": "gcia",
+      "name": "GCIA",
+      "issuer": "GIAC",
+      "url": "https://www.giac.org/certifications/certified-intrusion-analyst-gcia/",
+      "kind": "professional",
+      "terms": [
+        "GCIA"
+      ]
+    },
+    {
+      "id": "ccna",
+      "name": "CCNA",
+      "issuer": "Cisco",
+      "url": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html",
+      "kind": "professional",
+      "terms": [
+        "CCNA"
+      ]
+    },
+    {
+      "id": "ccnp",
+      "name": "CCNP",
+      "issuer": "Cisco",
+      "url": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccnp-enterprise/index.html",
+      "kind": "professional",
+      "terms": [
+        "CCNP"
+      ]
+    },
+    {
+      "id": "ccie",
+      "name": "CCIE",
+      "issuer": "Cisco",
+      "url": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccie-enterprise-infrastructure/index.html",
+      "kind": "professional",
+      "terms": [
+        "CCIE"
+      ]
+    },
+    {
+      "id": "juniper",
+      "name": "Juniper JNCIA → JNCIE",
+      "issuer": "Juniper Networks",
+      "url": "https://networking-training.hpe.com/content/user_activity_info.aspx?id=14346",
+      "kind": "professional",
+      "terms": [
+        "JNCIA",
+        "JNCIS",
+        "JNCIP",
+        "JNCIE"
+      ]
+    },
+    {
+      "id": "comptia-a-plus",
+      "name": "CompTIA A+",
+      "issuer": "CompTIA",
+      "url": "https://www.comptia.org/en-us/certifications/a/",
+      "kind": "professional",
+      "terms": [
+        "CompTIA A+"
+      ]
+    },
+    {
+      "id": "network-plus",
+      "name": "CompTIA Network+",
+      "issuer": "CompTIA",
+      "url": "https://www.comptia.org/en-us/certifications/network/",
+      "kind": "professional",
+      "terms": [
+        "Network+",
+        "CompTIA Network"
+      ]
+    },
+    {
+      "id": "rhcsa",
+      "name": "RHCSA",
+      "issuer": "Red Hat",
+      "url": "https://www.redhat.com/en/services/certification/rhcsa",
+      "kind": "professional",
+      "terms": [
+        "RHCSA"
+      ]
+    },
+    {
+      "id": "rhce",
+      "name": "RHCE",
+      "issuer": "Red Hat",
+      "url": "https://www.redhat.com/en/services/certifications",
+      "kind": "professional",
+      "terms": [
+        "RHCE"
+      ]
+    },
+    {
+      "id": "lpic",
+      "name": "LPIC",
+      "issuer": "Linux Professional Institute",
+      "url": "https://www.lpi.org/our-certifications/lpic-1-overview/",
+      "kind": "professional",
+      "terms": [
+        "LPIC",
+        "LPIC-1",
+        "LPIC-2",
+        "LPI"
+      ]
+    },
+    {
+      "id": "vcp",
+      "name": "VMware Certified Professional (VCP)",
+      "issuer": "Broadcom",
+      "url": "https://www.broadcom.com/support/education/vmware/certification",
+      "kind": "professional",
+      "terms": [
+        "VCP",
+        "VCP-DCV"
+      ]
+    },
+    {
+      "id": "mcsa-mcse",
+      "name": "MCSA / MCSE",
+      "issuer": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/posts/mcsa-mcsd-mcse-certifications-retire-with-continued-investment-to-role-based-certifications",
+      "kind": "professional",
+      "terms": [
+        "MCSA",
+        "MCSE"
+      ],
+      "retired": true
+    },
+    {
+      "id": "aws",
+      "name": "AWS Certified",
+      "issuer": "AWS",
+      "url": "https://aws.amazon.com/certification/",
+      "kind": "professional",
+      "terms": [
+        "AWS"
+      ],
+      "needs_word": true
+    },
+    {
+      "id": "azure",
+      "name": "Microsoft Azure",
+      "issuer": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/credentials/browse/?products=azure",
+      "kind": "professional",
+      "terms": [
+        "Azure",
+        "AZ-104",
+        "AZ-204",
+        "AZ-305",
+        "AZ-400",
+        "AZ-500",
+        "AZ-900"
+      ],
+      "needs_word": true
+    },
+    {
+      "id": "google-cloud",
+      "name": "Google Cloud",
+      "issuer": "Google Cloud",
+      "url": "https://cloud.google.com/learn/certification",
+      "kind": "professional",
+      "terms": [
+        "GCP",
+        "Google Cloud"
+      ],
+      "needs_word": true
+    },
+    {
+      "id": "cka",
+      "name": "CKA",
+      "issuer": "CNCF / Linux Foundation",
+      "url": "https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/",
+      "kind": "professional",
+      "terms": [
+        "CKA"
+      ]
+    },
+    {
+      "id": "ckad",
+      "name": "CKAD",
+      "issuer": "CNCF / Linux Foundation",
+      "url": "https://training.linuxfoundation.org/certification/certified-kubernetes-application-developer-ckad/",
+      "kind": "professional",
+      "terms": [
+        "CKAD"
+      ]
+    },
+    {
+      "id": "cks",
+      "name": "CKS",
+      "issuer": "CNCF / Linux Foundation",
+      "url": "https://training.linuxfoundation.org/certification/certified-kubernetes-security-specialist/",
+      "kind": "professional",
+      "terms": [
+        "CKS"
+      ]
+    },
+    {
+      "id": "terraform",
+      "name": "Terraform Associate",
+      "issuer": "HashiCorp",
+      "url": "https://developer.hashicorp.com/certifications",
+      "kind": "professional",
+      "terms": [
+        "Terraform Associate",
+        "Terraform"
+      ],
+      "needs_word": true
+    },
+    {
+      "id": "oracle-database",
+      "name": "Oracle Database (OCA / OCP)",
+      "issuer": "Oracle",
+      "url": "https://education.oracle.com/oracle-database-administration-2019-certified-professional/trackp_DB19COCP",
+      "kind": "professional",
+      "terms": [
+        "Oracle OCA",
+        "Oracle OCP",
+        "OCA",
+        "OCP",
+        "OCE"
+      ],
+      "needs_word": true
+    },
+    {
+      "id": "snowflake",
+      "name": "SnowPro",
+      "issuer": "Snowflake",
+      "url": "https://learn.snowflake.com/en/certifications/",
+      "kind": "professional",
+      "terms": [
+        "SnowPro"
+      ]
+    },
+    {
+      "id": "databricks",
+      "name": "Databricks Certified",
+      "issuer": "Databricks",
+      "url": "https://www.databricks.com/learn/training/certification",
+      "kind": "professional",
+      "terms": [
+        "Databricks"
+      ],
+      "needs_word": true
+    },
+    {
+      "id": "cdmp",
+      "name": "CDMP",
+      "issuer": "DAMA International",
+      "url": "https://dama.org/certification/cdmp-certification-levels/",
+      "kind": "professional",
+      "terms": [
+        "CDMP"
+      ]
+    },
+    {
+      "id": "power-bi",
+      "name": "Power BI Data Analyst (PL-300)",
+      "issuer": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+      "kind": "professional",
+      "terms": [
+        "PL-300"
+      ]
+    },
+    {
+      "id": "jlpt",
+      "name": "JLPT",
+      "issuer": "Japan Foundation / JEES",
+      "url": "https://www.jlpt.jp/e/",
+      "kind": "language",
+      "terms": [
+        "JLPT"
+      ]
+    },
+    {
+      "id": "topik",
+      "name": "TOPIK",
+      "issuer": "NIIED",
+      "url": "https://www.topik.go.kr/",
+      "kind": "language",
+      "terms": [
+        "TOPIK"
+      ]
+    },
+    {
+      "id": "toeic",
+      "name": "TOEIC",
+      "issuer": "ETS",
+      "url": "https://www.ets.org/toeic.html",
+      "kind": "language",
+      "terms": [
+        "TOEIC"
+      ]
+    },
+    {
+      "id": "ielts",
+      "name": "IELTS",
+      "issuer": "British Council / IDP / Cambridge",
+      "url": "https://ielts.org/",
+      "kind": "language",
+      "terms": [
+        "IELTS"
+      ]
+    }
+  ]
+}

@@ -25,6 +25,539 @@
   "jobs_by_role": {
     "Business Analyst": 575
   },
+  "certifications": {
+    "jobs": 575,
+    "jobs_any": 73,
+    "rare": false,
+    "professional": [
+      {
+        "id": "cbap",
+        "jobs": 53,
+        "jobs_plus": 49,
+        "companies": 36,
+        "citations": [
+          {
+            "job_id": 4133450,
+            "company_slug": "hd-securities",
+            "company_name": "HD Securities (HDS)",
+            "external_id": "35ac28b7",
+            "title": "Business Analyst (Experienced, or Senior)",
+            "url": "https://techjobs.vn/companies/hd-securities/jobs/35ac28b7",
+            "apply_url": "https://tuyendung.hdbs.vn/viec-lam/business-analyst-experienced-or-senior.35ac28b7.html",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-24",
+            "quote": "Có chứng chỉ chuyên môn về phân tích nghiệp vụ (ECBA, CCBA, CBAP) hoặc các chứng chỉ chuyên môn về chứng khoán là một lợi thế."
+          },
+          {
+            "job_id": 4133675,
+            "company_slug": "emesoft",
+            "company_name": "Emesoft",
+            "external_id": "senior-business-analyst",
+            "title": "Senior Business Analyst | Logistics (TMS/OMS/FMS)",
+            "url": "https://techjobs.vn/companies/emesoft/jobs/senior-business-analyst",
+            "apply_url": "https://www.emesoft.net/careers/senior-business-analyst/",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-24",
+            "quote": "Có chứng chỉ CBAP, CCBA, PMI-PBA, FIATA Diploma hoặc bằng cấp về logistics và chuỗi cung ứng."
+          },
+          {
+            "job_id": 4118251,
+            "company_slug": "gap-global",
+            "company_name": "GAP GLOBAL",
+            "external_id": "189",
+            "title": "Senior Business Analyst Data BCTK",
+            "url": "https://techjobs.vn/companies/gap-global/jobs/189",
+            "apply_url": "https://hrm.gapsoftware.asia/gap/job/senior-business-analyst-data-bctk-189",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-18",
+            "quote": "Có chứng chỉ BA (CBAP, CCBA, PMI-PBA…)."
+          }
+        ]
+      },
+      {
+        "id": "pmi-pba",
+        "jobs": 30,
+        "jobs_plus": 27,
+        "companies": 22,
+        "citations": [
+          {
+            "job_id": 4133675,
+            "company_slug": "emesoft",
+            "company_name": "Emesoft",
+            "external_id": "senior-business-analyst",
+            "title": "Senior Business Analyst | Logistics (TMS/OMS/FMS)",
+            "url": "https://techjobs.vn/companies/emesoft/jobs/senior-business-analyst",
+            "apply_url": "https://www.emesoft.net/careers/senior-business-analyst/",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-24",
+            "quote": "Có chứng chỉ CBAP, CCBA, PMI-PBA, FIATA Diploma hoặc bằng cấp về logistics và chuỗi cung ứng."
+          },
+          {
+            "job_id": 4118251,
+            "company_slug": "gap-global",
+            "company_name": "GAP GLOBAL",
+            "external_id": "189",
+            "title": "Senior Business Analyst Data BCTK",
+            "url": "https://techjobs.vn/companies/gap-global/jobs/189",
+            "apply_url": "https://hrm.gapsoftware.asia/gap/job/senior-business-analyst-data-bctk-189",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-18",
+            "quote": "Có chứng chỉ BA (CBAP, CCBA, PMI-PBA…)."
+          },
+          {
+            "job_id": 4097582,
+            "company_slug": "sapo",
+            "company_name": "Sapo Technology",
+            "external_id": "3656",
+            "title": "Business Analyst - AI Applications",
+            "url": "https://techjobs.vn/companies/sapo/jobs/3656",
+            "apply_url": "https://tuyendung.sapo.vn/co-hoi-viec-lam/business-analyst-ai-applications-a3656.html",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-10",
+            "quote": "Ưu tiên ứng viên có kỹ năng đọc hiểu tài liệu bằng tiếng Anh tốt, có chứng chỉ BA (CBAP, PMI-PBA) hoặc am hiểu về UI/UX."
+          }
+        ]
+      },
+      {
+        "id": "ccba",
+        "jobs": 29,
+        "jobs_plus": 27,
+        "companies": 24,
+        "citations": [
+          {
+            "job_id": 4133450,
+            "company_slug": "hd-securities",
+            "company_name": "HD Securities (HDS)",
+            "external_id": "35ac28b7",
+            "title": "Business Analyst (Experienced, or Senior)",
+            "url": "https://techjobs.vn/companies/hd-securities/jobs/35ac28b7",
+            "apply_url": "https://tuyendung.hdbs.vn/viec-lam/business-analyst-experienced-or-senior.35ac28b7.html",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-24",
+            "quote": "Có chứng chỉ chuyên môn về phân tích nghiệp vụ (ECBA, CCBA, CBAP) hoặc các chứng chỉ chuyên môn về chứng khoán là một lợi thế."
+          },
+          {
+            "job_id": 4133675,
+            "company_slug": "emesoft",
+            "company_name": "Emesoft",
+            "external_id": "senior-business-analyst",
+            "title": "Senior Business Analyst | Logistics (TMS/OMS/FMS)",
+            "url": "https://techjobs.vn/companies/emesoft/jobs/senior-business-analyst",
+            "apply_url": "https://www.emesoft.net/careers/senior-business-analyst/",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-24",
+            "quote": "Có chứng chỉ CBAP, CCBA, PMI-PBA, FIATA Diploma hoặc bằng cấp về logistics và chuỗi cung ứng."
+          },
+          {
+            "job_id": 4118251,
+            "company_slug": "gap-global",
+            "company_name": "GAP GLOBAL",
+            "external_id": "189",
+            "title": "Senior Business Analyst Data BCTK",
+            "url": "https://techjobs.vn/companies/gap-global/jobs/189",
+            "apply_url": "https://hrm.gapsoftware.asia/gap/job/senior-business-analyst-data-bctk-189",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-18",
+            "quote": "Có chứng chỉ BA (CBAP, CCBA, PMI-PBA…)."
+          }
+        ]
+      },
+      {
+        "id": "pspo",
+        "jobs": 15,
+        "jobs_plus": 15,
+        "companies": 8,
+        "citations": [
+          {
+            "job_id": 3971794,
+            "company_slug": "vinova",
+            "company_name": "Vinova",
+            "external_id": "59823423-fc67-4f57-9be7-44a8648098a2",
+            "title": "Senior Business Analyst",
+            "url": "https://techjobs.vn/companies/vinova/jobs/59823423-fc67-4f57-9be7-44a8648098a2",
+            "apply_url": "https://vinova.careers-page.com/jobs/59823423-fc67-4f57-9be7-44a8648098a2",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-10-21",
+            "quote": "Industry credentials such as CBAP, CCBA, PMI-PBA, or PSPO/CSPO."
+          },
+          {
+            "job_id": 343800,
+            "company_slug": "nab-vietnam",
+            "company_name": "NAB Innovation Centre Vietnam",
+            "external_id": "JR120077",
+            "title": "Senior Business Analyst - Payments",
+            "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR120077",
+            "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Capital-Place-29-Lieu-Giai-Street-Ngoc-Ha-Ward-Hanoi-VNM/Senior-Business-Analyst---Payments_JR120077",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-08-06",
+            "quote": "Any additional certification or training in BA, PO, UX or related area (e.g. PSPO, CSPO, CBAP)"
+          },
+          {
+            "job_id": 109083,
+            "company_slug": "cmcts",
+            "company_name": "CMC TS",
+            "external_id": "4872",
+            "title": "[HN] Senior Business Analyst",
+            "url": "https://techjobs.vn/companies/cmcts/jobs/4872",
+            "apply_url": "https://careers.cmcts.com.vn/job/hn-senior-business-analyst-4872",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-08-02",
+            "quote": "Có chứng chỉ liên quan đến BA/PM/Product: CBAP, CCBA, PMI-PBA, PSPO, PSM… là một lợi thế.",
+            "closed": true
+          }
+        ]
+      },
+      {
+        "id": "cspo",
+        "jobs": 14,
+        "jobs_plus": 14,
+        "companies": 8,
+        "citations": [
+          {
+            "job_id": 3971794,
+            "company_slug": "vinova",
+            "company_name": "Vinova",
+            "external_id": "59823423-fc67-4f57-9be7-44a8648098a2",
+            "title": "Senior Business Analyst",
+            "url": "https://techjobs.vn/companies/vinova/jobs/59823423-fc67-4f57-9be7-44a8648098a2",
+            "apply_url": "https://vinova.careers-page.com/jobs/59823423-fc67-4f57-9be7-44a8648098a2",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-10-21",
+            "quote": "Industry credentials such as CBAP, CCBA, PMI-PBA, or PSPO/CSPO."
+          },
+          {
+            "job_id": 1784932,
+            "company_slug": "vmo",
+            "company_name": "VMO Group",
+            "external_id": "69c6453dab6588981bcde25a",
+            "title": "Business Analyst - DU35",
+            "url": "https://techjobs.vn/companies/vmo/jobs/69c6453dab6588981bcde25a",
+            "apply_url": "https://vmogroup.com/recruitment/business-analyst-du35",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-08-27",
+            "quote": "Professional certification in Business Analysis (CBAP, CCBA) or Agile (CSM, CSPO)"
+          },
+          {
+            "job_id": 343800,
+            "company_slug": "nab-vietnam",
+            "company_name": "NAB Innovation Centre Vietnam",
+            "external_id": "JR120077",
+            "title": "Senior Business Analyst - Payments",
+            "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR120077",
+            "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Capital-Place-29-Lieu-Giai-Street-Ngoc-Ha-Ward-Hanoi-VNM/Senior-Business-Analyst---Payments_JR120077",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-08-06",
+            "quote": "Any additional certification or training in BA, PO, UX or related area (e.g. PSPO, CSPO, CBAP)"
+          }
+        ]
+      },
+      {
+        "id": "ecba",
+        "jobs": 9,
+        "jobs_plus": 6,
+        "companies": 7,
+        "citations": [
+          {
+            "job_id": 4133450,
+            "company_slug": "hd-securities",
+            "company_name": "HD Securities (HDS)",
+            "external_id": "35ac28b7",
+            "title": "Business Analyst (Experienced, or Senior)",
+            "url": "https://techjobs.vn/companies/hd-securities/jobs/35ac28b7",
+            "apply_url": "https://tuyendung.hdbs.vn/viec-lam/business-analyst-experienced-or-senior.35ac28b7.html",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-24",
+            "quote": "Có chứng chỉ chuyên môn về phân tích nghiệp vụ (ECBA, CCBA, CBAP) hoặc các chứng chỉ chuyên môn về chứng khoán là một lợi thế."
+          },
+          {
+            "job_id": 4054876,
+            "company_slug": "ocb",
+            "company_name": "OCB - Ngân hàng TMCP Phương Đông",
+            "external_id": "01000000-5da8-128b-811e-08df4932f83b",
+            "title": "IT - Middle/Senior Business Analyst (Open Banking)",
+            "url": "https://techjobs.vn/companies/ocb/jobs/01000000-5da8-128b-811e-08df4932f83b",
+            "apply_url": "https://tuyendung.ocb.com.vn/vi/jobs/R09NWq",
+            "kind": "must",
+            "seniority": "mid",
+            "seen_at": "2026-11-23",
+            "quote": "Có chứng chỉ ECBA, CCBA, CBAP hoặc PMI-PBA.",
+            "closed": true
+          },
+          {
+            "job_id": 341033,
+            "company_slug": "viettel",
+            "company_name": "Viettel Group",
+            "external_id": "56387244",
+            "title": "Giải pháp nghiệp vụ - Chuyên viên Giải pháp nghiệp vụ (Hà Nội, VN)",
+            "url": "https://techjobs.vn/companies/viettel/jobs/56387244",
+            "apply_url": "https://jobs.viettel.vn/job/H%C3%A0-N%E1%BB%99i-Gi%E1%BA%A3i-ph%C3%A1p-nghi%E1%BB%87p-v%E1%BB%A5-Chuy%C3%AAn-vi%C3%AAn-Gi%E1%BA%A3i-ph%C3%A1p-nghi%E1%BB%87p-v%E1%BB%A5/56387244/",
+            "kind": "must",
+            "seniority": "senior",
+            "seen_at": "2026-08-06",
+            "quote": "Có chứng chỉ quốc tế lĩnh vực BA ( từ ECBA trở lên )",
+            "closed": true
+          }
+        ]
+      },
+      {
+        "id": "psm",
+        "jobs": 8,
+        "jobs_plus": 6,
+        "companies": 6,
+        "citations": [
+          {
+            "job_id": 3757557,
+            "company_slug": "vnpt",
+            "company_name": "VNPT",
+            "external_id": "5158",
+            "title": "Chuyên viên Phân tích nghiệp vụ (BA)",
+            "url": "https://techjobs.vn/companies/vnpt/jobs/5158",
+            "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/chuyen-vien-phan-tich-nghiep-vu-ba-jid5158.html",
+            "kind": "nice",
+            "seniority": "junior",
+            "seen_at": "2026-09-28",
+            "quote": "Có các chứng chỉ của IIBA, Professional Scrum Master là lợi thế."
+          },
+          {
+            "job_id": 1724182,
+            "company_slug": "fpt-software",
+            "company_name": "FPT Software",
+            "external_id": "461",
+            "title": "Business Analyst - Signing Bonus Up to 30M",
+            "url": "https://techjobs.vn/companies/fpt-software/jobs/461",
+            "apply_url": "https://career.fpt-software.com/jobs/business-analyst-signing-bonus-up-to-30m",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-08-26",
+            "quote": "Experience as a Scrum Master and/or certification (CSM, PSM).",
+            "closed": true
+          },
+          {
+            "job_id": 109083,
+            "company_slug": "cmcts",
+            "company_name": "CMC TS",
+            "external_id": "4872",
+            "title": "[HN] Senior Business Analyst",
+            "url": "https://techjobs.vn/companies/cmcts/jobs/4872",
+            "apply_url": "https://careers.cmcts.com.vn/job/hn-senior-business-analyst-4872",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-08-02",
+            "quote": "Có chứng chỉ liên quan đến BA/PM/Product: CBAP, CCBA, PMI-PBA, PSPO, PSM… là một lợi thế.",
+            "closed": true
+          }
+        ]
+      },
+      {
+        "id": "pmp",
+        "jobs": 7,
+        "jobs_plus": 4,
+        "companies": 7,
+        "citations": [
+          {
+            "job_id": 4089250,
+            "company_slug": "vietcap",
+            "company_name": "Vietcap Securities",
+            "external_id": "senior-business-analyst-accounting-finance",
+            "title": "SENIOR BUSINESS ANALYST (ACCOUNTING & FINANCE)",
+            "url": "https://techjobs.vn/companies/vietcap/jobs/senior-business-analyst-accounting-finance",
+            "apply_url": "https://www.vietcap.com.vn/co-hoi-nghe-nghiep/senior-business-analyst-accounting-finance",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-07",
+            "quote": "Progress toward or completion of CBAP/CCBA, PMP, Agile/Scrum, CMA, ACCA, CFA or an equivalent professional qualification."
+          },
+          {
+            "job_id": 4131286,
+            "company_slug": "etc-technology-systems",
+            "company_name": "Etc Technology Systems",
+            "external_id": "business-analyst-5",
+            "title": "Business Analyst",
+            "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/business-analyst-5",
+            "apply_url": "https://etc.vn/jobs/business-analyst-5",
+            "kind": "nice",
+            "seniority": "junior",
+            "seen_at": "2026-10-14",
+            "quote": "Ưu tiên có các chứng chỉ chuyên ngành như CBAP (Certified Business Analysis Professional), PMP (Project Management Professional), hoặc chứng chỉ liên quan đến quản trị dữ liệu như CDMP (Certified Data Management Professional)."
+          },
+          {
+            "job_id": 289731,
+            "company_slug": "fpt-ai",
+            "company_name": "FPT AI",
+            "external_id": "12165",
+            "title": "Business Analyst (GenAI)",
+            "url": "https://techjobs.vn/companies/fpt-ai/jobs/12165",
+            "apply_url": "https://fptsmartcloud.com/job_opportunity/business-analyst-genai/",
+            "kind": "must",
+            "seniority": "mid",
+            "seen_at": "2026-08-05",
+            "quote": "PMP certificate"
+          }
+        ]
+      }
+    ],
+    "language": [
+      {
+        "id": "ielts",
+        "jobs": 24,
+        "jobs_plus": 7,
+        "companies": 19,
+        "citations": [
+          {
+            "job_id": 4129231,
+            "company_slug": "smartosc",
+            "company_name": "SmartOSC",
+            "external_id": "33395",
+            "title": "Business Analyst",
+            "url": "https://techjobs.vn/companies/smartosc/jobs/33395",
+            "apply_url": "https://careers.smartosc.com/job/business-analyst/",
+            "kind": "must",
+            "seniority": "mid",
+            "seen_at": "2026-12-22",
+            "quote": "Good to be fluent in listening, speaking, reading and writing (equivalent to IELTS 7.0), with confidence leading discussions with Philippines client stakeholders."
+          },
+          {
+            "job_id": 4131286,
+            "company_slug": "etc-technology-systems",
+            "company_name": "Etc Technology Systems",
+            "external_id": "business-analyst-5",
+            "title": "Business Analyst",
+            "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/business-analyst-5",
+            "apply_url": "https://etc.vn/jobs/business-analyst-5",
+            "kind": "must",
+            "seniority": "junior",
+            "seen_at": "2026-10-14",
+            "quote": "Tiếng Anh sử dụng thành thạo 4 kỹ năng nghe, nói, đọc, viết (IELTS 6.0 trở lên) để làm việc với tài liệu kỹ thuật và đối tác nước ngoài."
+          },
+          {
+            "job_id": 3757557,
+            "company_slug": "vnpt",
+            "company_name": "VNPT",
+            "external_id": "5158",
+            "title": "Chuyên viên Phân tích nghiệp vụ (BA)",
+            "url": "https://techjobs.vn/companies/vnpt/jobs/5158",
+            "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/chuyen-vien-phan-tich-nghiep-vu-ba-jid5158.html",
+            "kind": "nice",
+            "seniority": "junior",
+            "seen_at": "2026-09-28",
+            "quote": "Có chứng chỉ Tiếng anh (TOEIC. IELTS, TOEFL) hoặc tiếng Trung (HSK)."
+          }
+        ]
+      },
+      {
+        "id": "toeic",
+        "jobs": 16,
+        "jobs_plus": 7,
+        "companies": 11,
+        "citations": [
+          {
+            "job_id": 4039818,
+            "company_slug": "viettel-ai",
+            "company_name": "Viettel AI",
+            "external_id": "19",
+            "title": "Business Analyst",
+            "url": "https://techjobs.vn/companies/viettel-ai/jobs/19",
+            "apply_url": "https://viettelai.vn/tim-job/19",
+            "kind": "must",
+            "seniority": "junior",
+            "seen_at": "2026-11-17",
+            "quote": "- Tiếng Anh tối thiểu TOEIC 550/990 (Chưa yêu cầu có bằng khi tuyển dụng đầu vào)."
+          },
+          {
+            "job_id": 3757557,
+            "company_slug": "vnpt",
+            "company_name": "VNPT",
+            "external_id": "5158",
+            "title": "Chuyên viên Phân tích nghiệp vụ (BA)",
+            "url": "https://techjobs.vn/companies/vnpt/jobs/5158",
+            "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/chuyen-vien-phan-tich-nghiep-vu-ba-jid5158.html",
+            "kind": "nice",
+            "seniority": "junior",
+            "seen_at": "2026-09-28",
+            "quote": "Có chứng chỉ Tiếng anh (TOEIC. IELTS, TOEFL) hoặc tiếng Trung (HSK)."
+          },
+          {
+            "job_id": 3912567,
+            "company_slug": "payoo",
+            "company_name": "Payoo (VietUnion)",
+            "external_id": "business-analyst-6",
+            "title": "Business Analyst",
+            "url": "https://techjobs.vn/companies/payoo/jobs/business-analyst-6",
+            "apply_url": "https://www.payoo.vn/tuyen-dung/business-analyst-6.html",
+            "kind": "nice",
+            "seniority": "junior",
+            "seen_at": "2026-07-07",
+            "quote": "Khả năng giao tiếp tốt bằng tiếng Anh, đọc hiểu tài liệu kỹ thuật; có các chứng chỉ tiếng anh TOEIC, IELTS,… là một lợi thế."
+          }
+        ]
+      },
+      {
+        "id": "jlpt",
+        "jobs": 9,
+        "jobs_plus": 2,
+        "companies": 6,
+        "citations": [
+          {
+            "job_id": 289744,
+            "company_slug": "fpt-ai",
+            "company_name": "FPT AI",
+            "external_id": "10050",
+            "title": "Business Analyst (JLPT N2/N1)",
+            "url": "https://techjobs.vn/companies/fpt-ai/jobs/10050",
+            "apply_url": "https://fptsmartcloud.com/job_opportunity/business-analyst-jlpt-n2-n1/",
+            "kind": "must",
+            "seniority": "unknown",
+            "seen_at": "2026-08-05",
+            "quote": "Proficiency in Japanese (JLPT N2/N1) and English."
+          },
+          {
+            "job_id": 3740805,
+            "company_slug": "bosch",
+            "company_name": "Bosch",
+            "external_id": "744000152062898",
+            "title": "[SO] Requirement Management Support (Japanese + English required)",
+            "url": "https://techjobs.vn/companies/bosch/jobs/744000152062898",
+            "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000152062898",
+            "kind": "must",
+            "seniority": "mid",
+            "seen_at": "2026-09-28",
+            "quote": "Proficient in both Japanese and English speaking and writing skills. (JLPT N2 & IELTS 6.5 or above)",
+            "closed": true
+          },
+          {
+            "job_id": 3385306,
+            "company_slug": "fpt-software",
+            "company_name": "FPT Software",
+            "external_id": "474",
+            "title": "Business Analyst (JP N2+/ Good English)",
+            "url": "https://techjobs.vn/companies/fpt-software/jobs/474",
+            "apply_url": "https://career.fpt-software.com/jobs/business-analyst-jp-n2-good-english",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-09-23",
+            "quote": "Japanese: JLPT N2 or above.",
+            "closed": true
+          }
+        ]
+      }
+    ]
+  },
   "topics": {
     "business-analysis": {
       "skills": [

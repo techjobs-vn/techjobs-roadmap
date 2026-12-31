@@ -32,6 +32,16 @@ export const MAX_CITATIONS = 10;
 /** A company is cited at most this many times per topic, so evidence is not one employer's wording. */
 export const MAX_CITATIONS_PER_COMPANY = 1;
 
+/** A certification is listed on a roadmap from this many jobs… */
+export const MIN_CERTIFICATION_JOBS = 5;
+/** …at this many companies, so one employer's list does not make a trend. */
+export const MIN_CERTIFICATION_COMPANIES = 3;
+/** Under this share of JDs naming a certification, the roadmap says none is needed yet. */
+export const RARE_CERTIFICATION_SHARE = 0.1;
+export const MAX_CERTIFICATIONS = 8;
+export const MAX_LANGUAGE_TESTS = 3;
+export const MAX_CERTIFICATION_QUOTES = 3;
+
 /** A role with fewer jobs in the window is left out of the bundle until it has more. */
 export const MIN_PUBLISH_JOBS = 40;
 /** A roadmap already on the site stays until it drops below this, so its page does not come and go. */

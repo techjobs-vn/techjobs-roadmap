@@ -7,6 +7,7 @@ import { abroadExpiry, isEmployerPosting } from "./db.ts";
 import {
   ContentError,
   loadAbroad,
+  loadCertifications,
   loadEvidence,
   loadRoadmap,
   loadRoadmapIntro,
@@ -17,7 +18,7 @@ import {
   topicIds,
   writtenRoadmaps,
 } from "./content.ts";
-import { LOCALES, RESOURCE_TYPES, SCHEMA_VERSION, type RoadmapFile } from "./types.ts";
+import { LOCALES, RESOURCE_TYPES, SCHEMA_VERSION, type Certification, type RoadmapFile } from "./types.ts";
 
 export interface Report {
   errors: string[];
@@ -56,6 +57,26 @@ export function structureErrors(roadmap: RoadmapFile): string[] {
   return errors;
 }
 
+/** Problems in certifications.json: duplicates, missing fields, links that are not https. */
+export function certificationErrors(certifications: Certification[]): string[] {
+  const errors: string[] = [];
+  const ids = new Set<string>();
+  const owner = new Map<string, string>();
+  for (const c of certifications) {
+    if (ids.has(c.id)) errors.push(`duplicate id "${c.id}"`);
+    ids.add(c.id);
+    if (!c.name || !c.issuer) errors.push(`"${c.id}" needs a name and an issuer`);
+    if (!c.url?.startsWith("https://")) errors.push(`"${c.id}" needs an https link to the issuer's page`);
+    if (c.kind !== "professional" && c.kind !== "language") errors.push(`"${c.id}" has unknown kind "${c.kind}"`);
+    if (!c.terms?.length) errors.push(`"${c.id}" lists no terms`);
+    for (const term of c.terms ?? []) {
+      if (owner.has(term)) errors.push(`term "${term}" is in "${owner.get(term)}" and "${c.id}"`);
+      owner.set(term, c.id);
+    }
+  }
+  return errors;
+}
+
 export function validateRepository(options: { checkBundle?: boolean } = {}): Report {
   const errors: string[] = [];
   const warnings: string[] = [];
@@ -75,6 +96,10 @@ export function validateRepository(options: { checkBundle?: boolean } = {}): Rep
     if (!familyIds.has(role.family)) errors.push(`roles.json: ${role.slug} has unknown family "${role.family}"`);
     if (!role.role_buckets.length && !role.title_terms?.length) errors.push(`roles.json: ${role.slug} lists no role_buckets or title_terms`);
   }
+
+  const certifications = loadCertifications();
+  for (const problem of certificationErrors(certifications)) errors.push(`certifications.json: ${problem}`);
+  const certificationIds = new Set(certifications.map((c) => c.id));
 
   const checkedTopics = new Set<string>();
   const usedTopics = new Set<string>();
@@ -142,6 +167,9 @@ export function validateRepository(options: { checkBundle?: boolean } = {}): Rep
       continue;
     }
     if (evidence.schema_version !== SCHEMA_VERSION) errors.push(`evidence/${slug}.json: schema_version ${evidence.schema_version}, expected ${SCHEMA_VERSION}`);
+    for (const { id } of [...(evidence.certifications?.professional ?? []), ...(evidence.certifications?.language ?? [])]) {
+      if (!certificationIds.has(id)) errors.push(`evidence/${slug}.json: unknown certification "${id}"; regenerate evidence`);
+    }
     const published = evidence.jobs >= MIN_PUBLISH_JOBS;
     if (!published) warnings.push(`${slug}: only ${evidence.jobs} jobs in the window, left out of the bundle`);
     for (const [topic, skills] of topicRefs) {

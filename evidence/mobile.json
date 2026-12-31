@@ -23,6 +23,61 @@
     "Mobile Application Developer": 214,
     "Mobile": 10
   },
+  "certifications": {
+    "jobs": 224,
+    "jobs_any": 0,
+    "rare": true,
+    "professional": [],
+    "language": [
+      {
+        "id": "toeic",
+        "jobs": 6,
+        "jobs_plus": 2,
+        "companies": 6,
+        "citations": [
+          {
+            "job_id": 4046200,
+            "company_slug": "trung-tam-cong-nghe-thong-tin-mobifone",
+            "company_name": "Trung Tam Cong Nghe Thong Tin Mobifone",
+            "external_id": "1266132",
+            "title": "Chuyên viên lập trình Mobile (Flutter)",
+            "url": "https://techjobs.vn/companies/trung-tam-cong-nghe-thong-tin-mobifone/jobs/1266132",
+            "apply_url": "https://it.mobifone.vn/tuyen_dung/mobile-dev",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-11-20",
+            "quote": "Tiếng Anh trình độ B. Ưu tiên thí sinh có chứng chỉ tiếng Anh quốc tế: TOEIC, IELTS,… và các chứng chỉ quốc tế khác"
+          },
+          {
+            "job_id": 4039824,
+            "company_slug": "viettel-ai",
+            "company_name": "Viettel AI",
+            "external_id": "37",
+            "title": "Mobile Developer (iOS + Android)",
+            "url": "https://techjobs.vn/companies/viettel-ai/jobs/37",
+            "apply_url": "https://viettelai.vn/tim-job/37",
+            "kind": "must",
+            "seniority": "mid",
+            "seen_at": "2026-11-17",
+            "quote": "- Tiếng Anh tốt tương đương 550/990 TOEIC trở lên (chưa yêu cầu chứng chỉ khi tuyển dụng)."
+          },
+          {
+            "job_id": 4011040,
+            "company_slug": "viettel",
+            "company_name": "Viettel Group",
+            "external_id": "41734",
+            "title": "IOS Developer",
+            "url": "https://techjobs.vn/companies/viettel/jobs/41734",
+            "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/41734",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-11-06",
+            "quote": "- Tiếng Anh tương đương 550 TOEIC trở lên"
+          }
+        ]
+      }
+    ]
+  },
   "topics": {
     "oop": {
       "skills": [

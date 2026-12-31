@@ -27,6 +27,158 @@
     "Game Tester": 18,
     "Test Coordinator / QAQC Coordinator": 107
   },
+  "certifications": {
+    "jobs": 454,
+    "jobs_any": 61,
+    "rare": false,
+    "professional": [
+      {
+        "id": "istqb",
+        "jobs": 60,
+        "jobs_plus": 55,
+        "companies": 41,
+        "citations": [
+          {
+            "job_id": 4125478,
+            "company_slug": "restaff-house-of-norway",
+            "company_name": "Restaff House Of Norway",
+            "external_id": "372",
+            "title": "Quality Control Engineer (Manual & Automation)",
+            "url": "https://techjobs.vn/companies/restaff-house-of-norway/jobs/372",
+            "apply_url": "https://www.restaff.no/en/careers/372",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-21",
+            "quote": "Scrum or Agile certification, or ISTQB Foundation Level certification."
+          },
+          {
+            "job_id": 4082869,
+            "company_slug": "sun-asterisk",
+            "company_name": "Sun* (Sun Asterisk)",
+            "external_id": "8715",
+            "title": "Quality Assurance/Tester (Delivery Partner Network)",
+            "url": "https://techjobs.vn/companies/sun-asterisk/jobs/8715",
+            "apply_url": "https://sun-asterisk.vn/en/recruitment/quality-assurance-tester-delivery-partner-network-eng/",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-04",
+            "quote": "Có chứng chỉ ISTQB hoặc chứng chỉ kiểm thử tương đương"
+          },
+          {
+            "job_id": 4078035,
+            "company_slug": "hd-saison",
+            "company_name": "HD SAISON Finance",
+            "external_id": "1462",
+            "title": "QA Engineer",
+            "url": "https://techjobs.vn/companies/hd-saison/jobs/1462",
+            "apply_url": "https://tuyendung.hdsaison.com.vn/vn/qa-engineer.html",
+            "kind": "nice",
+            "seniority": "junior",
+            "seen_at": "2026-12-02",
+            "quote": "Cao đẳng / Đại học trở lên ngành Công nghệ thông tin, Hệ thống thông tin, Khoa học dữ liệu hoặc tương đương. Chứng chỉ ISTQB Foundation là lợi thế."
+          }
+        ]
+      }
+    ],
+    "language": [
+      {
+        "id": "toeic",
+        "jobs": 13,
+        "jobs_plus": 8,
+        "companies": 9,
+        "citations": [
+          {
+            "job_id": 4125478,
+            "company_slug": "restaff-house-of-norway",
+            "company_name": "Restaff House Of Norway",
+            "external_id": "372",
+            "title": "Quality Control Engineer (Manual & Automation)",
+            "url": "https://techjobs.vn/companies/restaff-house-of-norway/jobs/372",
+            "apply_url": "https://www.restaff.no/en/careers/372",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-21",
+            "quote": "Good verbal and written communication skills in English (preferable TOEIC 650+ or equivalent certificate is a plus)."
+          },
+          {
+            "job_id": 4039822,
+            "company_slug": "viettel-ai",
+            "company_name": "Viettel AI",
+            "external_id": "31",
+            "title": "Test Senior/Test Lead",
+            "url": "https://techjobs.vn/companies/viettel-ai/jobs/31",
+            "apply_url": "https://viettelai.vn/tim-job/31",
+            "kind": "must",
+            "seniority": "lead_plus",
+            "seen_at": "2026-11-17",
+            "quote": "- Tiếng Anh tối thiểu TOEIC 550/990 (Chưa yêu cầu có bằng khi tuyển dụng đầu vào)."
+          },
+          {
+            "job_id": 3943645,
+            "company_slug": "viettel-cyber-security",
+            "company_name": "Viettel Cyber Security",
+            "external_id": "3316",
+            "title": "Manual Tester",
+            "url": "https://techjobs.vn/companies/viettel-cyber-security/jobs/3316",
+            "apply_url": "https://tuyendung.viettelsecurity.com/job/manual-tester-web-mobile/",
+            "kind": "must",
+            "seniority": "mid",
+            "seen_at": "2026-10-10",
+            "quote": "English proficiency equivalent to TOEIC 650 or higher"
+          }
+        ]
+      },
+      {
+        "id": "ielts",
+        "jobs": 12,
+        "jobs_plus": 8,
+        "companies": 7,
+        "citations": [
+          {
+            "job_id": 4131283,
+            "company_slug": "etc-technology-systems",
+            "company_name": "Etc Technology Systems",
+            "external_id": "truong-nhom-kiem-thu-phan-mem-test-leader",
+            "title": "Trưởng Nhóm Kiểm Thử Phần Mềm (Test Leader)",
+            "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/truong-nhom-kiem-thu-phan-mem-test-leader",
+            "apply_url": "https://etc.vn/jobs/truong-nhom-kiem-thu-phan-mem-test-leader",
+            "kind": "must",
+            "seniority": "mid",
+            "seen_at": "2026-11-04",
+            "quote": "Ngoại ngữ: Tiếng Anh sử dụng thành thạo cả 4 kỹ năng Nghe - Nói - Đọc - Viết (tương đương IELTS 6.0 trở lên), đảm bảo khả năng đọc hiểu tài liệu chuyên sâu và giao tiếp, họp bàn trực tiếp với đối tác nước ngoài."
+          },
+          {
+            "job_id": 4046196,
+            "company_slug": "trung-tam-cong-nghe-thong-tin-mobifone",
+            "company_name": "Trung Tam Cong Nghe Thong Tin Mobifone",
+            "external_id": "1274440",
+            "title": "Chuyên viên kiểm thử phần mềm",
+            "url": "https://techjobs.vn/companies/trung-tam-cong-nghe-thong-tin-mobifone/jobs/1274440",
+            "apply_url": "https://it.mobifone.vn/tuyen_dung/tester-3",
+            "kind": "nice",
+            "seniority": "lead_plus",
+            "seen_at": "2026-11-20",
+            "quote": "Tiếng Anh trình độ B. Ưu tiên thí sinh có chứng chỉ tiếng Anh quốc tế: TOEIC, IELTS,… và các chứng chỉ quốc tế khác.",
+            "closed": true
+          },
+          {
+            "job_id": 4011021,
+            "company_slug": "viettel",
+            "company_name": "Viettel Group",
+            "external_id": "43108",
+            "title": "Chuyên viên Kiểm thử phần mềm",
+            "url": "https://techjobs.vn/companies/viettel/jobs/43108",
+            "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/43108",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-11-06",
+            "quote": "Có khả năng đọc hiểu tài liệu tiếng Anh. Ưu tiên có chứng chỉ TOEIC, TOEFL hoặc IELTS tương đương với điểm TOEIC – 650 điểm trở lên.",
+            "closed": true
+          }
+        ]
+      }
+    ]
+  },
   "topics": {
     "manual-testing": {
       "skills": [

@@ -25,6 +25,162 @@
   "jobs_by_role": {
     "Fullstack Developer": 640
   },
+  "certifications": {
+    "jobs": 640,
+    "jobs_any": 20,
+    "rare": true,
+    "professional": [
+      {
+        "id": "aws",
+        "jobs": 14,
+        "jobs_plus": 9,
+        "companies": 10,
+        "citations": [
+          {
+            "job_id": 2761425,
+            "company_slug": "temus",
+            "company_name": "Temus",
+            "external_id": "5421659008",
+            "title": "Full Stack AI Engineer I Vietnam",
+            "url": "https://techjobs.vn/companies/temus/jobs/5421659008",
+            "apply_url": "https://job-boards.greenhouse.io/temus/jobs/5421659008",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-09-11",
+            "quote": "Cloud certifications (e.g., AWS Solutions Architect, CKAD) are a plus."
+          },
+          {
+            "job_id": 2548857,
+            "company_slug": "hitachi-digital-services",
+            "company_name": "Hitachi Digital Services",
+            "external_id": "R0144455",
+            "title": "Full-Stack Java Developer",
+            "url": "https://techjobs.vn/companies/hitachi-digital-services/jobs/R0144455",
+            "apply_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Ho-Chi-Minh-City-Ho-Chi-Minh-Vietnam/Full-Stack-Java-Developer_R0144455",
+            "kind": "nice",
+            "seniority": "unknown",
+            "seen_at": "2026-12-14",
+            "quote": "AWS certification",
+            "closed": true
+          },
+          {
+            "job_id": 4097465,
+            "company_slug": "designveloper-dsv",
+            "company_name": "Designveloper Dsv",
+            "external_id": "full-stack-developer",
+            "title": "Full Stack Developer (Lumin Sign)",
+            "url": "https://techjobs.vn/companies/designveloper-dsv/jobs/full-stack-developer",
+            "apply_url": "https://www.designveloper.com/career/full-stack-developer/",
+            "kind": "must",
+            "seniority": "mid",
+            "seen_at": "2026-12-10",
+            "quote": "◦ AWS Developer and/or Architect Associate Certifications, or higher.",
+            "closed": true
+          }
+        ]
+      }
+    ],
+    "language": [
+      {
+        "id": "ielts",
+        "jobs": 12,
+        "jobs_plus": 5,
+        "companies": 10,
+        "citations": [
+          {
+            "job_id": 4046199,
+            "company_slug": "trung-tam-cong-nghe-thong-tin-mobifone",
+            "company_name": "Trung Tam Cong Nghe Thong Tin Mobifone",
+            "external_id": "1266131",
+            "title": "Chuyên viên Lập trình Fullstack (PHP)",
+            "url": "https://techjobs.vn/companies/trung-tam-cong-nghe-thong-tin-mobifone/jobs/1266131",
+            "apply_url": "https://it.mobifone.vn/tuyen_dung/fullstack-php",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-11-20",
+            "quote": "Tiếng Anh trình độ B. Ưu tiên thí sinh có chứng chỉ tiếng Anh quốc tế: TOEIC, IELTS,… và các chứng chỉ quốc tế khác",
+            "closed": true
+          },
+          {
+            "job_id": 4011079,
+            "company_slug": "viettel",
+            "company_name": "Viettel Group",
+            "external_id": "39520",
+            "title": "Chuyên viên phát triển phần mềm.",
+            "url": "https://techjobs.vn/companies/viettel/jobs/39520",
+            "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/39520",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-11-06",
+            "quote": "Có khả năng đọc hiểu tài liệu tiếng Anh. Ưu tiên có chứng chỉ TOEIC, TOEFL hoặc IELTS tương đương với điểm TOEIC – 650 điểm trở lên.",
+            "closed": true
+          },
+          {
+            "job_id": 3983315,
+            "company_slug": "smartosc",
+            "company_name": "SmartOSC",
+            "external_id": "33270",
+            "title": "Fresher Developer (Node.js / ReactJS / React Native)",
+            "url": "https://techjobs.vn/companies/smartosc/jobs/33270",
+            "apply_url": "https://careers.smartosc.com/job/fresher-developer-node-js-reactjs-react-native/",
+            "kind": "must",
+            "seniority": "intern_fresher",
+            "seen_at": "2026-10-26",
+            "quote": "Good English communication skills (~6.5+ IELTS)",
+            "closed": true
+          }
+        ]
+      },
+      {
+        "id": "toeic",
+        "jobs": 12,
+        "jobs_plus": 5,
+        "companies": 6,
+        "citations": [
+          {
+            "job_id": 4091698,
+            "company_slug": "elcom",
+            "company_name": "ELCOM Corporation",
+            "external_id": "thuc-tap-sinh-ky-su-phan-mem-e-gen-talent-program-49964",
+            "title": "Software Engineer Intern (E-GEN Talent Program)",
+            "url": "https://techjobs.vn/companies/elcom/jobs/thuc-tap-sinh-ky-su-phan-mem-e-gen-talent-program-49964",
+            "apply_url": "https://www.elcom.com.vn/tuyen-dung/thuc-tap-sinh-ky-su-phan-mem-e-gen-talent-program-49964",
+            "kind": "must",
+            "seniority": "intern_fresher",
+            "seen_at": "2026-12-08",
+            "quote": "Tiếng Anh khá, tương đương TOEIC từ 600 trở lên"
+          },
+          {
+            "job_id": 4049318,
+            "company_slug": "tma-solutions",
+            "company_name": "Tma Solutions",
+            "external_id": "1086",
+            "title": "Full-stack Developer (Java)",
+            "url": "https://techjobs.vn/companies/tma-solutions/jobs/1086",
+            "apply_url": "https://www.tma.vn/tuyen-dung/chi-tiet/full-stack-developer-java-1086",
+            "kind": "must",
+            "seniority": "junior",
+            "seen_at": "2026-10-20",
+            "quote": "TOEIC score: ≥650 or an equivalent level of English proficiency"
+          },
+          {
+            "job_id": 4046199,
+            "company_slug": "trung-tam-cong-nghe-thong-tin-mobifone",
+            "company_name": "Trung Tam Cong Nghe Thong Tin Mobifone",
+            "external_id": "1266131",
+            "title": "Chuyên viên Lập trình Fullstack (PHP)",
+            "url": "https://techjobs.vn/companies/trung-tam-cong-nghe-thong-tin-mobifone/jobs/1266131",
+            "apply_url": "https://it.mobifone.vn/tuyen_dung/fullstack-php",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-11-20",
+            "quote": "Tiếng Anh trình độ B. Ưu tiên thí sinh có chứng chỉ tiếng Anh quốc tế: TOEIC, IELTS,… và các chứng chỉ quốc tế khác",
+            "closed": true
+          }
+        ]
+      }
+    ]
+  },
   "topics": {
     "html": {
       "skills": [

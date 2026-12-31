@@ -158,3 +158,52 @@
     transform: none;
   }
 }
+
+/*
+ * Certifications of a roadmap: rows rise and bars draw once the list scrolls into view (data-visible), and a row
+ * opens smoothly. Without JS, or with reduced motion, everything is simply there.
+ */
+.cert-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+}
+.cert-panel[data-open] {
+  grid-template-rows: 1fr;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .cert-panel {
+    transition: grid-template-rows 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .cert-panel > * {
+    opacity: 0;
+    transition: opacity 0.2s ease;
+  }
+  .cert-panel[data-open] > * {
+    opacity: 1;
+  }
+}
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+  .cert-rise {
+    opacity: 0;
+    transform: translateY(10px);
+    transition:
+      opacity 0.5s cubic-bezier(0.16, 1, 0.3, 1) var(--cert-delay, 0ms),
+      transform 0.5s cubic-bezier(0.16, 1, 0.3, 1) var(--cert-delay, 0ms);
+  }
+  .cert-bar {
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.9s cubic-bezier(0.16, 1, 0.3, 1) calc(var(--cert-delay, 0ms) + 120ms);
+  }
+  /* The empty card would show before its rows do. */
+  .cert-list {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+  .cert-list[data-visible],
+  [data-visible] > .cert-rise,
+  [data-visible] .cert-bar {
+    opacity: 1;
+    transform: none;
+  }
+}

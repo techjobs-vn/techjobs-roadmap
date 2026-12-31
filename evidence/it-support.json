@@ -24,6 +24,256 @@
     "IT Helpdesk": 55,
     "IT Support": 70
   },
+  "certifications": {
+    "jobs": 188,
+    "jobs_any": 23,
+    "rare": false,
+    "professional": [
+      {
+        "id": "ccna",
+        "jobs": 12,
+        "jobs_plus": 12,
+        "companies": 9,
+        "citations": [
+          {
+            "job_id": 1204263,
+            "company_slug": "cmcts",
+            "company_name": "CMC TS",
+            "external_id": "619",
+            "title": "[HN] IT SUPPORT/IT HELPDESK (Tiếng Anh giao tiếp)",
+            "url": "https://techjobs.vn/companies/cmcts/jobs/619",
+            "apply_url": "https://careers.cmcts.com.vn/job/hn-it-supportit-helpdesk-tieng-anh-giao-tiep-619",
+            "kind": "nice",
+            "seniority": "intern_fresher",
+            "seen_at": "2026-12-11",
+            "quote": "Biết tiếng Anh hoặc có chứng chỉ kỹ thuật (CCNA, CompTIA A+) là lợi thế lớn."
+          },
+          {
+            "job_id": 4049261,
+            "company_slug": "ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank",
+            "company_name": "Ngan Hang Thuong Mai Tnhh Mtv Ky Nguyen Thinh Vuong Gpbank",
+            "external_id": "15454",
+            "title": "IT Infrastructure Support (L1) (Network | Microsoft 365 | ITSM)",
+            "url": "https://techjobs.vn/companies/ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank/jobs/15454",
+            "apply_url": "https://tuyendung.gpbank.com.vn/job/it-infrastructure-support-l1-network-microsoft-365-itsm-15454",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-11-21",
+            "quote": "+ Có các chứng chỉ như ITIL Foundation, Microsoft 365 Fundamentals, CCNA là lợi thế."
+          },
+          {
+            "job_id": 3819982,
+            "company_slug": "hitachi-digital-services",
+            "company_name": "Hitachi Digital Services",
+            "external_id": "R0143475",
+            "title": "IT Service Desk & Operation Support",
+            "url": "https://techjobs.vn/companies/hitachi-digital-services/jobs/R0143475",
+            "apply_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Ho-Chi-Minh-City-Ho-Chi-Minh-Vietnam/IT-Service-Desk---Operation-Support_R0143475",
+            "kind": "nice",
+            "seniority": "junior",
+            "seen_at": "2026-09-29",
+            "quote": "MCSA, CCNA, ITIL Foundation, or equivalent certifications are a plus",
+            "closed": true
+          }
+        ]
+      },
+      {
+        "id": "itil",
+        "jobs": 11,
+        "jobs_plus": 10,
+        "companies": 9,
+        "citations": [
+          {
+            "job_id": 4112517,
+            "company_slug": "hitachi-digital-services",
+            "company_name": "Hitachi Digital Services",
+            "external_id": "R0154550",
+            "title": "Japanese IT Service Desk (in Vietnam)",
+            "url": "https://techjobs.vn/companies/hitachi-digital-services/jobs/R0154550",
+            "apply_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Ho-Chi-Minh-City-Ho-Chi-Minh-Vietnam/Japanese-IT-Service-Desk--in-Vietnam-_R0154550",
+            "kind": "nice",
+            "seniority": "junior",
+            "seen_at": "2026-12-16",
+            "quote": "Relevant IT certifications (e.g., CompTIA A+, ITIL Foundation) are a plus."
+          },
+          {
+            "job_id": 4082646,
+            "company_slug": "gmo-z-com-runsystem",
+            "company_name": "GMO-Z.com RUNSYSTEM",
+            "external_id": "hn-technical-support-msp-l1",
+            "title": "[HN] TECHNICAL SUPPORT (MSP L1)",
+            "url": "https://techjobs.vn/companies/gmo-z-com-runsystem/jobs/hn-technical-support-msp-l1",
+            "apply_url": "https://runsystem.net/vi/tuyen-dung/hn-technical-support-msp-l1",
+            "kind": "nice",
+            "seniority": "intern_fresher",
+            "seen_at": "2026-12-04",
+            "quote": "Chứng chỉ AWS Certified Cloud Practitioner, Azure Fundamentals (AZ-900), Google Cloud Digital Leader hoặc chứng chỉ Linux, Network, ITIL là lợi thế, không bắt buộc."
+          },
+          {
+            "job_id": 4049261,
+            "company_slug": "ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank",
+            "company_name": "Ngan Hang Thuong Mai Tnhh Mtv Ky Nguyen Thinh Vuong Gpbank",
+            "external_id": "15454",
+            "title": "IT Infrastructure Support (L1) (Network | Microsoft 365 | ITSM)",
+            "url": "https://techjobs.vn/companies/ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank/jobs/15454",
+            "apply_url": "https://tuyendung.gpbank.com.vn/job/it-infrastructure-support-l1-network-microsoft-365-itsm-15454",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-11-21",
+            "quote": "+ Có các chứng chỉ như ITIL Foundation, Microsoft 365 Fundamentals, CCNA là lợi thế."
+          }
+        ]
+      },
+      {
+        "id": "comptia-a-plus",
+        "jobs": 7,
+        "jobs_plus": 7,
+        "companies": 6,
+        "citations": [
+          {
+            "job_id": 4112517,
+            "company_slug": "hitachi-digital-services",
+            "company_name": "Hitachi Digital Services",
+            "external_id": "R0154550",
+            "title": "Japanese IT Service Desk (in Vietnam)",
+            "url": "https://techjobs.vn/companies/hitachi-digital-services/jobs/R0154550",
+            "apply_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Ho-Chi-Minh-City-Ho-Chi-Minh-Vietnam/Japanese-IT-Service-Desk--in-Vietnam-_R0154550",
+            "kind": "nice",
+            "seniority": "junior",
+            "seen_at": "2026-12-16",
+            "quote": "Relevant IT certifications (e.g., CompTIA A+, ITIL Foundation) are a plus."
+          },
+          {
+            "job_id": 1204263,
+            "company_slug": "cmcts",
+            "company_name": "CMC TS",
+            "external_id": "619",
+            "title": "[HN] IT SUPPORT/IT HELPDESK (Tiếng Anh giao tiếp)",
+            "url": "https://techjobs.vn/companies/cmcts/jobs/619",
+            "apply_url": "https://careers.cmcts.com.vn/job/hn-it-supportit-helpdesk-tieng-anh-giao-tiep-619",
+            "kind": "nice",
+            "seniority": "intern_fresher",
+            "seen_at": "2026-12-11",
+            "quote": "Biết tiếng Anh hoặc có chứng chỉ kỹ thuật (CCNA, CompTIA A+) là lợi thế lớn."
+          },
+          {
+            "job_id": 4136237,
+            "company_slug": "dxc-technology",
+            "company_name": "DXC Technology",
+            "external_id": "51596837",
+            "title": "ServiceNow Fresher",
+            "url": "https://techjobs.vn/companies/dxc-technology/jobs/51596837",
+            "apply_url": "https://dxctechnology.wd1.myworkdayjobs.com/en-US/DXCJobs/job/VNM---HO-CHI-MINH-CITY/ServiceNow-Fresher_51596837",
+            "kind": "nice",
+            "seniority": "intern_fresher",
+            "seen_at": "2026-12-25",
+            "quote": "Relevant certifications, such as CompTIA A+, AWS Certified Cloud Practitioner, or Microsoft 365 Certified: Fundamentals, are a plus",
+            "closed": true
+          }
+        ]
+      },
+      {
+        "id": "mcsa-mcse",
+        "jobs": 7,
+        "jobs_plus": 7,
+        "companies": 5,
+        "citations": [
+          {
+            "job_id": 1846066,
+            "company_slug": "cmcts",
+            "company_name": "CMC TS",
+            "external_id": "4098",
+            "title": "[ONSITE] IT Helpdesk",
+            "url": "https://techjobs.vn/companies/cmcts/jobs/4098",
+            "apply_url": "https://careers.cmcts.com.vn/job/onsite-it-helpdesk-4098",
+            "kind": "nice",
+            "seniority": "junior",
+            "seen_at": "2026-12-02",
+            "quote": "Học vấn/Bằng cấp: Cao đẳng, Đại học (MCSA, CCNA hoặc các khóa học tương đương là lợi thế)"
+          },
+          {
+            "job_id": 3819982,
+            "company_slug": "hitachi-digital-services",
+            "company_name": "Hitachi Digital Services",
+            "external_id": "R0143475",
+            "title": "IT Service Desk & Operation Support",
+            "url": "https://techjobs.vn/companies/hitachi-digital-services/jobs/R0143475",
+            "apply_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Ho-Chi-Minh-City-Ho-Chi-Minh-Vietnam/IT-Service-Desk---Operation-Support_R0143475",
+            "kind": "nice",
+            "seniority": "junior",
+            "seen_at": "2026-09-29",
+            "quote": "MCSA, CCNA, ITIL Foundation, or equivalent certifications are a plus",
+            "closed": true
+          },
+          {
+            "job_id": 522321,
+            "company_slug": "orient-software",
+            "company_name": "Orient Software",
+            "external_id": "696f55b34049bbedcafa8cb6",
+            "title": "IT Support Specialist",
+            "url": "https://techjobs.vn/companies/orient-software/jobs/696f55b34049bbedcafa8cb6",
+            "apply_url": "https://www.orientsoftware.com/company/careers/696f55b34049bbedcafa8cb6",
+            "kind": "nice",
+            "seniority": "unknown",
+            "seen_at": "2026-08-07",
+            "quote": "Have Certificates: MCSA, Office 365, LPI, CCNA is highly preferred.",
+            "closed": true
+          }
+        ]
+      }
+    ],
+    "language": [
+      {
+        "id": "ielts",
+        "jobs": 7,
+        "jobs_plus": 2,
+        "companies": 4,
+        "citations": [
+          {
+            "job_id": 943425,
+            "company_slug": "vinuni",
+            "company_name": "VinUniversity",
+            "external_id": "2429",
+            "title": "Teaching Assistant - College of Health Sciences",
+            "url": "https://techjobs.vn/companies/vinuni/jobs/2429",
+            "apply_url": "https://vinuni.talent.vn/job/teaching-assistant-college-of-health-sciences-2429",
+            "kind": "nice",
+            "seniority": "unknown",
+            "seen_at": "2026-12-10",
+            "quote": "English is the language of teaching and communication at Vin University. For this role, the minimum requirement is IELTS (Academic) with a score of at least 6.5 or equivalent."
+          },
+          {
+            "job_id": 2590594,
+            "company_slug": "vng",
+            "company_name": "VNG",
+            "external_id": "6882",
+            "title": "Technical Support Collaborator (24/7), GreenNode",
+            "url": "https://techjobs.vn/companies/vng/jobs/6882",
+            "apply_url": "https://career.vng.com.vn/en/job-search/detail/6882-technical-support-collaborator-247-greennode",
+            "kind": "must",
+            "seniority": "unknown",
+            "seen_at": "2026-09-11",
+            "quote": "Equivalent to IELTS 5.0+ or comparable practical proficiency.",
+            "closed": true
+          },
+          {
+            "job_id": 2600972,
+            "company_slug": "rmit",
+            "company_name": "RMIT University",
+            "external_id": "JR50968",
+            "title": "IT Services & Support Officer",
+            "url": "https://techjobs.vn/companies/rmit/jobs/JR50968",
+            "apply_url": "https://rmit.wd3.myworkdayjobs.com/en-US/RMIT_Careers/job/Ho-Chi-Minh-City/IT-Services---Support-Officer_JR50968",
+            "kind": "must",
+            "seniority": "mid",
+            "seen_at": "2026-09-11",
+            "quote": "For this role, the minimum requirement is IELTS (General) with a score of at least 5.5 (or equivalent, as outlined in the Recruitment, Selection and Onboarding Guidelines).",
+            "closed": true
+          }
+        ]
+      }
+    ]
+  },
   "topics": {
     "troubleshooting": {
       "skills": [

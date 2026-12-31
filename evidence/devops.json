@@ -27,6 +27,490 @@
     "DevOps / SRE": 10,
     "SysOps Engineer": 19
   },
+  "certifications": {
+    "jobs": 493,
+    "jobs_any": 150,
+    "rare": false,
+    "professional": [
+      {
+        "id": "aws",
+        "jobs": 92,
+        "jobs_plus": 78,
+        "companies": 57,
+        "citations": [
+          {
+            "job_id": 4131269,
+            "company_slug": "code-leap",
+            "company_name": "Code Leap",
+            "external_id": "210",
+            "title": "(Advanced to Senior) DevOps Engineer (Cybersecurity + Azure/AWS) - ID210",
+            "url": "https://techjobs.vn/companies/code-leap/jobs/210",
+            "apply_url": "https://codeleapag.orangehrmlive.com/recruitmentApply/applyVacancyAdvanced/id/210",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-23",
+            "quote": "Certifications such as AZ-500, SC-200, SC-300, AZ-400, AWS Certified Security - Specialty, CISSP, or"
+          },
+          {
+            "job_id": 4118259,
+            "company_slug": "opswat",
+            "company_name": "OPSWAT",
+            "external_id": "4760746005",
+            "title": "DevOps Engineer",
+            "url": "https://techjobs.vn/companies/opswat/jobs/4760746005",
+            "apply_url": "https://www.opswat.com/jobs/4760746005?gh_jid=4760746005",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-18",
+            "quote": "AWS, Azure or Kubernetes certifications (AWS Professional, CKA)"
+          },
+          {
+            "job_id": 4118505,
+            "company_slug": "techx",
+            "company_name": "TechX Corp",
+            "external_id": "8909974",
+            "title": "Senior DevOps Engineer",
+            "url": "https://techjobs.vn/companies/techx/jobs/8909974",
+            "apply_url": "https://careers.techxcorp.com/jobs/8909974-senior-devops-engineer",
+            "kind": "must",
+            "seniority": "senior",
+            "seen_at": "2026-12-18",
+            "quote": "AWS professional-level expertise or certification; data/AI platform or MLOps exposure."
+          }
+        ]
+      },
+      {
+        "id": "cka",
+        "jobs": 53,
+        "jobs_plus": 41,
+        "companies": 34,
+        "citations": [
+          {
+            "job_id": 3935903,
+            "company_slug": "one-mount",
+            "company_name": "One Mount",
+            "external_id": "1138",
+            "title": "Senior System Platform Engineer",
+            "url": "https://techjobs.vn/companies/one-mount/jobs/1138",
+            "apply_url": "https://careers.onemount.com/jobs/1138",
+            "kind": "must",
+            "seniority": "senior",
+            "seen_at": "2026-12-24",
+            "quote": "Linux (LFCS/LFCE), Kubernetes (CKA/CKAD), Cloud Associate/Architect (AWS/Azure/GCP), Terraform Associate, Security nền tảng (CompTIA Sec+/Cloud Sec)."
+          },
+          {
+            "job_id": 4133445,
+            "company_slug": "oivan",
+            "company_name": "Oivan",
+            "external_id": "2929425",
+            "title": "DevOps Engineer",
+            "url": "https://techjobs.vn/companies/oivan/jobs/2929425",
+            "apply_url": "https://oivan-group-oy.jobs.personio.com/job/2929425?display=en",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-24",
+            "quote": "Kubernetes or cloud certifications (CKA, CKAD, GCP ACE)"
+          },
+          {
+            "job_id": 4118259,
+            "company_slug": "opswat",
+            "company_name": "OPSWAT",
+            "external_id": "4760746005",
+            "title": "DevOps Engineer",
+            "url": "https://techjobs.vn/companies/opswat/jobs/4760746005",
+            "apply_url": "https://www.opswat.com/jobs/4760746005?gh_jid=4760746005",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-18",
+            "quote": "AWS, Azure or Kubernetes certifications (AWS Professional, CKA)"
+          }
+        ]
+      },
+      {
+        "id": "azure",
+        "jobs": 50,
+        "jobs_plus": 40,
+        "companies": 38,
+        "citations": [
+          {
+            "job_id": 4131269,
+            "company_slug": "code-leap",
+            "company_name": "Code Leap",
+            "external_id": "210",
+            "title": "(Advanced to Senior) DevOps Engineer (Cybersecurity + Azure/AWS) - ID210",
+            "url": "https://techjobs.vn/companies/code-leap/jobs/210",
+            "apply_url": "https://codeleapag.orangehrmlive.com/recruitmentApply/applyVacancyAdvanced/id/210",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-23",
+            "quote": "Certifications such as AZ-500, SC-200, SC-300, AZ-400, AWS Certified Security - Specialty, CISSP, or"
+          },
+          {
+            "job_id": 4118259,
+            "company_slug": "opswat",
+            "company_name": "OPSWAT",
+            "external_id": "4760746005",
+            "title": "DevOps Engineer",
+            "url": "https://techjobs.vn/companies/opswat/jobs/4760746005",
+            "apply_url": "https://www.opswat.com/jobs/4760746005?gh_jid=4760746005",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-18",
+            "quote": "AWS, Azure or Kubernetes certifications (AWS Professional, CKA)"
+          },
+          {
+            "job_id": 4113222,
+            "company_slug": "fpt-ai",
+            "company_name": "FPT AI",
+            "external_id": "13575",
+            "title": "Senior DevOps Engineer (AI Product)",
+            "url": "https://techjobs.vn/companies/fpt-ai/jobs/13575",
+            "apply_url": "https://fptsmartcloud.com/job_opportunity/senior-devops-engineer-ai-product/",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-16",
+            "quote": "Relevant certifications such as AWS, Azure, or Certified Kubernetes Administrator (CKA)."
+          }
+        ]
+      },
+      {
+        "id": "ckad",
+        "jobs": 28,
+        "jobs_plus": 20,
+        "companies": 18,
+        "citations": [
+          {
+            "job_id": 3935903,
+            "company_slug": "one-mount",
+            "company_name": "One Mount",
+            "external_id": "1138",
+            "title": "Senior System Platform Engineer",
+            "url": "https://techjobs.vn/companies/one-mount/jobs/1138",
+            "apply_url": "https://careers.onemount.com/jobs/1138",
+            "kind": "must",
+            "seniority": "senior",
+            "seen_at": "2026-12-24",
+            "quote": "Linux (LFCS/LFCE), Kubernetes (CKA/CKAD), Cloud Associate/Architect (AWS/Azure/GCP), Terraform Associate, Security nền tảng (CompTIA Sec+/Cloud Sec)."
+          },
+          {
+            "job_id": 4133445,
+            "company_slug": "oivan",
+            "company_name": "Oivan",
+            "external_id": "2929425",
+            "title": "DevOps Engineer",
+            "url": "https://techjobs.vn/companies/oivan/jobs/2929425",
+            "apply_url": "https://oivan-group-oy.jobs.personio.com/job/2929425?display=en",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-24",
+            "quote": "Kubernetes or cloud certifications (CKA, CKAD, GCP ACE)"
+          },
+          {
+            "job_id": 4049185,
+            "company_slug": "cong-ty-co-phan-chung-khoan-vps",
+            "company_name": "Cong Ty Co Phan Chung Khoan Vps",
+            "external_id": "5404",
+            "title": "CVCC/CV Quản trị Nền tảng Cloud (Middle/Senior Cloud Engineer)",
+            "url": "https://techjobs.vn/companies/cong-ty-co-phan-chung-khoan-vps/jobs/5404",
+            "apply_url": "https://www.vps.com.vn/gia-nhap-vps/co-hoi-nghe-nghiep/chi-tiet-cong-viec/cvcc-nen-tang-cloud-senior-cloud-engineer",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-11-21",
+            "quote": "Bắt buộc có tối thiểu 01 chứng chỉ Cloud cơ bản (AWS Certified – SysOps/Solutions Architect Associate, Azure Administrator...). Có các chứng chỉ CKA, CKAD, Redhat EX280 là lợi thế."
+          }
+        ]
+      },
+      {
+        "id": "google-cloud",
+        "jobs": 21,
+        "jobs_plus": 19,
+        "companies": 18,
+        "citations": [
+          {
+            "job_id": 4133445,
+            "company_slug": "oivan",
+            "company_name": "Oivan",
+            "external_id": "2929425",
+            "title": "DevOps Engineer",
+            "url": "https://techjobs.vn/companies/oivan/jobs/2929425",
+            "apply_url": "https://oivan-group-oy.jobs.personio.com/job/2929425?display=en",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-24",
+            "quote": "Kubernetes or cloud certifications (CKA, CKAD, GCP ACE)"
+          },
+          {
+            "job_id": 4097433,
+            "company_slug": "vulcan-labs",
+            "company_name": "Vulcan Labs",
+            "external_id": "middle-senior-devops-engineer",
+            "title": "Middle/ Senior DevOps Engineer",
+            "url": "https://techjobs.vn/companies/vulcan-labs/jobs/middle-senior-devops-engineer",
+            "apply_url": "https://vulcanlabs.co/careers/middle-senior-devops-engineer",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-10",
+            "quote": "GCP certifications (e.g., Professional Cloud DevOps Engineer, Cloud Architect)."
+          },
+          {
+            "job_id": 4049288,
+            "company_slug": "one-tech-stop-vietnam-company-ltd",
+            "company_name": "One Tech Stop Vietnam Company Ltd",
+            "external_id": "1nxa7bpkni8qmd9",
+            "title": "DevOps / SRE Engineer",
+            "url": "https://techjobs.vn/companies/one-tech-stop-vietnam-company-ltd/jobs/1nxa7bpkni8qmd9",
+            "apply_url": "https://ots.one-line.com/en/careers/devops-sre-engineer-1nxa7bpkni8qmd9",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-11-21",
+            "quote": "GCP Certification : Google Cloud Professional Cloud DevOps Engineer or Professional Cloud Architect certification required; Professional Cloud Security Engineer a plus."
+          }
+        ]
+      },
+      {
+        "id": "cks",
+        "jobs": 13,
+        "jobs_plus": 8,
+        "companies": 8,
+        "citations": [
+          {
+            "job_id": 4049177,
+            "company_slug": "cong-ty-co-phan-chung-khoan-vps",
+            "company_name": "Cong Ty Co Phan Chung Khoan Vps",
+            "external_id": "5426",
+            "title": "Senior Devops Platform Engineer",
+            "url": "https://techjobs.vn/companies/cong-ty-co-phan-chung-khoan-vps/jobs/5426",
+            "apply_url": "https://www.vps.com.vn/gia-nhap-vps/co-hoi-nghe-nghiep/chi-tiet-cong-viec/senior-devops-platform-engineer",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-11-21",
+            "quote": "CKS certificate is a plus"
+          },
+          {
+            "job_id": 4046174,
+            "company_slug": "mb-life",
+            "company_name": "Mb Life",
+            "external_id": "35ac16b6",
+            "title": "Platform Engineer, Senior Officer",
+            "url": "https://techjobs.vn/companies/mb-life/jobs/35ac16b6",
+            "apply_url": "https://tuyendung.mblife.vn/viec-lam/platform-engineer-senior-officer.35ac16b6.html",
+            "kind": "must",
+            "seniority": "senior",
+            "seen_at": "2026-10-26",
+            "quote": "Từng làm trong ngân hàng, bảo hiểm, tài chính hoặc môi trường kiểm soát thay đổi và tuân thủ cao; am hiểu ITIL, ISO/IEC 27001; có chứng chỉ CKA/CKAD/CKS, AWS hoặc tương đương."
+          },
+          {
+            "job_id": 1695622,
+            "company_slug": "canonical",
+            "company_name": "Canonical",
+            "external_id": "8130859",
+            "title": "Software Engineer - Secure Container Images",
+            "url": "https://techjobs.vn/companies/canonical/jobs/8130859",
+            "apply_url": "https://job-boards.greenhouse.io/canonical/jobs/8130859",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-08-25",
+            "quote": "Relevant Linux, container, or cloud-native certifications (such as CKS or DCA) are welcome"
+          }
+        ]
+      },
+      {
+        "id": "itil",
+        "jobs": 12,
+        "jobs_plus": 9,
+        "companies": 7,
+        "citations": [
+          {
+            "job_id": 4046174,
+            "company_slug": "mb-life",
+            "company_name": "Mb Life",
+            "external_id": "35ac16b6",
+            "title": "Platform Engineer, Senior Officer",
+            "url": "https://techjobs.vn/companies/mb-life/jobs/35ac16b6",
+            "apply_url": "https://tuyendung.mblife.vn/viec-lam/platform-engineer-senior-officer.35ac16b6.html",
+            "kind": "must",
+            "seniority": "senior",
+            "seen_at": "2026-10-26",
+            "quote": "Từng làm trong ngân hàng, bảo hiểm, tài chính hoặc môi trường kiểm soát thay đổi và tuân thủ cao; am hiểu ITIL, ISO/IEC 27001; có chứng chỉ CKA/CKAD/CKS, AWS hoặc tương đương."
+          },
+          {
+            "job_id": 3965617,
+            "company_slug": "nab-vietnam",
+            "company_name": "NAB Innovation Centre Vietnam",
+            "external_id": "JR121549",
+            "title": "Senior Analyst, Cloud Engineer - CMS",
+            "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121549",
+            "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Tower-A-The-Hallmark-Building-15-Tran-Bach-Dang-An-Khanh-Ward-Thu-Duc-Ho-Chi-Minh-City-VNM/Senior-Analyst--Cloud-Engineer---CMS_JR121549",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-10-19",
+            "quote": "ITIL Foundation certification preferred.",
+            "closed": true
+          },
+          {
+            "job_id": 3860103,
+            "company_slug": "vikki",
+            "company_name": "Vikki Digital Bank",
+            "external_id": "41233",
+            "title": "Cloud NOC Specialist — Giám sát & Tiếp nhận xử lý sự cố",
+            "url": "https://techjobs.vn/companies/vikki/jobs/41233",
+            "apply_url": "https://vikkibank.vn/cloud-noc-specialist-giam-sat-tiep-nhan-xu-ly-su-co/",
+            "kind": "nice",
+            "seniority": "intern_fresher",
+            "seen_at": "2026-09-30",
+            "quote": "Có chứng chỉ ITIL Foundation hoặc AWS Cloud Practitioner.",
+            "closed": true
+          }
+        ]
+      },
+      {
+        "id": "terraform",
+        "jobs": 8,
+        "jobs_plus": 8,
+        "companies": 7,
+        "citations": [
+          {
+            "job_id": 4094850,
+            "company_slug": "hansen-technologies",
+            "company_name": "Hansen Technologies",
+            "external_id": "5484",
+            "title": "Cloud Engineer (AWS)",
+            "url": "https://techjobs.vn/companies/hansen-technologies/jobs/5484",
+            "apply_url": "https://eoja.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/5484",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-09",
+            "quote": "AWS or Terraform certifications, advanced networking, cloud security, observability and FinOps experience are advantageous."
+          },
+          {
+            "job_id": 4075507,
+            "company_slug": "gmo-z-com-runsystem",
+            "company_name": "GMO-Z.com RUNSYSTEM",
+            "external_id": "hn-cloud-engineer",
+            "title": "[HN] CLOUD ENGINEER",
+            "url": "https://techjobs.vn/companies/gmo-z-com-runsystem/jobs/hn-cloud-engineer",
+            "apply_url": "https://runsystem.net/vi/tuyen-dung/hn-cloud-engineer",
+            "kind": "nice",
+            "seniority": "junior",
+            "seen_at": "2026-12-01",
+            "quote": "Ưu tiên chứng chỉ AWS, Azure, Google Cloud, RHCSA, CKA, Terraform Associate hoặc ITIL Foundation.",
+            "closed": true
+          },
+          {
+            "job_id": 4057324,
+            "company_slug": "thakral-one",
+            "company_name": "Thakral One",
+            "external_id": "b2955a05-72e2-47e6-a058-4785a8b3b603",
+            "title": "Cloud & Devops Engineer",
+            "url": "https://techjobs.vn/companies/thakral-one/jobs/b2955a05-72e2-47e6-a058-4785a8b3b603",
+            "apply_url": "https://thakral-one.careers-page.com/jobs/b2955a05-72e2-47e6-a058-4785a8b3b603",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-11-24",
+            "quote": "Cloud, Terraform, DevOps, Kubernetes, or security certifications are advantageous.",
+            "closed": true
+          }
+        ]
+      }
+    ],
+    "language": [
+      {
+        "id": "toeic",
+        "jobs": 8,
+        "jobs_plus": 3,
+        "companies": 6,
+        "citations": [
+          {
+            "job_id": 4046195,
+            "company_slug": "trung-tam-cong-nghe-thong-tin-mobifone",
+            "company_name": "Trung Tam Cong Nghe Thong Tin Mobifone",
+            "external_id": "1266134",
+            "title": "Chuyên viên Công nghệ & phát triển sản phẩm Cloud, Data Center và ANM",
+            "url": "https://techjobs.vn/companies/trung-tam-cong-nghe-thong-tin-mobifone/jobs/1266134",
+            "apply_url": "https://it.mobifone.vn/tuyen_dung/cloud-data-security",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-11-20",
+            "quote": "Tiếng Anh trình độ B. Ưu tiên thí sinh có chứng chỉ tiếng Anh quốc tế: TOEIC, IELTS,… và các chứng chỉ quốc tế khác."
+          },
+          {
+            "job_id": 109090,
+            "company_slug": "cmcts",
+            "company_name": "CMC TS",
+            "external_id": "1271",
+            "title": "[HN] Azure Cloud Engineer",
+            "url": "https://techjobs.vn/companies/cmcts/jobs/1271",
+            "apply_url": "https://careers.cmcts.com.vn/job/hn-azure-cloud-engineer-1271",
+            "kind": "must",
+            "seniority": "mid",
+            "seen_at": "2026-10-26",
+            "quote": "English: TOEIC >= 500"
+          },
+          {
+            "job_id": 339832,
+            "company_slug": "techcombank",
+            "company_name": "Techcombank",
+            "external_id": "3724844",
+            "title": "z_Kỹ sư Cloud (TP. Hà Nội, VN)",
+            "url": "https://techjobs.vn/companies/techcombank/jobs/3724844",
+            "apply_url": "https://www.techcombankjobs.com/job/TP_-H%C3%A0-N%E1%BB%99i-z_K%E1%BB%B9-s%C6%B0-Cloud/3724844/",
+            "kind": "must",
+            "seniority": "mid",
+            "seen_at": "2026-08-06",
+            "quote": "Trình độ ngoại ngữ: Tiếng Anh, Cấp độ 3 (TOEIC = 650 - 699) / hoặc theo quy định của TCB từng thời kỳ"
+          }
+        ]
+      },
+      {
+        "id": "ielts",
+        "jobs": 5,
+        "jobs_plus": 2,
+        "companies": 4,
+        "citations": [
+          {
+            "job_id": 4046195,
+            "company_slug": "trung-tam-cong-nghe-thong-tin-mobifone",
+            "company_name": "Trung Tam Cong Nghe Thong Tin Mobifone",
+            "external_id": "1266134",
+            "title": "Chuyên viên Công nghệ & phát triển sản phẩm Cloud, Data Center và ANM",
+            "url": "https://techjobs.vn/companies/trung-tam-cong-nghe-thong-tin-mobifone/jobs/1266134",
+            "apply_url": "https://it.mobifone.vn/tuyen_dung/cloud-data-security",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-11-20",
+            "quote": "Tiếng Anh trình độ B. Ưu tiên thí sinh có chứng chỉ tiếng Anh quốc tế: TOEIC, IELTS,… và các chứng chỉ quốc tế khác."
+          },
+          {
+            "job_id": 3969877,
+            "company_slug": "rmit",
+            "company_name": "RMIT University",
+            "external_id": "JR51491",
+            "title": "Cloud Platform Engineer",
+            "url": "https://techjobs.vn/companies/rmit/jobs/JR51491",
+            "apply_url": "https://rmit.wd3.myworkdayjobs.com/en-US/RMIT_Careers/job/Ho-Chi-Minh-City/Cloud-Platform-Engineer_JR51491",
+            "kind": "must",
+            "seniority": "mid",
+            "seen_at": "2026-10-20",
+            "quote": "For this role, the minimum requirement is IELTS (General) with a score of at least 6.5 (or equivalent, as outlined in the Recruitment, Selection and Onboarding Guidelines)."
+          },
+          {
+            "job_id": 4049148,
+            "company_slug": "code-leap",
+            "company_name": "Code Leap",
+            "external_id": "118",
+            "title": "DevOps Engineer Intern - 6-month Internship - ID118",
+            "url": "https://techjobs.vn/companies/code-leap/jobs/118",
+            "apply_url": "https://codeleapag.orangehrmlive.com/recruitmentApply/applyVacancyAdvanced/id/118",
+            "kind": "must",
+            "seniority": "intern_fresher",
+            "seen_at": "2026-11-21",
+            "quote": "Proficiency in the English (IELTS above 6.5 or CEFR B2+)",
+            "closed": true
+          }
+        ]
+      }
+    ]
+  },
   "topics": {
     "linux": {
       "skills": [

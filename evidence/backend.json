@@ -26,6 +26,253 @@
     "Backend Developer": 954,
     "Backend": 12
   },
+  "certifications": {
+    "jobs": 966,
+    "jobs_any": 38,
+    "rare": true,
+    "professional": [
+      {
+        "id": "aws",
+        "jobs": 25,
+        "jobs_plus": 23,
+        "companies": 15,
+        "citations": [
+          {
+            "job_id": 4118499,
+            "company_slug": "dxc",
+            "company_name": "DXC Technology Vietnam",
+            "external_id": "24330154",
+            "title": "Cloud & IoT Backend Developer",
+            "url": "https://techjobs.vn/companies/dxc/jobs/24330154",
+            "apply_url": "https://careers.dxc.com/job/24330154/cloud-iot-backend-developer-tan-binh-vn/",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-18",
+            "quote": "AWS certification (Developer or Solutions Architect Associate)."
+          },
+          {
+            "job_id": 4115829,
+            "company_slug": "tma-solutions",
+            "company_name": "Tma Solutions",
+            "external_id": "1095",
+            "title": "Backend Software Engineer (Node.js / Java)",
+            "url": "https://techjobs.vn/companies/tma-solutions/jobs/1095",
+            "apply_url": "https://www.tma.vn/tuyen-dung/chi-tiet/backend-software-engineer-nodejs-java-1095",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-17",
+            "quote": "AWS certifications (e.g., Cloud Practitioner, Solutions Architect Associate, Developer Associate) are a plus."
+          },
+          {
+            "job_id": 4059311,
+            "company_slug": "ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank",
+            "company_name": "Ngan Hang Thuong Mai Tnhh Mtv Ky Nguyen Thinh Vuong Gpbank",
+            "external_id": "16603",
+            "title": "Senior Java Developer",
+            "url": "https://techjobs.vn/companies/ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank/jobs/16603",
+            "apply_url": "https://tuyendung.gpbank.com.vn/job/senior-java-developer-16603",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-11-25",
+            "quote": "AWS certifications (e.g., AWS Certified Solutions Architect, AWS Certified Developer) are preferred."
+          }
+        ]
+      },
+      {
+        "id": "azure",
+        "jobs": 22,
+        "jobs_plus": 22,
+        "companies": 7,
+        "citations": [
+          {
+            "job_id": 4041348,
+            "company_slug": "aperia-solutions",
+            "company_name": "Aperia Solutions",
+            "external_id": "5299200007",
+            "title": "(Senior/Middle) .NET Developer (Microsoft Copilot Studio)",
+            "url": "https://techjobs.vn/companies/aperia-solutions/jobs/5299200007",
+            "apply_url": "https://job-boards.greenhouse.io/aperiasolutions/jobs/5299200007",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-11-18",
+            "quote": "Microsoft certifications in Azure, Power Platform, or AI technologies are a plus."
+          },
+          {
+            "job_id": 4010448,
+            "company_slug": "ntt-limited",
+            "company_name": "NTT Ltd",
+            "external_id": "R-140501-1",
+            "title": "Senior Associate Software Development Engineer",
+            "url": "https://techjobs.vn/companies/ntt-limited/jobs/R-140501-1",
+            "apply_url": "https://nttlimited.wd3.myworkdayjobs.com/en-US/NTT_Careers/job/Ho-Chi-Minh-City/Senior-Associate-Software-Development-Engineer_R-140501-1",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-10-07",
+            "quote": "Microsoft Certified Azure Fundamentals preferred."
+          },
+          {
+            "job_id": 2471260,
+            "company_slug": "fpt-is",
+            "company_name": "FPT IS",
+            "external_id": "01000000-98e8-22e3-1f43-08def37216a8",
+            "title": "Senior Software Engineer (Domain ITSM)",
+            "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-98e8-22e3-1f43-08def37216a8",
+            "apply_url": "https://careers.fptis.com/vi/jobs/yJk03P",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-09-09",
+            "quote": "Có chứng chỉ AWS/Azure/GCP (Solutions Architect, DevOps Engineer), Kubernetes (CKA/CKAD), OpenJS Node.js (JSNAD/JSNSD) hoặc các chứng chỉ Agile là một lợi thế.",
+            "closed": true
+          }
+        ]
+      }
+    ],
+    "language": [
+      {
+        "id": "jlpt",
+        "jobs": 13,
+        "jobs_plus": 2,
+        "companies": 9,
+        "citations": [
+          {
+            "job_id": 3940440,
+            "company_slug": "ekotek",
+            "company_name": "Ekotek",
+            "external_id": "11899",
+            "title": "JAVA DEVELOPER (JAPAN)",
+            "url": "https://techjobs.vn/companies/ekotek/jobs/11899",
+            "apply_url": "https://careers.ekotek.vn/jobs/java-developer-japan",
+            "kind": "must",
+            "seniority": "junior",
+            "seen_at": "2026-10-09",
+            "quote": "Japanese proficiency at JLPT N2 level or above, with strong communication and presentation skills in Japanese."
+          },
+          {
+            "job_id": 4010519,
+            "company_slug": "dxc-technology",
+            "company_name": "DXC Technology",
+            "external_id": "51586665",
+            "title": "Java Developer (Japanese Speaking)",
+            "url": "https://techjobs.vn/companies/dxc-technology/jobs/51586665",
+            "apply_url": "https://dxctechnology.wd1.myworkdayjobs.com/en-US/DXCJobs/job/VNM---HO-CHI-MINH-CITY/Java-Developer--Japanese-Speaking-_51586665",
+            "kind": "must",
+            "seniority": "mid",
+            "seen_at": "2026-10-07",
+            "quote": "Japanese communication skills at JLPT N3 or above, with the ability to communicate effectively with Japanese stakeholders."
+          },
+          {
+            "job_id": 3974624,
+            "company_slug": "kaopiz",
+            "company_name": "Kaopiz",
+            "external_id": "663",
+            "title": "SE - Middle/ Junior Software Engineer (.NET)",
+            "url": "https://techjobs.vn/companies/kaopiz/jobs/663",
+            "apply_url": "https://tuyendung.kaopiz.com/jobs/detail/se-middle-junior-software-engineer-net-da-nang",
+            "kind": "must",
+            "seniority": "junior",
+            "seen_at": "2026-10-23",
+            "quote": "Có tiếng Nhật từ JLPT N4.",
+            "closed": true
+          }
+        ]
+      },
+      {
+        "id": "toeic",
+        "jobs": 11,
+        "jobs_plus": 7,
+        "companies": 7,
+        "citations": [
+          {
+            "job_id": 4083059,
+            "company_slug": "moneyforward",
+            "company_name": "Money Forward Vietnam",
+            "external_id": "220",
+            "title": "[Hanoi] Principal Java Spring Boot (Banking/ Fintech Project)",
+            "url": "https://techjobs.vn/companies/moneyforward/jobs/220",
+            "apply_url": "https://careers.moneyforward.vn/job/hanoi-principal-java-spring-boot-banking-fintech-experience-required",
+            "kind": "nice",
+            "seniority": "lead_plus",
+            "seen_at": "2026-12-04",
+            "quote": "English: Business level (TOEIC score of 700 or above)"
+          },
+          {
+            "job_id": 4073391,
+            "company_slug": "trung-tam-cong-nghe-thong-tin-mobifone",
+            "company_name": "Trung Tam Cong Nghe Thong Tin Mobifone",
+            "external_id": "1239898",
+            "title": "Chuyên viên lập trình .NET",
+            "url": "https://techjobs.vn/companies/trung-tam-cong-nghe-thong-tin-mobifone/jobs/1239898",
+            "apply_url": "https://it.mobifone.vn/tuyen_dung/developer-net",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-11-30",
+            "quote": "Tiếng Anh trình độ B. Ưu tiên thí sinh có chứng chỉ tiếng Anh quốc tế: TOEIC, IELTS,… và các chứng chỉ quốc tế khác"
+          },
+          {
+            "job_id": 4011039,
+            "company_slug": "viettel",
+            "company_name": "Viettel Group",
+            "external_id": "41818",
+            "title": "Java Backend Developer",
+            "url": "https://techjobs.vn/companies/viettel/jobs/41818",
+            "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/41818",
+            "kind": "must",
+            "seniority": "mid",
+            "seen_at": "2026-11-06",
+            "quote": "- Tiếng Anh tương đương TOEIC 550 trở lên."
+          }
+        ]
+      },
+      {
+        "id": "ielts",
+        "jobs": 7,
+        "jobs_plus": 6,
+        "companies": 6,
+        "citations": [
+          {
+            "job_id": 4073391,
+            "company_slug": "trung-tam-cong-nghe-thong-tin-mobifone",
+            "company_name": "Trung Tam Cong Nghe Thong Tin Mobifone",
+            "external_id": "1239898",
+            "title": "Chuyên viên lập trình .NET",
+            "url": "https://techjobs.vn/companies/trung-tam-cong-nghe-thong-tin-mobifone/jobs/1239898",
+            "apply_url": "https://it.mobifone.vn/tuyen_dung/developer-net",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-11-30",
+            "quote": "Tiếng Anh trình độ B. Ưu tiên thí sinh có chứng chỉ tiếng Anh quốc tế: TOEIC, IELTS,… và các chứng chỉ quốc tế khác"
+          },
+          {
+            "job_id": 2994911,
+            "company_slug": "evotek",
+            "company_name": "Evotek",
+            "external_id": "9011",
+            "title": "Java Developer",
+            "url": "https://techjobs.vn/companies/evotek/jobs/9011",
+            "apply_url": "https://tuyendung.evotek.vn/job/cong-ty-co-phan-cong-nghe-evotek-viet-nam-hanoi-java-developer/",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2025-01-15",
+            "quote": "Language: Vietnamese (Fluent or Native) AND Working Proficiency in English (TOEIC 600+, IELTS 5+) is a plus"
+          },
+          {
+            "job_id": 3986499,
+            "company_slug": "cystack",
+            "company_name": "CyStack",
+            "external_id": "swe-backend-intern",
+            "title": "Thực tập sinh phát triển phần mềm - Backend",
+            "url": "https://techjobs.vn/companies/cystack/jobs/swe-backend-intern",
+            "apply_url": "https://cystack.net/vi/careers/swe-backend-intern",
+            "kind": "nice",
+            "seniority": "intern_fresher",
+            "seen_at": "2026-10-27",
+            "quote": "Có các chứng chỉ tiếng Anh như IELTS (từ 6.5/9) và TOEFL (từ 95/120)",
+            "closed": true
+          }
+        ]
+      }
+    ]
+  },
   "topics": {
     "http": {
       "skills": [

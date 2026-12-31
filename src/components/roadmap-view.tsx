@@ -1,10 +1,11 @@
 import { ArrowLeft } from "lucide-react";
 import Link from "next/link";
 import type { BundleRoadmap, Locale } from "../../scripts/lib/types.ts";
+import { Certifications } from "@/components/certifications";
 import { RoadmapBoard } from "@/components/roadmap-board";
 import { RoadmapProgress } from "@/components/roadmap-progress";
 import { SaveRoadmapButton } from "@/components/save-roadmap-button";
-import { boardData, bundle, localePath, TECHJOBS } from "@/lib/data";
+import { boardData, bundle, certificationsData, localePath, TECHJOBS } from "@/lib/data";
 import { formatDate, UI } from "@/lib/i18n";
 import { PAGE_H1_CLASS } from "@/lib/ui";
 
@@ -12,6 +13,7 @@ export function RoadmapView({ roadmap, locale }: { roadmap: BundleRoadmap; local
   const t = UI[locale];
   const title = roadmap.title[locale];
   const family = bundle.families.find((f) => f.id === roadmap.family);
+  const certifications = certificationsData(roadmap);
   return (
     <article>
       <Link href={localePath(locale)} className="inline-flex items-center gap-1 text-xs text-muted-foreground hover:text-foreground">
@@ -38,6 +40,7 @@ export function RoadmapView({ roadmap, locale }: { roadmap: BundleRoadmap; local
           personalUrl={`${TECHJOBS}/roadmaps/${roadmap.slug}`}
         />
         <RoadmapBoard data={boardData(roadmap, locale)} />
+        {certifications && <Certifications found={certifications} locale={locale} />}
       </div>
     </article>
   );

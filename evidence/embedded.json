@@ -22,6 +22,110 @@
     "Real-Time Systems Engineer": 13,
     "Firmware Engineer": 28
   },
+  "certifications": {
+    "jobs": 743,
+    "jobs_any": 7,
+    "rare": true,
+    "professional": [
+      {
+        "id": "istqb",
+        "jobs": 5,
+        "jobs_plus": 4,
+        "companies": 4,
+        "citations": [
+          {
+            "job_id": 4078306,
+            "company_slug": "hcltech",
+            "company_name": "HCLTech",
+            "external_id": "1378929355",
+            "title": "Senior Developer - BIOS Automation, BIOS Validation (VN)",
+            "url": "https://techjobs.vn/companies/hcltech/jobs/1378929355",
+            "apply_url": "https://careers.hcltech.com/job/Senior-Developer-BIOS-Automation%2C-BIOS-Validation/1378929355/",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-02",
+            "quote": "1. Optional but valuable: CompTIA IT Fundamentals, ISTQB Foundation Level, or Python certification (such as PCEP â Certified Entry-Level Python Programmer)."
+          },
+          {
+            "job_id": 4029127,
+            "company_slug": "renesas",
+            "company_name": "Renesas Electronics",
+            "external_id": "744000161438009",
+            "title": "Staff System Verification Engineer ",
+            "url": "https://techjobs.vn/companies/renesas/jobs/744000161438009",
+            "apply_url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000161438009",
+            "kind": "must",
+            "seniority": "lead_plus",
+            "seen_at": "2026-11-13",
+            "quote": "Understanding of Automotive SPICE, ISO 26262, Agile/Scrum, and ISTQB testing practices."
+          },
+          {
+            "job_id": 3973254,
+            "company_slug": "bosch",
+            "company_name": "Bosch",
+            "external_id": "744000157052600",
+            "title": "[EBS]  Embedded Test Engineer- Validation and Verification",
+            "url": "https://techjobs.vn/companies/bosch/jobs/744000157052600",
+            "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000157052600",
+            "kind": "nice",
+            "seniority": "junior",
+            "seen_at": "2026-10-22",
+            "quote": "ISTQB Foundation certificate",
+            "closed": true
+          }
+        ]
+      }
+    ],
+    "language": [
+      {
+        "id": "toeic",
+        "jobs": 9,
+        "jobs_plus": 3,
+        "companies": 4,
+        "citations": [
+          {
+            "job_id": 4094214,
+            "company_slug": "elcom",
+            "company_name": "ELCOM Corporation",
+            "external_id": "thuc-tap-sinh-ky-su-nhung-e-gen-talent-program-49971",
+            "title": "Embedded Engineer Intern (E-GEN Talent Program)",
+            "url": "https://techjobs.vn/companies/elcom/jobs/thuc-tap-sinh-ky-su-nhung-e-gen-talent-program-49971",
+            "apply_url": "https://www.elcom.com.vn/tuyen-dung/thuc-tap-sinh-ky-su-nhung-e-gen-talent-program-49971",
+            "kind": "must",
+            "seniority": "intern_fresher",
+            "seen_at": "2026-12-09",
+            "quote": "Tiếng Anh khá, tương đương TOEIC từ 500 trở lên"
+          },
+          {
+            "job_id": 4011062,
+            "company_slug": "viettel",
+            "company_name": "Viettel Group",
+            "external_id": "41338",
+            "title": "Kỹ sư thiết kế phần mềm",
+            "url": "https://techjobs.vn/companies/viettel/jobs/41338",
+            "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/41338",
+            "kind": "must",
+            "seniority": "intern_fresher",
+            "seen_at": "2026-11-06",
+            "quote": "+ Tiêu chuẩn tiếng Anh: TOEIC 550đ."
+          },
+          {
+            "job_id": 4003720,
+            "company_slug": "simpson-strong-tie-vietnam",
+            "company_name": "Simpson Strong Tie Vietnam",
+            "external_id": "R7901",
+            "title": "Senior Mechanical Engineer",
+            "url": "https://techjobs.vn/companies/simpson-strong-tie-vietnam/jobs/R7901",
+            "apply_url": "https://strongtie.wd1.myworkdayjobs.com/en-US/External/job/Ho-Chi-Minh-City/Senior-Mechanical-Engineer_R7901",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-10-30",
+            "quote": "Crystal clear language in English-speaking skills. English proficiency equivalent to Level B2 of the CEFR or above (TOEIC 700, or IELTS 6.0). Knowing German or French is a plus."
+          }
+        ]
+      }
+    ]
+  },
   "topics": {
     "c-lang": {
       "skills": [

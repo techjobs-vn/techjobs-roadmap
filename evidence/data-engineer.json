@@ -27,6 +27,335 @@
     "Analytics Engineer": 20,
     "Data Architect": 36
   },
+  "certifications": {
+    "jobs": 406,
+    "jobs_any": 50,
+    "rare": false,
+    "professional": [
+      {
+        "id": "aws",
+        "jobs": 35,
+        "jobs_plus": 31,
+        "companies": 24,
+        "citations": [
+          {
+            "job_id": 1510687,
+            "company_slug": "ocb",
+            "company_name": "OCB - Ngân hàng TMCP Phương Đông",
+            "external_id": "01000000-173c-c29f-0746-08dee7b81324",
+            "title": "TRƯỞNG PHÒNG KIẾN TRÚC VÀ NỀN TẢNG DỮ LIỆU",
+            "url": "https://techjobs.vn/companies/ocb/jobs/01000000-173c-c29f-0746-08dee7b81324",
+            "apply_url": "https://tuyendung.ocb.com.vn/vi/jobs/yJk7GP",
+            "kind": "must",
+            "seniority": "lead_plus",
+            "seen_at": "2026-12-24",
+            "quote": "Các chứng chỉ chuyên môn: DAMA-CDMP, TOGAF, Databricks, AWS, Oracle, PMP/Agile."
+          },
+          {
+            "job_id": 4097486,
+            "company_slug": "misa",
+            "company_name": "MISA",
+            "external_id": "5979",
+            "title": "Senior Data Architect",
+            "url": "https://techjobs.vn/companies/misa/jobs/5979",
+            "apply_url": "https://www.misa.vn/tuyen-dung/5979/senior-data-architect",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-10",
+            "quote": "Chứng chỉ cloud/data (AWS, GCP, Azure) là lợi thế."
+          },
+          {
+            "job_id": 4098054,
+            "company_slug": "gap-global",
+            "company_name": "GAP GLOBAL",
+            "external_id": "183",
+            "title": "Data Engineer",
+            "url": "https://techjobs.vn/companies/gap-global/jobs/183",
+            "apply_url": "https://hrm.gapsoftware.asia/gap/job/data-engineer-183",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-10",
+            "quote": "Có chứng chỉ AWS (Data Engineer, Solutions Architect…)."
+          }
+        ]
+      },
+      {
+        "id": "azure",
+        "jobs": 21,
+        "jobs_plus": 19,
+        "companies": 13,
+        "citations": [
+          {
+            "job_id": 4097486,
+            "company_slug": "misa",
+            "company_name": "MISA",
+            "external_id": "5979",
+            "title": "Senior Data Architect",
+            "url": "https://techjobs.vn/companies/misa/jobs/5979",
+            "apply_url": "https://www.misa.vn/tuyen-dung/5979/senior-data-architect",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-10",
+            "quote": "Chứng chỉ cloud/data (AWS, GCP, Azure) là lợi thế."
+          },
+          {
+            "job_id": 4046179,
+            "company_slug": "mb-life",
+            "company_name": "Mb Life",
+            "external_id": "35ac102e",
+            "title": "Data Engineer, Expert",
+            "url": "https://techjobs.vn/companies/mb-life/jobs/35ac102e",
+            "apply_url": "https://tuyendung.mblife.vn/viec-lam/data-engineer-expert.35ac102e.html",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-10-02",
+            "quote": "Cloud data certification (Azure / AWS / GCP, e.g. Azure Data Engineer Associate, AWS Data Engineer, Google Professional Data Engineer) is preferred."
+          },
+          {
+            "job_id": 4041571,
+            "company_slug": "vinova",
+            "company_name": "Vinova",
+            "external_id": "e9ee036f-77fe-4062-9946-3cbfd21b2118",
+            "title": "Data Engineer (Databricks)",
+            "url": "https://techjobs.vn/companies/vinova/jobs/e9ee036f-77fe-4062-9946-3cbfd21b2118",
+            "apply_url": "https://vinova.careers-page.com/jobs/e9ee036f-77fe-4062-9946-3cbfd21b2118",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-11-18",
+            "quote": "Databricks Data Engineer certification or a relevant AWS, Azure or Google Cloud certification.",
+            "closed": true
+          }
+        ]
+      },
+      {
+        "id": "google-cloud",
+        "jobs": 18,
+        "jobs_plus": 18,
+        "companies": 11,
+        "citations": [
+          {
+            "job_id": 4097486,
+            "company_slug": "misa",
+            "company_name": "MISA",
+            "external_id": "5979",
+            "title": "Senior Data Architect",
+            "url": "https://techjobs.vn/companies/misa/jobs/5979",
+            "apply_url": "https://www.misa.vn/tuyen-dung/5979/senior-data-architect",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-10",
+            "quote": "Chứng chỉ cloud/data (AWS, GCP, Azure) là lợi thế."
+          },
+          {
+            "job_id": 4046179,
+            "company_slug": "mb-life",
+            "company_name": "Mb Life",
+            "external_id": "35ac102e",
+            "title": "Data Engineer, Expert",
+            "url": "https://techjobs.vn/companies/mb-life/jobs/35ac102e",
+            "apply_url": "https://tuyendung.mblife.vn/viec-lam/data-engineer-expert.35ac102e.html",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-10-02",
+            "quote": "Cloud data certification (Azure / AWS / GCP, e.g. Azure Data Engineer Associate, AWS Data Engineer, Google Professional Data Engineer) is preferred."
+          },
+          {
+            "job_id": 3475221,
+            "company_slug": "finhay",
+            "company_name": "Finhay",
+            "external_id": "senior-data-engineer",
+            "title": "Senior Data Engineer",
+            "url": "https://techjobs.vn/companies/finhay/jobs/senior-data-engineer",
+            "apply_url": "https://www.finhay.com.vn/co-hoi-nghe-nghiep/senior-data-engineer",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-09-24",
+            "quote": "Nền tảng GCP: Chứng chỉ Google Cloud Certified Professional Data Engineer"
+          }
+        ]
+      },
+      {
+        "id": "databricks",
+        "jobs": 12,
+        "jobs_plus": 8,
+        "companies": 10,
+        "citations": [
+          {
+            "job_id": 1510687,
+            "company_slug": "ocb",
+            "company_name": "OCB - Ngân hàng TMCP Phương Đông",
+            "external_id": "01000000-173c-c29f-0746-08dee7b81324",
+            "title": "TRƯỞNG PHÒNG KIẾN TRÚC VÀ NỀN TẢNG DỮ LIỆU",
+            "url": "https://techjobs.vn/companies/ocb/jobs/01000000-173c-c29f-0746-08dee7b81324",
+            "apply_url": "https://tuyendung.ocb.com.vn/vi/jobs/yJk7GP",
+            "kind": "must",
+            "seniority": "lead_plus",
+            "seen_at": "2026-12-24",
+            "quote": "Các chứng chỉ chuyên môn: DAMA-CDMP, TOGAF, Databricks, AWS, Oracle, PMP/Agile."
+          },
+          {
+            "job_id": 3928074,
+            "company_slug": "cmc-global",
+            "company_name": "CMC Global",
+            "external_id": "17553",
+            "title": "Data Engineer",
+            "url": "https://techjobs.vn/companies/cmc-global/jobs/17553",
+            "apply_url": "https://cmcglobal.com.vn/career/data-engineer/",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-03-01",
+            "quote": "Certifications in Databricks or Cloud platforms are a plus"
+          },
+          {
+            "job_id": 4041571,
+            "company_slug": "vinova",
+            "company_name": "Vinova",
+            "external_id": "e9ee036f-77fe-4062-9946-3cbfd21b2118",
+            "title": "Data Engineer (Databricks)",
+            "url": "https://techjobs.vn/companies/vinova/jobs/e9ee036f-77fe-4062-9946-3cbfd21b2118",
+            "apply_url": "https://vinova.careers-page.com/jobs/e9ee036f-77fe-4062-9946-3cbfd21b2118",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-11-18",
+            "quote": "Databricks Data Engineer certification or a relevant AWS, Azure or Google Cloud certification.",
+            "closed": true
+          }
+        ]
+      },
+      {
+        "id": "cdmp",
+        "jobs": 5,
+        "jobs_plus": 4,
+        "companies": 4,
+        "citations": [
+          {
+            "job_id": 1510687,
+            "company_slug": "ocb",
+            "company_name": "OCB - Ngân hàng TMCP Phương Đông",
+            "external_id": "01000000-173c-c29f-0746-08dee7b81324",
+            "title": "TRƯỞNG PHÒNG KIẾN TRÚC VÀ NỀN TẢNG DỮ LIỆU",
+            "url": "https://techjobs.vn/companies/ocb/jobs/01000000-173c-c29f-0746-08dee7b81324",
+            "apply_url": "https://tuyendung.ocb.com.vn/vi/jobs/yJk7GP",
+            "kind": "must",
+            "seniority": "lead_plus",
+            "seen_at": "2026-12-24",
+            "quote": "Các chứng chỉ chuyên môn: DAMA-CDMP, TOGAF, Databricks, AWS, Oracle, PMP/Agile."
+          },
+          {
+            "job_id": 3911811,
+            "company_slug": "hd-securities",
+            "company_name": "HD Securities (HDS)",
+            "external_id": "35ac0b34",
+            "title": "Head of AI & Data (Data Foundation)",
+            "url": "https://techjobs.vn/companies/hd-securities/jobs/35ac0b34",
+            "apply_url": "https://tuyendung.hdbs.vn/viec-lam/head-of-ai-data-data-foundation.35ac0b34.html",
+            "kind": "nice",
+            "seniority": "lead_plus",
+            "seen_at": "2026-09-17",
+            "quote": "Chứng chỉ DAMA CDMP, TOGAF, hoặc chứng chỉ data engineer/architect của AWS/Azure/GCP, Databricks, Snowflake.",
+            "closed": true
+          }
+        ]
+      }
+    ],
+    "language": [
+      {
+        "id": "toeic",
+        "jobs": 11,
+        "jobs_plus": 3,
+        "companies": 10,
+        "citations": [
+          {
+            "job_id": 3757598,
+            "company_slug": "vnpt",
+            "company_name": "VNPT",
+            "external_id": "5124",
+            "title": "Kỹ sư dữ liệu",
+            "url": "https://techjobs.vn/companies/vnpt/jobs/5124",
+            "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/ky-su-du-lieu-jid5124.html",
+            "kind": "nice",
+            "seniority": "junior",
+            "seen_at": "2026-12-16",
+            "quote": "Tiếng Anh: Nghe, nói, đọc hiểu tài liệu tiếng Anh (Ưu tiên có chứng chỉ tiếng Anh TOEIC 450 trở lên hoặc tương đương)."
+          },
+          {
+            "job_id": 3323439,
+            "company_slug": "vnpay",
+            "company_name": "VNPAY",
+            "external_id": "513",
+            "title": "Data Engineer",
+            "url": "https://techjobs.vn/companies/vnpay/jobs/513",
+            "apply_url": "https://tuyendung.vnpay.vn/tuyen-dung/%5Bhcm%5D-data-engineer.html",
+            "kind": "must",
+            "seniority": "junior",
+            "seen_at": "2026-12-02",
+            "quote": "Tiếng Anh(Giao tiếp và đọc hiểu tài liệu chuyên ngành) TOEIC 600 hoặc tương đương IELTS 5.5"
+          },
+          {
+            "job_id": 4073388,
+            "company_slug": "trung-tam-cong-nghe-thong-tin-mobifone",
+            "company_name": "Trung Tam Cong Nghe Thong Tin Mobifone",
+            "external_id": "1362455",
+            "title": "Chuyên viên Kỹ sư dữ liệu (Data Engineer)",
+            "url": "https://techjobs.vn/companies/trung-tam-cong-nghe-thong-tin-mobifone/jobs/1362455",
+            "apply_url": "https://it.mobifone.vn/tuyen_dung/data-engineer",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-11-30",
+            "quote": "Tiếng Anh trình độ B. Ưu tiên thí sinh có chứng chỉ tiếng Anh quốc tế: TOEIC, IELTS,… và các chứng chỉ quốc tế khác"
+          }
+        ]
+      },
+      {
+        "id": "ielts",
+        "jobs": 5,
+        "jobs_plus": 1,
+        "companies": 5,
+        "citations": [
+          {
+            "job_id": 3323439,
+            "company_slug": "vnpay",
+            "company_name": "VNPAY",
+            "external_id": "513",
+            "title": "Data Engineer",
+            "url": "https://techjobs.vn/companies/vnpay/jobs/513",
+            "apply_url": "https://tuyendung.vnpay.vn/tuyen-dung/%5Bhcm%5D-data-engineer.html",
+            "kind": "must",
+            "seniority": "junior",
+            "seen_at": "2026-12-02",
+            "quote": "Tiếng Anh(Giao tiếp và đọc hiểu tài liệu chuyên ngành) TOEIC 600 hoặc tương đương IELTS 5.5"
+          },
+          {
+            "job_id": 4073388,
+            "company_slug": "trung-tam-cong-nghe-thong-tin-mobifone",
+            "company_name": "Trung Tam Cong Nghe Thong Tin Mobifone",
+            "external_id": "1362455",
+            "title": "Chuyên viên Kỹ sư dữ liệu (Data Engineer)",
+            "url": "https://techjobs.vn/companies/trung-tam-cong-nghe-thong-tin-mobifone/jobs/1362455",
+            "apply_url": "https://it.mobifone.vn/tuyen_dung/data-engineer",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-11-30",
+            "quote": "Tiếng Anh trình độ B. Ưu tiên thí sinh có chứng chỉ tiếng Anh quốc tế: TOEIC, IELTS,… và các chứng chỉ quốc tế khác"
+          },
+          {
+            "job_id": 1349388,
+            "company_slug": "ntq-solution",
+            "company_name": "NTQ Solution",
+            "external_id": "senior-data-engineerdata-engineer-leader",
+            "title": "Senior Data Engineer/Data Engineer Leader",
+            "url": "https://techjobs.vn/companies/ntq-solution/jobs/senior-data-engineerdata-engineer-leader",
+            "apply_url": "https://career.ntq.com.vn/career/senior-data-engineerdata-engineer-leader",
+            "kind": "must",
+            "seniority": "lead_plus",
+            "seen_at": "2026-11-25",
+            "quote": "Tiếng Anh: Giao tiếp trôi chảy và tự tin làm việc trực tiếp với khách hàng nước ngoài (tương đương IELTS 6.5+), có khả năng phỏng vấn khách hàng và hỗ trợ làm presale.",
+            "closed": true
+          }
+        ]
+      }
+    ]
+  },
   "topics": {
     "sql": {
       "skills": [

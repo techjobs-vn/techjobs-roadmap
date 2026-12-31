@@ -25,6 +25,435 @@
     "Enterprise Architect": 37,
     "AI Architect": 10
   },
+  "certifications": {
+    "jobs": 338,
+    "jobs_any": 74,
+    "rare": false,
+    "professional": [
+      {
+        "id": "aws",
+        "jobs": 52,
+        "jobs_plus": 39,
+        "companies": 34,
+        "citations": [
+          {
+            "job_id": 4134349,
+            "company_slug": "kaopiz",
+            "company_name": "Kaopiz",
+            "external_id": "484",
+            "title": "Technical Lead",
+            "url": "https://techjobs.vn/companies/kaopiz/jobs/484",
+            "apply_url": "https://tuyendung.kaopiz.com/jobs/detail/technical-lead-ha-noi",
+            "kind": "nice",
+            "seniority": "lead_plus",
+            "seen_at": "2026-12-24",
+            "quote": "Có chứng chỉ AWS Solutions Architect hoặc tương đương."
+          },
+          {
+            "job_id": 4073598,
+            "company_slug": "smartosc",
+            "company_name": "SmartOSC",
+            "external_id": "33341",
+            "title": "Cloud Archiect",
+            "url": "https://techjobs.vn/companies/smartosc/jobs/33341",
+            "apply_url": "https://careers.smartosc.com/job/cloud-archiect/",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-11-30",
+            "quote": "Cloud certifications (AWS Solutions Architect / DevOps, Azure Solutions Architect, Google Professional Cloud Architect, Red Hat OpenShift)."
+          },
+          {
+            "job_id": 4065084,
+            "company_slug": "one-mount",
+            "company_name": "One Mount",
+            "external_id": "1176",
+            "title": "Integration Architect Expert/Lead",
+            "url": "https://techjobs.vn/companies/one-mount/jobs/1176",
+            "apply_url": "https://careers.onemount.com/jobs/1176",
+            "kind": "nice",
+            "seniority": "lead_plus",
+            "seen_at": "2026-11-27",
+            "quote": "Relevant certifications in MuleSoft, WSO2, Kong, AWS, Azure, or Kubernetes."
+          }
+        ]
+      },
+      {
+        "id": "azure",
+        "jobs": 41,
+        "jobs_plus": 29,
+        "companies": 25,
+        "citations": [
+          {
+            "job_id": 4073598,
+            "company_slug": "smartosc",
+            "company_name": "SmartOSC",
+            "external_id": "33341",
+            "title": "Cloud Archiect",
+            "url": "https://techjobs.vn/companies/smartosc/jobs/33341",
+            "apply_url": "https://careers.smartosc.com/job/cloud-archiect/",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-11-30",
+            "quote": "Cloud certifications (AWS Solutions Architect / DevOps, Azure Solutions Architect, Google Professional Cloud Architect, Red Hat OpenShift)."
+          },
+          {
+            "job_id": 4065084,
+            "company_slug": "one-mount",
+            "company_name": "One Mount",
+            "external_id": "1176",
+            "title": "Integration Architect Expert/Lead",
+            "url": "https://techjobs.vn/companies/one-mount/jobs/1176",
+            "apply_url": "https://careers.onemount.com/jobs/1176",
+            "kind": "nice",
+            "seniority": "lead_plus",
+            "seen_at": "2026-11-27",
+            "quote": "Relevant certifications in MuleSoft, WSO2, Kong, AWS, Azure, or Kubernetes."
+          },
+          {
+            "job_id": 4046803,
+            "company_slug": "vinova",
+            "company_name": "Vinova",
+            "external_id": "ef7f03ca-bf37-446b-bd31-907fca645540",
+            "title": "Technical Lead (Java) - SG",
+            "url": "https://techjobs.vn/companies/vinova/jobs/ef7f03ca-bf37-446b-bd31-907fca645540",
+            "apply_url": "https://vinova.careers-page.com/jobs/ef7f03ca-bf37-446b-bd31-907fca645540",
+            "kind": "nice",
+            "seniority": "lead_plus",
+            "seen_at": "2026-11-20",
+            "quote": "Cloud certifications (AWS, Azure or GCP)."
+          }
+        ]
+      },
+      {
+        "id": "togaf",
+        "jobs": 19,
+        "jobs_plus": 15,
+        "companies": 14,
+        "citations": [
+          {
+            "job_id": 4115372,
+            "company_slug": "one-mount",
+            "company_name": "One Mount",
+            "external_id": "1195",
+            "title": "(Expert/Senior Expert) Enterprise IT – Domain Architect",
+            "url": "https://techjobs.vn/companies/one-mount/jobs/1195",
+            "apply_url": "https://careers.onemount.com/jobs/1195",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-17",
+            "quote": "TOGAF certification preferred; aviation or critical infrastructure experience a plus"
+          },
+          {
+            "job_id": 4092353,
+            "company_slug": "qode",
+            "company_name": "Qode",
+            "external_id": "43E3B110AF",
+            "title": "Senior Solutions Architect",
+            "url": "https://techjobs.vn/companies/qode/jobs/43E3B110AF",
+            "apply_url": "https://apply.workable.com/j/43E3B110AF",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-08",
+            "quote": "Architecture certifications (TOGAF, Zachman, ArchiMate, or equivalent)."
+          },
+          {
+            "job_id": 4049186,
+            "company_slug": "cong-ty-co-phan-chung-khoan-vps",
+            "company_name": "Cong Ty Co Phan Chung Khoan Vps",
+            "external_id": "5403",
+            "title": "Chuyên gia/CVCC Nghiên cứu công nghệ & AI Ứng dụng (AIOps)",
+            "url": "https://techjobs.vn/companies/cong-ty-co-phan-chung-khoan-vps/jobs/5403",
+            "apply_url": "https://www.vps.com.vn/gia-nhap-vps/co-hoi-nghe-nghiep/chi-tiet-cong-viec/chuyen-giacvcc-nghien-cuu-cong-nghe--ai-ung-dung-aiops",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-11-21",
+            "quote": "Các chứng chỉ về kiến trúc tổng thể (TOGAF), điện toán đám mây (AWS, Azure, GCP cấp chuyên gia), quản lý dịch vụ CNTT (ITIL) hoặc chứng chỉ chuyên gia AIOPS là lợi thế."
+          }
+        ]
+      },
+      {
+        "id": "google-cloud",
+        "jobs": 18,
+        "jobs_plus": 17,
+        "companies": 15,
+        "citations": [
+          {
+            "job_id": 4049186,
+            "company_slug": "cong-ty-co-phan-chung-khoan-vps",
+            "company_name": "Cong Ty Co Phan Chung Khoan Vps",
+            "external_id": "5403",
+            "title": "Chuyên gia/CVCC Nghiên cứu công nghệ & AI Ứng dụng (AIOps)",
+            "url": "https://techjobs.vn/companies/cong-ty-co-phan-chung-khoan-vps/jobs/5403",
+            "apply_url": "https://www.vps.com.vn/gia-nhap-vps/co-hoi-nghe-nghiep/chi-tiet-cong-viec/chuyen-giacvcc-nghien-cuu-cong-nghe--ai-ung-dung-aiops",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-11-21",
+            "quote": "Các chứng chỉ về kiến trúc tổng thể (TOGAF), điện toán đám mây (AWS, Azure, GCP cấp chuyên gia), quản lý dịch vụ CNTT (ITIL) hoặc chứng chỉ chuyên gia AIOPS là lợi thế."
+          },
+          {
+            "job_id": 4046191,
+            "company_slug": "trung-tam-cong-nghe-thong-tin-mobifone",
+            "company_name": "Trung Tam Cong Nghe Thong Tin Mobifone",
+            "external_id": "1362415",
+            "title": "Kiến trúc sư giải pháp CNTT",
+            "url": "https://techjobs.vn/companies/trung-tam-cong-nghe-thong-tin-mobifone/jobs/1362415",
+            "apply_url": "https://it.mobifone.vn/tuyen_dung/solution-architecture",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-11-20",
+            "quote": "Chứng chỉ: Ưu tiên chứng chỉ quản lý dự án (PMP/Prince2) hoặc các chứng chỉ công nghệ (AWS, TOGAF, Google Cloud, v.v.) là lợi thế."
+          },
+          {
+            "job_id": 4046803,
+            "company_slug": "vinova",
+            "company_name": "Vinova",
+            "external_id": "ef7f03ca-bf37-446b-bd31-907fca645540",
+            "title": "Technical Lead (Java) - SG",
+            "url": "https://techjobs.vn/companies/vinova/jobs/ef7f03ca-bf37-446b-bd31-907fca645540",
+            "apply_url": "https://vinova.careers-page.com/jobs/ef7f03ca-bf37-446b-bd31-907fca645540",
+            "kind": "nice",
+            "seniority": "lead_plus",
+            "seen_at": "2026-11-20",
+            "quote": "Cloud certifications (AWS, Azure or GCP)."
+          }
+        ]
+      },
+      {
+        "id": "cissp",
+        "jobs": 9,
+        "jobs_plus": 6,
+        "companies": 7,
+        "citations": [
+          {
+            "job_id": 4054710,
+            "company_slug": "vinova",
+            "company_name": "Vinova",
+            "external_id": "aa7294a5-6805-4bbb-98df-903ffe79eb84",
+            "title": "Solution Architect (.NET)",
+            "url": "https://techjobs.vn/companies/vinova/jobs/aa7294a5-6805-4bbb-98df-903ffe79eb84",
+            "apply_url": "https://vinova.careers-page.com/jobs/aa7294a5-6805-4bbb-98df-903ffe79eb84",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-11-23",
+            "quote": "CSSLP, CISSP or another recognised security certification.",
+            "closed": true
+          },
+          {
+            "job_id": 4041078,
+            "company_slug": "vietcombank",
+            "company_name": "Vietcombank",
+            "external_id": "61620544",
+            "title": "[KTDN2026]_ Chuyên viên Kiến trúc doanh nghiệp",
+            "url": "https://techjobs.vn/companies/vietcombank/jobs/61620544",
+            "apply_url": "https://tuyendung.vietcombank.com.vn/job/H%C3%A0-N%E1%BB%99i-KTDN2026_-Chuy%C3%AAn-vi%C3%AAn-Ki%E1%BA%BFn-tr%C3%BAc-doanh-nghi%E1%BB%87p/61620544/",
+            "kind": "must",
+            "seniority": "mid",
+            "seen_at": "2026-11-18",
+            "quote": "Có một trong các chứng chỉ sau: chứng chỉ Kiến trúc doanh nghiệp (TOGAF Foundation), Kiến trúc giải pháp (AWS/Azure Solution Architect), hoặc các chứng chỉ an ninh/hệ thống chuyên sâu (CISSP, CISM, CCNP...).",
+            "closed": true
+          },
+          {
+            "job_id": 3499332,
+            "company_slug": "cmcts",
+            "company_name": "CMC TS",
+            "external_id": "3806",
+            "title": "[HN] Solution Architect - Microsoft Security",
+            "url": "https://techjobs.vn/companies/cmcts/jobs/3806",
+            "apply_url": "https://careers.cmcts.com.vn/job/hn-solution-architect-microsoft-security-3806",
+            "kind": "nice",
+            "seniority": "unknown",
+            "seen_at": "2026-09-24",
+            "quote": "Chứng chỉ Bảo mật khác (không bắt buộc): CCSP, CISSP, CISM.",
+            "closed": true
+          }
+        ]
+      },
+      {
+        "id": "cism",
+        "jobs": 6,
+        "jobs_plus": 3,
+        "companies": 4,
+        "citations": [
+          {
+            "job_id": 4041078,
+            "company_slug": "vietcombank",
+            "company_name": "Vietcombank",
+            "external_id": "61620544",
+            "title": "[KTDN2026]_ Chuyên viên Kiến trúc doanh nghiệp",
+            "url": "https://techjobs.vn/companies/vietcombank/jobs/61620544",
+            "apply_url": "https://tuyendung.vietcombank.com.vn/job/H%C3%A0-N%E1%BB%99i-KTDN2026_-Chuy%C3%AAn-vi%C3%AAn-Ki%E1%BA%BFn-tr%C3%BAc-doanh-nghi%E1%BB%87p/61620544/",
+            "kind": "must",
+            "seniority": "mid",
+            "seen_at": "2026-11-18",
+            "quote": "Có một trong các chứng chỉ sau: chứng chỉ Kiến trúc doanh nghiệp (TOGAF Foundation), Kiến trúc giải pháp (AWS/Azure Solution Architect), hoặc các chứng chỉ an ninh/hệ thống chuyên sâu (CISSP, CISM, CCNP...).",
+            "closed": true
+          },
+          {
+            "job_id": 3499332,
+            "company_slug": "cmcts",
+            "company_name": "CMC TS",
+            "external_id": "3806",
+            "title": "[HN] Solution Architect - Microsoft Security",
+            "url": "https://techjobs.vn/companies/cmcts/jobs/3806",
+            "apply_url": "https://careers.cmcts.com.vn/job/hn-solution-architect-microsoft-security-3806",
+            "kind": "nice",
+            "seniority": "unknown",
+            "seen_at": "2026-09-24",
+            "quote": "Chứng chỉ Bảo mật khác (không bắt buộc): CCSP, CISSP, CISM.",
+            "closed": true
+          }
+        ]
+      },
+      {
+        "id": "pmp",
+        "jobs": 5,
+        "jobs_plus": 4,
+        "companies": 5,
+        "citations": [
+          {
+            "job_id": 4046191,
+            "company_slug": "trung-tam-cong-nghe-thong-tin-mobifone",
+            "company_name": "Trung Tam Cong Nghe Thong Tin Mobifone",
+            "external_id": "1362415",
+            "title": "Kiến trúc sư giải pháp CNTT",
+            "url": "https://techjobs.vn/companies/trung-tam-cong-nghe-thong-tin-mobifone/jobs/1362415",
+            "apply_url": "https://it.mobifone.vn/tuyen_dung/solution-architecture",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-11-20",
+            "quote": "Chứng chỉ: Ưu tiên chứng chỉ quản lý dự án (PMP/Prince2) hoặc các chứng chỉ công nghệ (AWS, TOGAF, Google Cloud, v.v.) là lợi thế."
+          },
+          {
+            "job_id": 4041079,
+            "company_slug": "vietcombank",
+            "company_name": "Vietcombank",
+            "external_id": "61621344",
+            "title": "[KTDN2026]_ Chuyên gia Chiến lược công nghệ",
+            "url": "https://techjobs.vn/companies/vietcombank/jobs/61621344",
+            "apply_url": "https://tuyendung.vietcombank.com.vn/job/H%C3%A0-N%E1%BB%99i-KTDN2026_-Chuy%C3%AAn-gia-Chi%E1%BA%BFn-l%C6%B0%E1%BB%A3c-c%C3%B4ng-ngh%E1%BB%87/61621344/",
+            "kind": "must",
+            "seniority": "senior",
+            "seen_at": "2026-11-18",
+            "quote": "Có một trong các chứng chỉ sau: chứng chỉ về Quản trị và quản lý CNTT (COBIT, ITIL,TOGAF hoặc tương đương), chứng chỉ về Quản lý dự án (PMP, PgMP, PMI-ACP, Agile/Scrum, SAFe hoặc tương đương).",
+            "closed": true
+          },
+          {
+            "job_id": 2886880,
+            "company_slug": "ntq-solution",
+            "company_name": "NTQ Solution",
+            "external_id": "chuyen-gia-tech-presale",
+            "title": "Chuyên gia Tech Presale (SA/Tech Lead level)",
+            "url": "https://techjobs.vn/companies/ntq-solution/jobs/chuyen-gia-tech-presale",
+            "apply_url": "https://career.ntq.com.vn/career/chuyen-gia-tech-presale",
+            "kind": "nice",
+            "seniority": "lead_plus",
+            "seen_at": "2026-09-16",
+            "quote": "Có các chứng chỉ chuyên nghiệp về Cloud (AWS/Azure/GCP Certified Solutions Architect) hoặc chứng chỉ quản lý dự án (PMP, PMI-ACP).",
+            "closed": true
+          }
+        ]
+      }
+    ],
+    "language": [
+      {
+        "id": "toeic",
+        "jobs": 11,
+        "jobs_plus": 4,
+        "companies": 8,
+        "citations": [
+          {
+            "job_id": 3757599,
+            "company_slug": "vnpt",
+            "company_name": "VNPT",
+            "external_id": "5123",
+            "title": "Kiến trúc sư phần mềm (SA)",
+            "url": "https://techjobs.vn/companies/vnpt/jobs/5123",
+            "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/kien-truc-su-phan-mem-sa-jid5123.html",
+            "kind": "nice",
+            "seniority": "junior",
+            "seen_at": "2026-12-16",
+            "quote": "Tiếng Anh: Nghe, nói, đọc hiểu tài liệu tiếng Anh (Ưu tiên có chứng chỉ tiếng Anh TOEIC 450 trở lên hoặc tương đương)."
+          },
+          {
+            "job_id": 4094216,
+            "company_slug": "elcom",
+            "company_name": "ELCOM Corporation",
+            "external_id": "thuc-tap-sinh-ky-su-giai-phap-e-gen-talent-program-49980",
+            "title": "Solution Engineer Intern (E-GEN Talent Program)",
+            "url": "https://techjobs.vn/companies/elcom/jobs/thuc-tap-sinh-ky-su-giai-phap-e-gen-talent-program-49980",
+            "apply_url": "https://www.elcom.com.vn/tuyen-dung/thuc-tap-sinh-ky-su-giai-phap-e-gen-talent-program-49980",
+            "kind": "must",
+            "seniority": "intern_fresher",
+            "seen_at": "2026-12-09",
+            "quote": "Tiếng Anh khá, tương đương TOEIC từ 500 trở lên"
+          },
+          {
+            "job_id": 4064916,
+            "company_slug": "gem-corp",
+            "company_name": "GEM Corporation",
+            "external_id": "java-solution-architect-manufacturing",
+            "title": "Java Solution Architect (Manufacturing AI)",
+            "url": "https://techjobs.vn/companies/gem-corp/jobs/java-solution-architect-manufacturing",
+            "apply_url": "https://gem-corp.tech/careers/java-solution-architect-manufacturing",
+            "kind": "must",
+            "seniority": "senior",
+            "seen_at": "2026-11-27",
+            "quote": "Good English communication skills (both verbal and written) (TOEIC >= 800), have ability to write technical design document, write proposal on software architecture/solution and present to client."
+          }
+        ]
+      },
+      {
+        "id": "ielts",
+        "jobs": 5,
+        "jobs_plus": 3,
+        "companies": 4,
+        "citations": [
+          {
+            "job_id": 4011023,
+            "company_slug": "viettel",
+            "company_name": "Viettel Group",
+            "external_id": "43042",
+            "title": "Chuyên viên chính Giải pháp kiến trúc",
+            "url": "https://techjobs.vn/companies/viettel/jobs/43042",
+            "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/43042",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-11-06",
+            "quote": "Có khả năng đọc hiểu tài liệu tiếng Anh. Ưu tiên có chứng chỉ TOEIC, TOEFL hoặc IELTS tương đương với điểm TOEIC – 650 điểm trở lên.",
+            "closed": true
+          },
+          {
+            "job_id": 1349392,
+            "company_slug": "ntq-solution",
+            "company_name": "NTQ Solution",
+            "external_id": "technical-leader-eng-fluent",
+            "title": "Technical Leader (ENG Fluent)",
+            "url": "https://techjobs.vn/companies/ntq-solution/jobs/technical-leader-eng-fluent",
+            "apply_url": "https://career.ntq.com.vn/career/technical-leader-eng-fluent",
+            "kind": "must",
+            "seniority": "lead_plus",
+            "seen_at": "2026-08-19",
+            "quote": "Tiếng Anh: Giao tiếp tự tin và chuyên nghiệp với khách hàng quốc tế (tương đương IELTS 6.5+). Có khả năng trình bày, thuyết phục và giải thích giải pháp kỹ thuật bằng tiếng Anh.",
+            "closed": true
+          },
+          {
+            "job_id": 382,
+            "company_slug": "vsf",
+            "company_name": "VSF (VinSmart Future)",
+            "external_id": "107",
+            "title": "Chuyên gia kiến trúc giải pháp cao cấp",
+            "url": "https://techjobs.vn/companies/vsf/jobs/107",
+            "apply_url": "https://tuyendung.vingroup.net/jobs/107",
+            "kind": "must",
+            "seniority": "senior",
+            "seen_at": "2026-07-29",
+            "quote": "Good English communication skills with the ability to work directly with international partners and review technical documentation (equivalent to IELTS 6.0 or TOEIC 700+).",
+            "closed": true
+          }
+        ]
+      }
+    ]
+  },
   "topics": {
     "system-design": {
       "skills": [

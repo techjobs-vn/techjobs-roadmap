@@ -21,6 +21,209 @@
   "jobs_by_role": {
     "Data Scientist": 162
   },
+  "certifications": {
+    "jobs": 162,
+    "jobs_any": 13,
+    "rare": true,
+    "professional": [
+      {
+        "id": "frm",
+        "jobs": 11,
+        "jobs_plus": 11,
+        "companies": 6,
+        "citations": [
+          {
+            "job_id": 4131421,
+            "company_slug": "ngan-hang-tmcp-sai-gon-ha-noi-shb",
+            "company_name": "Ngan Hang Tmcp Sai Gon Ha Noi Shb",
+            "external_id": "35ac26cd",
+            "title": "Chuyên gia/Chuyên viên cao cấp Mô hình rủi ro",
+            "url": "https://techjobs.vn/companies/ngan-hang-tmcp-sai-gon-ha-noi-shb/jobs/35ac26cd",
+            "apply_url": "https://tuyendung.shb.com.vn/viec-lam/chuyen-gia-chuyen-vien-cao-cap-mo-hinh-rui-ro.35ac26cd.html",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-23",
+            "quote": "Ưu tiên ứng viên có trình độ sau đại học hoặc các chứng chỉ chuyên môn như FRM, CFA, Data Science, Machine Learning."
+          },
+          {
+            "job_id": 4080396,
+            "company_slug": "vietcombank",
+            "company_name": "Vietcombank",
+            "external_id": "62054244",
+            "title": "[QUANT]_Chuyên viên phân tích định lượng - Nhóm Phân tích rủi ro TT, rủi ro TK và rủi ro LS",
+            "url": "https://techjobs.vn/companies/vietcombank/jobs/62054244",
+            "apply_url": "https://tuyendung.vietcombank.com.vn/job/H%C3%A0-N%E1%BB%99i-QUANT_Chuy%C3%AAn-vi%C3%AAn-ph%C3%A2n-t%C3%ADch-%C4%91%E1%BB%8Bnh-l%C6%B0%E1%BB%A3ng-Nh%C3%B3m-Ph%C3%A2n-t%C3%ADch-r%E1%BB%A7i-ro-TT%2C-r%E1%BB%A7i-ro-TK-v%C3%A0-r%E1%BB%A7i-ro-LS/62054244/",
+            "kind": "nice",
+            "seniority": "junior",
+            "seen_at": "2026-12-03",
+            "quote": "Có chứng chỉ chuyên môn quốc tế (FRM, PRM, CQF, CFA,…).",
+            "closed": true
+          },
+          {
+            "job_id": 3911816,
+            "company_slug": "hd-securities",
+            "company_name": "HD Securities (HDS)",
+            "external_id": "35ac0a46",
+            "title": "Chuyên viên giao dịch Chứng quyền và Phái sinh",
+            "url": "https://techjobs.vn/companies/hd-securities/jobs/35ac0a46",
+            "apply_url": "https://tuyendung.hdbs.vn/viec-lam/chuyen-vien-giao-dich-chung-quyen-va-phai-sinh.35ac0a46.html",
+            "kind": "nice",
+            "seniority": "junior",
+            "seen_at": "2026-09-15",
+            "quote": "Có chứng chỉ hành nghề chứng khoán (hoặc đang học); có lợi thế nếu đang học/có chứng chỉ CFA (tối thiểu Level 2) hoặc chứng chỉ FRM.",
+            "closed": true
+          }
+        ]
+      },
+      {
+        "id": "cfa",
+        "jobs": 10,
+        "jobs_plus": 10,
+        "companies": 5,
+        "citations": [
+          {
+            "job_id": 4131421,
+            "company_slug": "ngan-hang-tmcp-sai-gon-ha-noi-shb",
+            "company_name": "Ngan Hang Tmcp Sai Gon Ha Noi Shb",
+            "external_id": "35ac26cd",
+            "title": "Chuyên gia/Chuyên viên cao cấp Mô hình rủi ro",
+            "url": "https://techjobs.vn/companies/ngan-hang-tmcp-sai-gon-ha-noi-shb/jobs/35ac26cd",
+            "apply_url": "https://tuyendung.shb.com.vn/viec-lam/chuyen-gia-chuyen-vien-cao-cap-mo-hinh-rui-ro.35ac26cd.html",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-23",
+            "quote": "Ưu tiên ứng viên có trình độ sau đại học hoặc các chứng chỉ chuyên môn như FRM, CFA, Data Science, Machine Learning."
+          },
+          {
+            "job_id": 4080396,
+            "company_slug": "vietcombank",
+            "company_name": "Vietcombank",
+            "external_id": "62054244",
+            "title": "[QUANT]_Chuyên viên phân tích định lượng - Nhóm Phân tích rủi ro TT, rủi ro TK và rủi ro LS",
+            "url": "https://techjobs.vn/companies/vietcombank/jobs/62054244",
+            "apply_url": "https://tuyendung.vietcombank.com.vn/job/H%C3%A0-N%E1%BB%99i-QUANT_Chuy%C3%AAn-vi%C3%AAn-ph%C3%A2n-t%C3%ADch-%C4%91%E1%BB%8Bnh-l%C6%B0%E1%BB%A3ng-Nh%C3%B3m-Ph%C3%A2n-t%C3%ADch-r%E1%BB%A7i-ro-TT%2C-r%E1%BB%A7i-ro-TK-v%C3%A0-r%E1%BB%A7i-ro-LS/62054244/",
+            "kind": "nice",
+            "seniority": "junior",
+            "seen_at": "2026-12-03",
+            "quote": "Có chứng chỉ chuyên môn quốc tế (FRM, PRM, CQF, CFA,…).",
+            "closed": true
+          },
+          {
+            "job_id": 3911816,
+            "company_slug": "hd-securities",
+            "company_name": "HD Securities (HDS)",
+            "external_id": "35ac0a46",
+            "title": "Chuyên viên giao dịch Chứng quyền và Phái sinh",
+            "url": "https://techjobs.vn/companies/hd-securities/jobs/35ac0a46",
+            "apply_url": "https://tuyendung.hdbs.vn/viec-lam/chuyen-vien-giao-dich-chung-quyen-va-phai-sinh.35ac0a46.html",
+            "kind": "nice",
+            "seniority": "junior",
+            "seen_at": "2026-09-15",
+            "quote": "Có chứng chỉ hành nghề chứng khoán (hoặc đang học); có lợi thế nếu đang học/có chứng chỉ CFA (tối thiểu Level 2) hoặc chứng chỉ FRM.",
+            "closed": true
+          }
+        ]
+      }
+    ],
+    "language": [
+      {
+        "id": "ielts",
+        "jobs": 6,
+        "jobs_plus": 2,
+        "companies": 3,
+        "citations": [
+          {
+            "job_id": 4126187,
+            "company_slug": "rmit",
+            "company_name": "RMIT University",
+            "external_id": "JR52815",
+            "title": "Research Fellow (Hanoi)",
+            "url": "https://techjobs.vn/companies/rmit/jobs/JR52815",
+            "apply_url": "https://rmit.wd3.myworkdayjobs.com/en-US/RMIT_Careers/job/Hanoi/Research-Fellow--Hanoi-_JR52815",
+            "kind": "must",
+            "seniority": "senior",
+            "seen_at": "2026-12-21",
+            "quote": "For this role, the minimum requirement is IELTS (Academic) with a score of at least 7.0 with no competency less than 6.5 (or equivalent, as outlined in the Recruitment, Selection and Onboarding Guidelines)."
+          },
+          {
+            "job_id": 4011002,
+            "company_slug": "viettel",
+            "company_name": "Viettel Group",
+            "external_id": "44455",
+            "title": "Chuyên viên Nhóm AI Data Solutions",
+            "url": "https://techjobs.vn/companies/viettel/jobs/44455",
+            "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/44455",
+            "kind": "must",
+            "seniority": "senior",
+            "seen_at": "2026-11-06",
+            "quote": "Tiếng Anh tương đương IELTS từ 7.5 trở lên hoặc sử dụng tốt trong công việc."
+          },
+          {
+            "job_id": 4080396,
+            "company_slug": "vietcombank",
+            "company_name": "Vietcombank",
+            "external_id": "62054244",
+            "title": "[QUANT]_Chuyên viên phân tích định lượng - Nhóm Phân tích rủi ro TT, rủi ro TK và rủi ro LS",
+            "url": "https://techjobs.vn/companies/vietcombank/jobs/62054244",
+            "apply_url": "https://tuyendung.vietcombank.com.vn/job/H%C3%A0-N%E1%BB%99i-QUANT_Chuy%C3%AAn-vi%C3%AAn-ph%C3%A2n-t%C3%ADch-%C4%91%E1%BB%8Bnh-l%C6%B0%E1%BB%A3ng-Nh%C3%B3m-Ph%C3%A2n-t%C3%ADch-r%E1%BB%A7i-ro-TT%2C-r%E1%BB%A7i-ro-TK-v%C3%A0-r%E1%BB%A7i-ro-LS/62054244/",
+            "kind": "nice",
+            "seniority": "junior",
+            "seen_at": "2026-12-03",
+            "quote": "Có chứng chỉ tiếng Anh quốc tế IELTS trên 6.0 (hoặc tương đương).",
+            "closed": true
+          }
+        ]
+      },
+      {
+        "id": "toeic",
+        "jobs": 5,
+        "jobs_plus": 1,
+        "companies": 3,
+        "citations": [
+          {
+            "job_id": 4039819,
+            "company_slug": "viettel-ai",
+            "company_name": "Viettel AI",
+            "external_id": "22",
+            "title": "Data Scientist",
+            "url": "https://techjobs.vn/companies/viettel-ai/jobs/22",
+            "apply_url": "https://viettelai.vn/tim-job/22",
+            "kind": "must",
+            "seniority": "senior",
+            "seen_at": "2026-11-17",
+            "quote": "- Tiếng Anh tương đương 650 TOEIC trở lên (Chưa yêu cầu chứng chỉ khi tuyển dụng)."
+          },
+          {
+            "job_id": 3757560,
+            "company_slug": "vnpt",
+            "company_name": "VNPT",
+            "external_id": "5146",
+            "title": "Kỹ sư Khoa học dữ liệu (Data Scientist)",
+            "url": "https://techjobs.vn/companies/vnpt/jobs/5146",
+            "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/ky-su-khoa-hoc-du-lieu-data-scientist-jid5146.html",
+            "kind": "nice",
+            "seniority": "junior",
+            "seen_at": "2026-09-28",
+            "quote": "Ưu tiên có chứng chỉ Tiếng Anh (tương đương TOEIC 600)"
+          },
+          {
+            "job_id": 4011085,
+            "company_slug": "viettel",
+            "company_name": "Viettel Group",
+            "external_id": "37297",
+            "title": "Khoa học dữ liệu - Kỹ sư Khoa học Dữ liệu",
+            "url": "https://techjobs.vn/companies/viettel/jobs/37297",
+            "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/37297",
+            "kind": "must",
+            "seniority": "mid",
+            "seen_at": "2026-11-06",
+            "quote": "Tiếng Anh: Tối thiểu TOEIC 650 hoặc tương đương.",
+            "closed": true
+          }
+        ]
+      }
+    ]
+  },
   "topics": {
     "python": {
       "skills": [

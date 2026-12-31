@@ -24,6 +24,488 @@
     "Systems Engineer / Administrator": 244,
     "IT Administrator": 59
   },
+  "certifications": {
+    "jobs": 303,
+    "jobs_any": 63,
+    "rare": false,
+    "professional": [
+      {
+        "id": "mcsa-mcse",
+        "jobs": 26,
+        "jobs_plus": 24,
+        "companies": 18,
+        "citations": [
+          {
+            "job_id": 4049188,
+            "company_slug": "cong-ty-co-phan-chung-khoan-vps",
+            "company_name": "Cong Ty Co Phan Chung Khoan Vps",
+            "external_id": "5530",
+            "title": "Chuyên viên Quản trị hệ thống (Microsoft)",
+            "url": "https://techjobs.vn/companies/cong-ty-co-phan-chung-khoan-vps/jobs/5530",
+            "apply_url": "https://www.vps.com.vn/gia-nhap-vps/co-hoi-nghe-nghiep/chi-tiet-cong-viec/chuyen-vien-quan-tri-he-thong--system-admin",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-11-21",
+            "quote": "Có các chứng chỉ Vmware, CCNA, MCSA, Storage, Backup solution là lợi thế"
+          },
+          {
+            "job_id": 923941,
+            "company_slug": "customized-energy-solutions",
+            "company_name": "Customized Energy Solutions",
+            "external_id": "744000140478789",
+            "title": "Windows Server Administrator",
+            "url": "https://techjobs.vn/companies/customized-energy-solutions/jobs/744000140478789",
+            "apply_url": "https://jobs.smartrecruiters.com/CustomizedEnergySolutions/744000140478789",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-07-29",
+            "quote": "Industry certifications such as MCSE, AWS SysOps Administrator, Azure Administrator (AZ-104), VMware VCP, or equivalent are highly desirable."
+          },
+          {
+            "job_id": 4131292,
+            "company_slug": "etc-technology-systems",
+            "company_name": "Etc Technology Systems",
+            "external_id": "chuyen-vien-quan-tri-he-thong-noi-bo",
+            "title": "Chuyên Viên Quản Trị Hệ Thống - Nội Bộ",
+            "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/chuyen-vien-quan-tri-he-thong-noi-bo",
+            "apply_url": "https://etc.vn/jobs/chuyen-vien-quan-tri-he-thong-noi-bo",
+            "kind": "nice",
+            "seniority": "junior",
+            "seen_at": "2026-06-19",
+            "quote": "Ưu tiên có MCSA/MCSE, LPI, RHCSA/RHCE, VMware VCP hoặc tương đương."
+          }
+        ]
+      },
+      {
+        "id": "ccna",
+        "jobs": 21,
+        "jobs_plus": 21,
+        "companies": 16,
+        "citations": [
+          {
+            "job_id": 4117955,
+            "company_slug": "geocomply",
+            "company_name": "GeoComply",
+            "external_id": "ho-chi-minh-senior-it-systems-engineer",
+            "title": "Senior IT Systems Engineer",
+            "url": "https://techjobs.vn/companies/geocomply/jobs/ho-chi-minh-senior-it-systems-engineer",
+            "apply_url": "https://www.geocomply.com/careers/all-jobs/ho-chi-minh-senior-it-systems-engineer/",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-18",
+            "quote": "IT Certifications (MTCNA or MTCRE, CCNA, Okta, Microsoft Endpoint Administrator)"
+          },
+          {
+            "job_id": 4049188,
+            "company_slug": "cong-ty-co-phan-chung-khoan-vps",
+            "company_name": "Cong Ty Co Phan Chung Khoan Vps",
+            "external_id": "5530",
+            "title": "Chuyên viên Quản trị hệ thống (Microsoft)",
+            "url": "https://techjobs.vn/companies/cong-ty-co-phan-chung-khoan-vps/jobs/5530",
+            "apply_url": "https://www.vps.com.vn/gia-nhap-vps/co-hoi-nghe-nghiep/chi-tiet-cong-viec/chuyen-vien-quan-tri-he-thong--system-admin",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-11-21",
+            "quote": "Có các chứng chỉ Vmware, CCNA, MCSA, Storage, Backup solution là lợi thế"
+          },
+          {
+            "job_id": 3988762,
+            "company_slug": "elcom",
+            "company_name": "ELCOM Corporation",
+            "external_id": "system-engineer-lam-viec-tai-elcom-tphcm-48552",
+            "title": "System Engineer - Làm việc tại ELCOM TP.HCM",
+            "url": "https://techjobs.vn/companies/elcom/jobs/system-engineer-lam-viec-tai-elcom-tphcm-48552",
+            "apply_url": "https://www.elcom.com.vn/tuyen-dung/system-engineer-lam-viec-tai-elcom-tphcm-48552",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-10-28",
+            "quote": "Ưu tiên có kinh nghiệm và kiến thức cơ bản về mạng (CCNA), docker, docker-compose, container, kafka, redis, … Có kinh nghiệm tối ưu cấu hình hệ thống máy chủ ứng dụng, database."
+          }
+        ]
+      },
+      {
+        "id": "azure",
+        "jobs": 16,
+        "jobs_plus": 16,
+        "companies": 13,
+        "citations": [
+          {
+            "job_id": 4100256,
+            "company_slug": "eurofins",
+            "company_name": "Eurofins",
+            "external_id": "744000166595380",
+            "title": "[IT Delivery Center] IT Infrastructure & Application Support Engineer",
+            "url": "https://techjobs.vn/companies/eurofins/jobs/744000166595380",
+            "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000166595380",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-11",
+            "quote": "Azure certification is considered an advantage."
+          },
+          {
+            "job_id": 4078714,
+            "company_slug": "cmcts",
+            "company_name": "CMC TS",
+            "external_id": "5805",
+            "title": "[HN] KỸ SƯ QUẢN TRỊ HỆ THỐNG TỔNG HỢP (SENIOR SYSTEM ADMINISTRATOR)",
+            "url": "https://techjobs.vn/companies/cmcts/jobs/5805",
+            "apply_url": "https://careers.cmcts.com.vn/job/hn-ky-su-quan-tri-he-thong-tong-hop-senior-system-administrator-5805",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-02",
+            "quote": "Ưu tiên: Có các chứng chỉ chuyên ngành như PCNSA/PCNSE, AZ-104, RHCSA/RHCE, CKA/CKAD, CCNP hoặc VCP."
+          },
+          {
+            "job_id": 923941,
+            "company_slug": "customized-energy-solutions",
+            "company_name": "Customized Energy Solutions",
+            "external_id": "744000140478789",
+            "title": "Windows Server Administrator",
+            "url": "https://techjobs.vn/companies/customized-energy-solutions/jobs/744000140478789",
+            "apply_url": "https://jobs.smartrecruiters.com/CustomizedEnergySolutions/744000140478789",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-07-29",
+            "quote": "Industry certifications such as MCSE, AWS SysOps Administrator, Azure Administrator (AZ-104), VMware VCP, or equivalent are highly desirable."
+          }
+        ]
+      },
+      {
+        "id": "ccnp",
+        "jobs": 15,
+        "jobs_plus": 15,
+        "companies": 13,
+        "citations": [
+          {
+            "job_id": 4078714,
+            "company_slug": "cmcts",
+            "company_name": "CMC TS",
+            "external_id": "5805",
+            "title": "[HN] KỸ SƯ QUẢN TRỊ HỆ THỐNG TỔNG HỢP (SENIOR SYSTEM ADMINISTRATOR)",
+            "url": "https://techjobs.vn/companies/cmcts/jobs/5805",
+            "apply_url": "https://careers.cmcts.com.vn/job/hn-ky-su-quan-tri-he-thong-tong-hop-senior-system-administrator-5805",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-02",
+            "quote": "Ưu tiên: Có các chứng chỉ chuyên ngành như PCNSA/PCNSE, AZ-104, RHCSA/RHCE, CKA/CKAD, CCNP hoặc VCP."
+          },
+          {
+            "job_id": 4094319,
+            "company_slug": "vnpt",
+            "company_name": "VNPT",
+            "external_id": "6486",
+            "title": "Kỹ sư Quản Trị Hệ Thống",
+            "url": "https://techjobs.vn/companies/vnpt/jobs/6486",
+            "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/ky-su-quan-tri-he-thong-jid6486.html",
+            "kind": "nice",
+            "seniority": "junior",
+            "seen_at": "2026-12-09",
+            "quote": "Ưu tiên ứng viên có chứng chỉ quốc tế về hệ thống: MCSA, LPI, RHCA, CCNA, CCNP…",
+            "closed": true
+          },
+          {
+            "job_id": 4011072,
+            "company_slug": "viettel",
+            "company_name": "Viettel Group",
+            "external_id": "40678",
+            "title": "Kỹ sư Triển khai hạ tầng",
+            "url": "https://techjobs.vn/companies/viettel/jobs/40678",
+            "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/40678",
+            "kind": "nice",
+            "seniority": "junior",
+            "seen_at": "2026-11-06",
+            "quote": "Có chứng chỉ quốc tế về mạng/hệ thống (CCNA, CCNP, MCSA, RHCSA, AWS/Azure Cloud…) là lợi thế.",
+            "closed": true
+          }
+        ]
+      },
+      {
+        "id": "aws",
+        "jobs": 13,
+        "jobs_plus": 13,
+        "companies": 11,
+        "citations": [
+          {
+            "job_id": 1510752,
+            "company_slug": "vinova",
+            "company_name": "Vinova",
+            "external_id": "399a7f24-7630-4cfc-991b-a102f19e4f1c",
+            "title": "DevSecOps Engineer",
+            "url": "https://techjobs.vn/companies/vinova/jobs/399a7f24-7630-4cfc-991b-a102f19e4f1c",
+            "apply_url": "https://vinova.careers-page.com/jobs/399a7f24-7630-4cfc-991b-a102f19e4f1c",
+            "kind": "nice",
+            "seniority": "unknown",
+            "seen_at": "2026-08-23",
+            "quote": "Certification in AWS Cloud Practitioner (added advantage)"
+          },
+          {
+            "job_id": 923941,
+            "company_slug": "customized-energy-solutions",
+            "company_name": "Customized Energy Solutions",
+            "external_id": "744000140478789",
+            "title": "Windows Server Administrator",
+            "url": "https://techjobs.vn/companies/customized-energy-solutions/jobs/744000140478789",
+            "apply_url": "https://jobs.smartrecruiters.com/CustomizedEnergySolutions/744000140478789",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-07-29",
+            "quote": "Industry certifications such as MCSE, AWS SysOps Administrator, Azure Administrator (AZ-104), VMware VCP, or equivalent are highly desirable."
+          },
+          {
+            "job_id": 4046255,
+            "company_slug": "vietinbank",
+            "company_name": "Vietinbank",
+            "external_id": "TSC202601492T00564",
+            "title": "CV/CVC/CVCC Quản trị hệ thống (Linux)",
+            "url": "https://techjobs.vn/companies/vietinbank/jobs/TSC202601492T00564",
+            "apply_url": "https://tuyendung.vietinbank.vn/thong-tin-tuyen-dung/TSC202601492T00564",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-01-30",
+            "quote": "Có chứng chỉ liên quan đến quản trị hệ thống như Unix/Linux, AWS."
+          }
+        ]
+      },
+      {
+        "id": "lpic",
+        "jobs": 13,
+        "jobs_plus": 12,
+        "companies": 12,
+        "citations": [
+          {
+            "job_id": 4049397,
+            "company_slug": "sunteco",
+            "company_name": "Sunteco",
+            "external_id": "7015",
+            "title": "Kỹ sư hệ thống – System Engineer",
+            "url": "https://techjobs.vn/companies/sunteco/jobs/7015",
+            "apply_url": "https://sunteco.vn/jobs/system-engineer/",
+            "kind": "must",
+            "seniority": "mid",
+            "seen_at": "2026-11-21",
+            "quote": "Kinh nghiệm tối thiểu 2 năm quản trị hệ điều hành Linux (tương đương LPIC-2 hoặc LPIC-3)"
+          },
+          {
+            "job_id": 3936632,
+            "company_slug": "elcom",
+            "company_name": "ELCOM Corporation",
+            "external_id": "ky-su-trien-khai-he-thong-system-engineer-47913",
+            "title": "Kỹ sư triển khai hệ thống (System Engineer)",
+            "url": "https://techjobs.vn/companies/elcom/jobs/ky-su-trien-khai-he-thong-system-engineer-47913",
+            "apply_url": "https://www.elcom.com.vn/tuyen-dung/ky-su-trien-khai-he-thong-system-engineer-47913",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-10-08",
+            "quote": "Ưu tiên ứng viên có chứng chỉ LPI hoặc tương đương."
+          },
+          {
+            "job_id": 3854158,
+            "company_slug": "bioturing",
+            "company_name": "BioTuring",
+            "external_id": "4551",
+            "title": "Systems Infrastructure Engineer—Linux, Cloud & Platform",
+            "url": "https://techjobs.vn/companies/bioturing/jobs/4551",
+            "apply_url": "https://bioturing.com/careers/systems-infrastructure-engineer-linux-cloud-platform/",
+            "kind": "nice",
+            "seniority": "unknown",
+            "seen_at": "2026-09-30",
+            "quote": "Advanced Linux administration, libvirt virtualisation and container runtimes such as Podman (certified with CompTIA Linux+ or LPIC is a plus)."
+          }
+        ]
+      },
+      {
+        "id": "vcp",
+        "jobs": 12,
+        "jobs_plus": 12,
+        "companies": 11,
+        "citations": [
+          {
+            "job_id": 4078714,
+            "company_slug": "cmcts",
+            "company_name": "CMC TS",
+            "external_id": "5805",
+            "title": "[HN] KỸ SƯ QUẢN TRỊ HỆ THỐNG TỔNG HỢP (SENIOR SYSTEM ADMINISTRATOR)",
+            "url": "https://techjobs.vn/companies/cmcts/jobs/5805",
+            "apply_url": "https://careers.cmcts.com.vn/job/hn-ky-su-quan-tri-he-thong-tong-hop-senior-system-administrator-5805",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-02",
+            "quote": "Ưu tiên: Có các chứng chỉ chuyên ngành như PCNSA/PCNSE, AZ-104, RHCSA/RHCE, CKA/CKAD, CCNP hoặc VCP."
+          },
+          {
+            "job_id": 923941,
+            "company_slug": "customized-energy-solutions",
+            "company_name": "Customized Energy Solutions",
+            "external_id": "744000140478789",
+            "title": "Windows Server Administrator",
+            "url": "https://techjobs.vn/companies/customized-energy-solutions/jobs/744000140478789",
+            "apply_url": "https://jobs.smartrecruiters.com/CustomizedEnergySolutions/744000140478789",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-07-29",
+            "quote": "Industry certifications such as MCSE, AWS SysOps Administrator, Azure Administrator (AZ-104), VMware VCP, or equivalent are highly desirable."
+          },
+          {
+            "job_id": 4131292,
+            "company_slug": "etc-technology-systems",
+            "company_name": "Etc Technology Systems",
+            "external_id": "chuyen-vien-quan-tri-he-thong-noi-bo",
+            "title": "Chuyên Viên Quản Trị Hệ Thống - Nội Bộ",
+            "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/chuyen-vien-quan-tri-he-thong-noi-bo",
+            "apply_url": "https://etc.vn/jobs/chuyen-vien-quan-tri-he-thong-noi-bo",
+            "kind": "nice",
+            "seniority": "junior",
+            "seen_at": "2026-06-19",
+            "quote": "Ưu tiên có MCSA/MCSE, LPI, RHCSA/RHCE, VMware VCP hoặc tương đương."
+          }
+        ]
+      },
+      {
+        "id": "rhce",
+        "jobs": 8,
+        "jobs_plus": 8,
+        "companies": 7,
+        "citations": [
+          {
+            "job_id": 4078714,
+            "company_slug": "cmcts",
+            "company_name": "CMC TS",
+            "external_id": "5805",
+            "title": "[HN] KỸ SƯ QUẢN TRỊ HỆ THỐNG TỔNG HỢP (SENIOR SYSTEM ADMINISTRATOR)",
+            "url": "https://techjobs.vn/companies/cmcts/jobs/5805",
+            "apply_url": "https://careers.cmcts.com.vn/job/hn-ky-su-quan-tri-he-thong-tong-hop-senior-system-administrator-5805",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-02",
+            "quote": "Ưu tiên: Có các chứng chỉ chuyên ngành như PCNSA/PCNSE, AZ-104, RHCSA/RHCE, CKA/CKAD, CCNP hoặc VCP."
+          },
+          {
+            "job_id": 4131292,
+            "company_slug": "etc-technology-systems",
+            "company_name": "Etc Technology Systems",
+            "external_id": "chuyen-vien-quan-tri-he-thong-noi-bo",
+            "title": "Chuyên Viên Quản Trị Hệ Thống - Nội Bộ",
+            "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/chuyen-vien-quan-tri-he-thong-noi-bo",
+            "apply_url": "https://etc.vn/jobs/chuyen-vien-quan-tri-he-thong-noi-bo",
+            "kind": "nice",
+            "seniority": "junior",
+            "seen_at": "2026-06-19",
+            "quote": "Ưu tiên có MCSA/MCSE, LPI, RHCSA/RHCE, VMware VCP hoặc tương đương."
+          },
+          {
+            "job_id": 4046291,
+            "company_slug": "vietinbank",
+            "company_name": "Vietinbank",
+            "external_id": "TSC202504347T00402",
+            "title": "CV/CVC Quản trị hệ thống máy chủ Windows, Linux",
+            "url": "https://techjobs.vn/companies/vietinbank/jobs/TSC202504347T00402",
+            "apply_url": "https://tuyendung.vietinbank.vn/thong-tin-tuyen-dung/TSC202504347T00402",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2025-04-18",
+            "quote": "Ưu tiên ứng viên có chứng chỉ như MCSA, MCSE, RHCSA, RHCE hoặc tương đương."
+          }
+        ]
+      }
+    ],
+    "language": [
+      {
+        "id": "toeic",
+        "jobs": 7,
+        "jobs_plus": 3,
+        "companies": 4,
+        "citations": [
+          {
+            "job_id": 4046194,
+            "company_slug": "trung-tam-cong-nghe-thong-tin-mobifone",
+            "company_name": "Trung Tam Cong Nghe Thong Tin Mobifone",
+            "external_id": "1637",
+            "title": "Chuyên viên Quản trị hệ thống",
+            "url": "https://techjobs.vn/companies/trung-tam-cong-nghe-thong-tin-mobifone/jobs/1637",
+            "apply_url": "https://it.mobifone.vn/tuyen_dung/system",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-11-20",
+            "quote": "Tiếng Anh trình độ B. Ưu tiên thí sinh có chứng chỉ tiếng Anh quốc tế: TOEIC, IELTS,… và các chứng chỉ quốc tế khác."
+          },
+          {
+            "job_id": 4028865,
+            "company_slug": "uniqlo",
+            "company_name": "Uniqlo",
+            "external_id": "R00000004183710",
+            "title": "[Production Office] Junior Sustainability - Environment Management Staff",
+            "url": "https://techjobs.vn/companies/uniqlo/jobs/R00000004183710",
+            "apply_url": "https://fastretailing.wd3.myworkdayjobs.com/en-US/headquarter_roles_vn_Uniqlo/job/Vietnam-Production-office/XMLNAME--Production-Office--Junior-Sustainability---Environment-Management-Staff_R00000004183710",
+            "kind": "must",
+            "seniority": "junior",
+            "seen_at": "2026-11-13",
+            "quote": "Business English: TOEIC ≥ 700, IELTS ≥6.5, TOEFL ≥80 or equivalent level. Vietnamese as mother language"
+          },
+          {
+            "job_id": 3943646,
+            "company_slug": "viettel-cyber-security",
+            "company_name": "Viettel Cyber Security",
+            "external_id": "3314",
+            "title": "Deployment and Handover Engineers",
+            "url": "https://techjobs.vn/companies/viettel-cyber-security/jobs/3314",
+            "apply_url": "https://tuyendung.viettelsecurity.com/job/deployment-and-handover-engineers/",
+            "kind": "must",
+            "seniority": "mid",
+            "seen_at": "2026-10-10",
+            "quote": "English proficiency equivalent to TOEIC 650 or higher",
+            "closed": true
+          }
+        ]
+      },
+      {
+        "id": "ielts",
+        "jobs": 5,
+        "jobs_plus": 2,
+        "companies": 3,
+        "citations": [
+          {
+            "job_id": 3974269,
+            "company_slug": "rmit",
+            "company_name": "RMIT University",
+            "external_id": "JR51293",
+            "title": "Audio Visual Specialist",
+            "url": "https://techjobs.vn/companies/rmit/jobs/JR51293",
+            "apply_url": "https://rmit.wd3.myworkdayjobs.com/en-US/RMIT_Careers/job/Ho-Chi-Minh-City/Audio-Visual-Specialist_JR51293",
+            "kind": "must",
+            "seniority": "mid",
+            "seen_at": "2026-12-11",
+            "quote": "For this role, the minimum requirement is IELTS (General) with a score of at least 6.0 (or equivalent, as outlined in the Recruitment, Selection and Onboarding Guidelines)."
+          },
+          {
+            "job_id": 4046194,
+            "company_slug": "trung-tam-cong-nghe-thong-tin-mobifone",
+            "company_name": "Trung Tam Cong Nghe Thong Tin Mobifone",
+            "external_id": "1637",
+            "title": "Chuyên viên Quản trị hệ thống",
+            "url": "https://techjobs.vn/companies/trung-tam-cong-nghe-thong-tin-mobifone/jobs/1637",
+            "apply_url": "https://it.mobifone.vn/tuyen_dung/system",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-11-20",
+            "quote": "Tiếng Anh trình độ B. Ưu tiên thí sinh có chứng chỉ tiếng Anh quốc tế: TOEIC, IELTS,… và các chứng chỉ quốc tế khác."
+          },
+          {
+            "job_id": 4028865,
+            "company_slug": "uniqlo",
+            "company_name": "Uniqlo",
+            "external_id": "R00000004183710",
+            "title": "[Production Office] Junior Sustainability - Environment Management Staff",
+            "url": "https://techjobs.vn/companies/uniqlo/jobs/R00000004183710",
+            "apply_url": "https://fastretailing.wd3.myworkdayjobs.com/en-US/headquarter_roles_vn_Uniqlo/job/Vietnam-Production-office/XMLNAME--Production-Office--Junior-Sustainability---Environment-Management-Staff_R00000004183710",
+            "kind": "must",
+            "seniority": "junior",
+            "seen_at": "2026-11-13",
+            "quote": "Business English: TOEIC ≥ 700, IELTS ≥6.5, TOEFL ≥80 or equivalent level. Vietnamese as mother language"
+          }
+        ]
+      }
+    ]
+  },
   "topics": {
     "linux": {
       "skills": [

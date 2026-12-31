@@ -1,8 +1,8 @@
-// Requests every resource link in topics/ and reports the ones that do not answer.
+// Requests every resource link in topics/ and certifications.json and reports the ones that do not answer.
 //   node scripts/check-links.ts [--topic git]
 
 import { parseArgs } from "./lib/args.ts";
-import { loadTopic, topicIds } from "./lib/content.ts";
+import { loadCertifications, loadTopic, topicIds } from "./lib/content.ts";
 import { LOCALES } from "./lib/types.ts";
 
 const args = parseArgs(process.argv.slice(2));
@@ -14,6 +14,9 @@ for (const id of ids) {
       urls.set(r.url, [...(urls.get(r.url) ?? []), `${id}/${locale}`]);
     }
   }
+}
+if (typeof args.topic !== "string") {
+  for (const c of loadCertifications()) urls.set(c.url, [...(urls.get(c.url) ?? []), `certifications/${c.id}`]);
 }
 
 const HEADERS = { "user-agent": "Mozilla/5.0 (compatible; techjobs-roadmap-link-check)", accept: "text/html,*/*" };
@@ -29,7 +32,9 @@ async function check(url: string): Promise<string | null> {
       // Some sites answer HEAD with 403, 405 or even 404 for a page that GET serves, so only GET decides.
       if (method === "GET") return BLOCKED.has(res.status) ? `blocked:${res.status}` : `HTTP ${res.status}`;
     } catch (error) {
-      if (method === "GET") return (error as Error).message;
+      // ets.org answers with more header bytes than Node accepts; browsers open it fine.
+      const code = ((error as Error).cause as { code?: string } | undefined)?.code;
+      if (method === "GET") return code === "UND_ERR_HEADERS_OVERFLOW" ? "blocked:headers" : (error as Error).message;
     }
   }
   return "unreachable";

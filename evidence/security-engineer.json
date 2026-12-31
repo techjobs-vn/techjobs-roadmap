@@ -28,6 +28,438 @@
     "DevSecOps Engineer": 32,
     "Security Tester / Penetration Tester": 59
   },
+  "certifications": {
+    "jobs": 373,
+    "jobs_any": 227,
+    "rare": false,
+    "professional": [
+      {
+        "id": "oscp",
+        "jobs": 102,
+        "jobs_plus": 91,
+        "companies": 55,
+        "citations": [
+          {
+            "job_id": 3971883,
+            "company_slug": "cake",
+            "company_name": "Cake",
+            "external_id": "208",
+            "title": "Senior Security Engineer (Pentest)",
+            "url": "https://techjobs.vn/companies/cake/jobs/208",
+            "apply_url": "https://cake.vn/tuyen-dung/jobs/Offensive-Security-Engineer",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-24",
+            "quote": "Preferred Certifications: OSCP, OSEP, OSWE, CRTO, GPEN, GXPN, or equivalent. CVEs, bug bounty records, or CTF achievements are a plus."
+          },
+          {
+            "job_id": 4133719,
+            "company_slug": "etc-technology-systems",
+            "company_name": "Etc Technology Systems",
+            "external_id": "danh-gia-an-toan-thong-tin-junior",
+            "title": "Đánh Giá An Toàn thông Tin - Junior",
+            "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/danh-gia-an-toan-thong-tin-junior",
+            "apply_url": "https://etc.vn/jobs/danh-gia-an-toan-thong-tin-junior",
+            "kind": "nice",
+            "seniority": "junior",
+            "seen_at": "2026-12-24",
+            "quote": "Ưu tiên có Chứng chỉ về ANTT như: OSCP, OSCE, GPEN, COMPTIA Pentest+, OSWA, eWPT, eCPPT,... hoặc tương đương."
+          },
+          {
+            "job_id": 4118720,
+            "company_slug": "gft",
+            "company_name": "GFT",
+            "external_id": "1467633033",
+            "title": "Senior Security Engineer (Ho Chi Minh City, VN, 700000)",
+            "url": "https://techjobs.vn/companies/gft/jobs/1467633033",
+            "apply_url": "https://jobs.gft.com/Vietnam/job/Ho-Chi-Minh-City-Senior-Security-Engineer-700000/1467633033/",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-18",
+            "quote": "Security, cloud or blockchain certifications (e.g. OSCP, CSSLP, CKS, cloud security certifications) are a nice to have, but not mandatory."
+          }
+        ]
+      },
+      {
+        "id": "ceh",
+        "jobs": 101,
+        "jobs_plus": 80,
+        "companies": 51,
+        "citations": [
+          {
+            "job_id": 3994930,
+            "company_slug": "tpbank",
+            "company_name": "TPBank - Ngân hàng TMCP Tiên Phong",
+            "external_id": "01000000-8222-46db-f395-08df36799cd2",
+            "title": "Chuyên gia An ninh thông tin (SOC) - Khối Công nghệ Thông tin",
+            "url": "https://techjobs.vn/companies/tpbank/jobs/01000000-8222-46db-f395-08df36799cd2",
+            "apply_url": "https://tuyendung.tpb.vn/vi/jobs/y4G6Dq",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-15",
+            "quote": "+ Có kiến thức về hacking technique, tương đương chứng chỉ CEH."
+          },
+          {
+            "job_id": 4078676,
+            "company_slug": "ocb",
+            "company_name": "OCB - Ngân hàng TMCP Phương Đông",
+            "external_id": "01000000-5da8-128b-e5f2-08df504aedf0",
+            "title": "K.CN&CĐS - P. An toàn thông tin - Security Engineer",
+            "url": "https://techjobs.vn/companies/ocb/jobs/01000000-5da8-128b-e5f2-08df504aedf0",
+            "apply_url": "https://tuyendung.ocb.com.vn/vi/jobs/yJ73kP",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-02",
+            "quote": "Ưu tiên ứng viên có chứng chỉ OSCP, OSWE, CEH, ."
+          },
+          {
+            "job_id": 4065798,
+            "company_slug": "one-mount",
+            "company_name": "One Mount",
+            "external_id": "1179",
+            "title": "Chuyên viên Vận hành An ninh (SOC/SecOps)",
+            "url": "https://techjobs.vn/companies/one-mount/jobs/1179",
+            "apply_url": "https://careers.onemount.com/jobs/1179",
+            "kind": "nice",
+            "seniority": "unknown",
+            "seen_at": "2026-11-27",
+            "quote": "Có các chứng chỉ bảo mật là một lợi thế (ví dụ: CompTIA Security+, CEH, SANS GIAC)."
+          }
+        ]
+      },
+      {
+        "id": "cissp",
+        "jobs": 82,
+        "jobs_plus": 69,
+        "companies": 54,
+        "citations": [
+          {
+            "job_id": 4136028,
+            "company_slug": "prudential",
+            "company_name": "Prudential",
+            "external_id": "26120427",
+            "title": "IT Security Senior Manager (Quản lý Cấp cao An toàn Thông tin)",
+            "url": "https://techjobs.vn/companies/prudential/jobs/26120427",
+            "apply_url": "https://prudential.wd3.myworkdayjobs.com/en-US/prudential/job/Thnh-ph-H-Ch-Minh/IT-Security-Senior-Manager--Qun-l-Cp-cao-An-ton-Thng-tin-_26120427",
+            "kind": "must",
+            "seniority": "lead_plus",
+            "seen_at": "2026-12-25",
+            "quote": "a. CISM/CISSP as mandatory"
+          },
+          {
+            "job_id": 3994927,
+            "company_slug": "tpbank",
+            "company_name": "TPBank - Ngân hàng TMCP Tiên Phong",
+            "external_id": "01000000-8222-46db-4f7d-08df367abba5",
+            "title": "Chuyên viên chính/cao cấp An ninh hạ tầng - Khối Công nghệ Thông tin",
+            "url": "https://techjobs.vn/companies/tpbank/jobs/01000000-8222-46db-4f7d-08df367abba5",
+            "apply_url": "https://tuyendung.tpb.vn/vi/jobs/PxKjBy",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-15",
+            "quote": "Ưu tiên có chứng chỉ về bảo mật như: CCNP Security/CCIE Security, RHCSA/RHCE (OpenShift), CISSP, GCIA/GCIH, Security+…."
+          },
+          {
+            "job_id": 4100222,
+            "company_slug": "elsa",
+            "company_name": "ELSA Speak",
+            "external_id": "8870305",
+            "title": "AI Security Engineering Lead",
+            "url": "https://techjobs.vn/companies/elsa/jobs/8870305",
+            "apply_url": "https://elsa.teamtailor.com/jobs/8870305-ai-security-engineering-lead",
+            "kind": "nice",
+            "seniority": "lead_plus",
+            "seen_at": "2026-12-11",
+            "quote": "Certifications such as OSCP, OSWE, AWS Certified Security – Specialty, CKS, or CISSP."
+          }
+        ]
+      },
+      {
+        "id": "security-plus",
+        "jobs": 48,
+        "jobs_plus": 38,
+        "companies": 31,
+        "citations": [
+          {
+            "job_id": 3994927,
+            "company_slug": "tpbank",
+            "company_name": "TPBank - Ngân hàng TMCP Tiên Phong",
+            "external_id": "01000000-8222-46db-4f7d-08df367abba5",
+            "title": "Chuyên viên chính/cao cấp An ninh hạ tầng - Khối Công nghệ Thông tin",
+            "url": "https://techjobs.vn/companies/tpbank/jobs/01000000-8222-46db-4f7d-08df367abba5",
+            "apply_url": "https://tuyendung.tpb.vn/vi/jobs/PxKjBy",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-15",
+            "quote": "Ưu tiên có chứng chỉ về bảo mật như: CCNP Security/CCIE Security, RHCSA/RHCE (OpenShift), CISSP, GCIA/GCIH, Security+…."
+          },
+          {
+            "job_id": 2944558,
+            "company_slug": "qualgo",
+            "company_name": "Qualgo",
+            "external_id": "3003",
+            "title": "Security Analyst - AI & Automation",
+            "url": "https://techjobs.vn/companies/qualgo/jobs/3003",
+            "apply_url": "https://careers.qualgo.net/jobs/security-analyst-ai-automation-en-3003",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-08",
+            "quote": "CompTIA Security+, CySA+, CASP+"
+          },
+          {
+            "job_id": 4065798,
+            "company_slug": "one-mount",
+            "company_name": "One Mount",
+            "external_id": "1179",
+            "title": "Chuyên viên Vận hành An ninh (SOC/SecOps)",
+            "url": "https://techjobs.vn/companies/one-mount/jobs/1179",
+            "apply_url": "https://careers.onemount.com/jobs/1179",
+            "kind": "nice",
+            "seniority": "unknown",
+            "seen_at": "2026-11-27",
+            "quote": "Có các chứng chỉ bảo mật là một lợi thế (ví dụ: CompTIA Security+, CEH, SANS GIAC)."
+          }
+        ]
+      },
+      {
+        "id": "aws",
+        "jobs": 43,
+        "jobs_plus": 37,
+        "companies": 31,
+        "citations": [
+          {
+            "job_id": 4115588,
+            "company_slug": "techcombank",
+            "company_name": "Techcombank",
+            "external_id": "62441844",
+            "title": "Senior Officer, Information Security (40001098) (TP. Ha Noi, VN)",
+            "url": "https://techjobs.vn/companies/techcombank/jobs/62441844",
+            "apply_url": "https://www.techcombankjobs.com/job/TP_-Ha-Noi-Senior-Officer%2C-Information-Security-%2840001098%29/62441844/",
+            "kind": "must",
+            "seniority": "mid",
+            "seen_at": "2026-12-17",
+            "quote": "Điện toán đám mây: AWS Security hoặc các chứng chỉ AWS liên quan;"
+          },
+          {
+            "job_id": 4100222,
+            "company_slug": "elsa",
+            "company_name": "ELSA Speak",
+            "external_id": "8870305",
+            "title": "AI Security Engineering Lead",
+            "url": "https://techjobs.vn/companies/elsa/jobs/8870305",
+            "apply_url": "https://elsa.teamtailor.com/jobs/8870305-ai-security-engineering-lead",
+            "kind": "nice",
+            "seniority": "lead_plus",
+            "seen_at": "2026-12-11",
+            "quote": "Certifications such as OSCP, OSWE, AWS Certified Security – Specialty, CKS, or CISSP."
+          },
+          {
+            "job_id": 4095298,
+            "company_slug": "one-mount",
+            "company_name": "One Mount",
+            "external_id": "1187",
+            "title": "Network, System Security Engineer",
+            "url": "https://techjobs.vn/companies/one-mount/jobs/1187",
+            "apply_url": "https://careers.onemount.com/jobs/1187",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-09",
+            "quote": "Kinh nghiệm tại sân bay, data center hoặc hạ tầng trọng yếu hoạt động 24/7; chứng chỉ CCNP Security, CCSE, cloud security (CCSP, AWS/Azure Security Specialty, AZ-500) là lợi thế."
+          }
+        ]
+      },
+      {
+        "id": "oswe",
+        "jobs": 43,
+        "jobs_plus": 38,
+        "companies": 36,
+        "citations": [
+          {
+            "job_id": 3971883,
+            "company_slug": "cake",
+            "company_name": "Cake",
+            "external_id": "208",
+            "title": "Senior Security Engineer (Pentest)",
+            "url": "https://techjobs.vn/companies/cake/jobs/208",
+            "apply_url": "https://cake.vn/tuyen-dung/jobs/Offensive-Security-Engineer",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-24",
+            "quote": "Preferred Certifications: OSCP, OSEP, OSWE, CRTO, GPEN, GXPN, or equivalent. CVEs, bug bounty records, or CTF achievements are a plus."
+          },
+          {
+            "job_id": 4113439,
+            "company_slug": "cong-ty-co-phan-thanh-toan-so-mobifone",
+            "company_name": "Cong Ty Co Phan Thanh Toan So Mobifone",
+            "external_id": "RLFDZG",
+            "title": "Senior Application Security Engineer",
+            "url": "https://techjobs.vn/companies/cong-ty-co-phan-thanh-toan-so-mobifone/jobs/RLFDZG",
+            "apply_url": "https://mdpc.vn/jobs/senior-application-security-engineer",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-16",
+            "quote": "Có một trong các chứng chỉ quốc tế: OSCP, OSWE, OSEP hoặc tương đương là lợi thế."
+          },
+          {
+            "job_id": 4100222,
+            "company_slug": "elsa",
+            "company_name": "ELSA Speak",
+            "external_id": "8870305",
+            "title": "AI Security Engineering Lead",
+            "url": "https://techjobs.vn/companies/elsa/jobs/8870305",
+            "apply_url": "https://elsa.teamtailor.com/jobs/8870305-ai-security-engineering-lead",
+            "kind": "nice",
+            "seniority": "lead_plus",
+            "seen_at": "2026-12-11",
+            "quote": "Certifications such as OSCP, OSWE, AWS Certified Security – Specialty, CKS, or CISSP."
+          }
+        ]
+      },
+      {
+        "id": "cism",
+        "jobs": 42,
+        "jobs_plus": 33,
+        "companies": 29,
+        "citations": [
+          {
+            "job_id": 4136028,
+            "company_slug": "prudential",
+            "company_name": "Prudential",
+            "external_id": "26120427",
+            "title": "IT Security Senior Manager (Quản lý Cấp cao An toàn Thông tin)",
+            "url": "https://techjobs.vn/companies/prudential/jobs/26120427",
+            "apply_url": "https://prudential.wd3.myworkdayjobs.com/en-US/prudential/job/Thnh-ph-H-Ch-Minh/IT-Security-Senior-Manager--Qun-l-Cp-cao-An-ton-Thng-tin-_26120427",
+            "kind": "must",
+            "seniority": "lead_plus",
+            "seen_at": "2026-12-25",
+            "quote": "a. CISM/CISSP as mandatory"
+          },
+          {
+            "job_id": 3994930,
+            "company_slug": "tpbank",
+            "company_name": "TPBank - Ngân hàng TMCP Tiên Phong",
+            "external_id": "01000000-8222-46db-f395-08df36799cd2",
+            "title": "Chuyên gia An ninh thông tin (SOC) - Khối Công nghệ Thông tin",
+            "url": "https://techjobs.vn/companies/tpbank/jobs/01000000-8222-46db-f395-08df36799cd2",
+            "apply_url": "https://tuyendung.tpb.vn/vi/jobs/y4G6Dq",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-15",
+            "quote": "+ Ưu tiên có các chứng chỉ về quản lý dự án, chứng chỉ về ATTT (CISSP, CISM, CEH…)"
+          },
+          {
+            "job_id": 952303,
+            "company_slug": "ey",
+            "company_name": "EY",
+            "external_id": "1213713901",
+            "title": "Senior Consultant _ Cyber Security _ Hanoi Office",
+            "url": "https://techjobs.vn/companies/ey/jobs/1213713901",
+            "apply_url": "https://careers.ey.com/ey/job/Ha-Noi-Senior-Consultant-_-Cyber-Security-_-Hanoi-Office/1213713901/",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-10",
+            "quote": "Having industry-recognized professtional certification e.g. CISSP, CISM, CRISC, ISO 27001 Implementor/Auditor, OSCP, OSCE, OSWE, CREST, or equivelant is a plus;"
+          }
+        ]
+      },
+      {
+        "id": "gcih",
+        "jobs": 26,
+        "jobs_plus": 25,
+        "companies": 20,
+        "citations": [
+          {
+            "job_id": 3994492,
+            "company_slug": "cake",
+            "company_name": "Cake",
+            "external_id": "214",
+            "title": "Senior Security Engineer (SOC)",
+            "url": "https://techjobs.vn/companies/cake/jobs/214",
+            "apply_url": "https://cake.vn/tuyen-dung/jobs/SOC-Security-Engineer",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-24",
+            "quote": "Preferred Certifications: GCIH, GCDA, Google Cloud certifications, or equivalent."
+          },
+          {
+            "job_id": 3994927,
+            "company_slug": "tpbank",
+            "company_name": "TPBank - Ngân hàng TMCP Tiên Phong",
+            "external_id": "01000000-8222-46db-4f7d-08df367abba5",
+            "title": "Chuyên viên chính/cao cấp An ninh hạ tầng - Khối Công nghệ Thông tin",
+            "url": "https://techjobs.vn/companies/tpbank/jobs/01000000-8222-46db-4f7d-08df367abba5",
+            "apply_url": "https://tuyendung.tpb.vn/vi/jobs/PxKjBy",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-15",
+            "quote": "Ưu tiên có chứng chỉ về bảo mật như: CCNP Security/CCIE Security, RHCSA/RHCE (OpenShift), CISSP, GCIA/GCIH, Security+…."
+          },
+          {
+            "job_id": 2944558,
+            "company_slug": "qualgo",
+            "company_name": "Qualgo",
+            "external_id": "3003",
+            "title": "Security Analyst - AI & Automation",
+            "url": "https://techjobs.vn/companies/qualgo/jobs/3003",
+            "apply_url": "https://careers.qualgo.net/jobs/security-analyst-ai-automation-en-3003",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-08",
+            "quote": "GIAC certifications (e.g., GCIH, GCIA, GSEC)"
+          }
+        ]
+      }
+    ],
+    "language": [
+      {
+        "id": "toeic",
+        "jobs": 16,
+        "jobs_plus": 2,
+        "companies": 5,
+        "citations": [
+          {
+            "job_id": 4115589,
+            "company_slug": "techcombank",
+            "company_name": "Techcombank",
+            "external_id": "62442144",
+            "title": "Chuyên viên Cao cấp An ninh Thông tin (40001098) (TP. Hà Nội, VN)",
+            "url": "https://techjobs.vn/companies/techcombank/jobs/62442144",
+            "apply_url": "https://www.techcombankjobs.com/job/TP_-H%C3%A0-N%E1%BB%99i-Chuy%C3%AAn-vi%C3%AAn-Cao-c%E1%BA%A5p-An-ninh-Th%C3%B4ng-tin-%2840001098%29/62442144/",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-17",
+            "quote": "Ưu tiên ứng viên có TOEIC từ 550 điểm trở lên hoặc trình độ tương đương."
+          },
+          {
+            "job_id": 4039395,
+            "company_slug": "amaris",
+            "company_name": "Amaris Consulting",
+            "external_id": "45811",
+            "title": "Operation Security Engineer | On-site",
+            "url": "https://techjobs.vn/companies/amaris/jobs/45811",
+            "apply_url": "https://careers.amaris.com/jobs/45811",
+            "kind": "must",
+            "seniority": "junior",
+            "seen_at": "2026-11-17",
+            "quote": "Experience with security technologies or vendors such as Fortinet, Palo Alto, Check Point, F5, CrowdStrike, Trend Micro, or Imperva, with English proficiency equivalent to TOEIC 550 or above."
+          },
+          {
+            "job_id": 3943626,
+            "company_slug": "viettel-cyber-security",
+            "company_name": "Viettel Cyber Security",
+            "external_id": "3895",
+            "title": "SOC Tier 3",
+            "url": "https://techjobs.vn/companies/viettel-cyber-security/jobs/3895",
+            "apply_url": "https://tuyendung.viettelsecurity.com/job/soc-tier-3/",
+            "kind": "must",
+            "seniority": "junior",
+            "seen_at": "2026-10-10",
+            "quote": "English proficiency equivalent to TOEIC 650 or higher"
+          }
+        ]
+      }
+    ]
+  },
   "topics": {
     "networking": {
       "skills": [

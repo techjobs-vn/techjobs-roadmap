@@ -19,6 +19,145 @@
   "jobs_by_role": {
     "Process Quality Assurance (PQA)": 118
   },
+  "certifications": {
+    "jobs": 118,
+    "jobs_any": 19,
+    "rare": false,
+    "professional": [
+      {
+        "id": "six-sigma",
+        "jobs": 7,
+        "jobs_plus": 6,
+        "companies": 7,
+        "citations": [
+          {
+            "job_id": 2471679,
+            "company_slug": "pixelz",
+            "company_name": "Pixelz",
+            "external_id": "quality-assurance-manager",
+            "title": "Quality Assurance Manager",
+            "url": "https://techjobs.vn/companies/pixelz/jobs/quality-assurance-manager",
+            "apply_url": "https://www.pixelz.com/jobs/hanoi/quality-assurance-manager/",
+            "kind": "nice",
+            "seniority": "lead_plus",
+            "seen_at": "2026-09-09",
+            "quote": "Strong Plus: Certification in Six Sigma, Lean, or similar methodologies, with hands-on experience applying structured problem-solving and process improvement frameworks in complex operational environments"
+          },
+          {
+            "job_id": 1186162,
+            "company_slug": "vinrobotics",
+            "company_name": "VinRobotics",
+            "external_id": "qa-lead",
+            "title": "QA Lead",
+            "url": "https://techjobs.vn/companies/vinrobotics/jobs/qa-lead",
+            "apply_url": "https://vinrobotics.net/career/qa-lead",
+            "kind": "nice",
+            "seniority": "lead_plus",
+            "seen_at": "2026-08-17",
+            "quote": "Certified quality professional (ASQ CQE, Six Sigma, or equivalent)."
+          },
+          {
+            "job_id": 4097606,
+            "company_slug": "sapo",
+            "company_name": "Sapo Technology",
+            "external_id": "3775",
+            "title": "Process Quality Assurance (IT)",
+            "url": "https://techjobs.vn/companies/sapo/jobs/3775",
+            "apply_url": "https://tuyendung.sapo.vn/co-hoi-viec-lam/process-quality-assurance-it-a3775.html",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-10",
+            "quote": "Ưu tiên ứng viên có chứng chỉ Scrum, Agile Foundation, Lean Six Sigma Green Belt hoặc ISO 9001:2015 Internal Auditor.",
+            "closed": true
+          }
+        ]
+      },
+      {
+        "id": "istqb",
+        "jobs": 6,
+        "jobs_plus": 5,
+        "companies": 6,
+        "citations": [
+          {
+            "job_id": 4133668,
+            "company_slug": "cardoctor",
+            "company_name": "Cardoctor",
+            "external_id": "quality-control-engineer",
+            "title": "Quality Control Engineer",
+            "url": "https://techjobs.vn/companies/cardoctor/jobs/quality-control-engineer",
+            "apply_url": "https://cardoctor.com.vn/vi/co-hoi-nghe-nghiep/?job_title=Quality%20Control%20Engineer",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-24",
+            "quote": "Có chứng chỉ ISTQB hoặc các chứng chỉ kiểm thử tương đương."
+          },
+          {
+            "job_id": 422906,
+            "company_slug": "techcombank",
+            "company_name": "Techcombank",
+            "external_id": "58637944",
+            "title": "Director, IT Quality Engineering (TP. Ha Noi, VN)",
+            "url": "https://techjobs.vn/companies/techcombank/jobs/58637944",
+            "apply_url": "https://www.techcombankjobs.com/job/TP_-Ha-Noi-Director%2C-IT-Quality-Engineering/58637944/",
+            "kind": "nice",
+            "seniority": "lead_plus",
+            "seen_at": "2026-11-17",
+            "quote": "Having solid testing professional knowledge as ISTQB (International Testing Certificate is preferred) or equivalent knowleadge and experience."
+          },
+          {
+            "job_id": 3757597,
+            "company_slug": "vnpt",
+            "company_name": "VNPT",
+            "external_id": "5125",
+            "title": "Nhân viên kiểm soát chất lượng (QA)",
+            "url": "https://techjobs.vn/companies/vnpt/jobs/5125",
+            "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/nhan-vien-kiem-soat-chat-luong-qa-jid5125.html",
+            "kind": "nice",
+            "seniority": "junior",
+            "seen_at": "2026-10-27",
+            "quote": "Ưu tiên có chứng chỉ ISTQB, CMMi, ISO 9001, CSTE hoặc tương đương."
+          }
+        ]
+      }
+    ],
+    "language": [
+      {
+        "id": "toeic",
+        "jobs": 6,
+        "jobs_plus": 1,
+        "companies": 4,
+        "citations": [
+          {
+            "job_id": 3757597,
+            "company_slug": "vnpt",
+            "company_name": "VNPT",
+            "external_id": "5125",
+            "title": "Nhân viên kiểm soát chất lượng (QA)",
+            "url": "https://techjobs.vn/companies/vnpt/jobs/5125",
+            "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/nhan-vien-kiem-soat-chat-luong-qa-jid5125.html",
+            "kind": "nice",
+            "seniority": "junior",
+            "seen_at": "2026-10-27",
+            "quote": "Tiếng Anh: Nghe, nói, đọc hiểu tài liệu tiếng Anh (Ưu tiên có chứng chỉ tiếng Anh TOEIC 450 trở lên hoặc tương đương)."
+          },
+          {
+            "job_id": 3747719,
+            "company_slug": "fpt-software",
+            "company_name": "FPT Software",
+            "external_id": "572",
+            "title": "Quality Assurance",
+            "url": "https://techjobs.vn/companies/fpt-software/jobs/572",
+            "apply_url": "https://career.fpt-software.com/jobs/quality-assurance",
+            "kind": "must",
+            "seniority": "mid",
+            "seen_at": "2026-09-27",
+            "quote": "Good command of English (equivalent to IELTS 6.5 or TOEIC equivalent).",
+            "closed": true
+          }
+        ]
+      }
+    ]
+  },
   "topics": {
     "iso-9001": {
       "skills": [

@@ -65,6 +65,7 @@ One short paragraph: what it is and why jobs in Vietnam ask for it. No more than
 | Path | What it holds |
 |---|---|
 | `roles.json` | One entry per roadmap: titles, family and the job roles it is built from |
+| `certifications.json` | Certifications searched in JDs: name, issuer, the issuer's own page, spellings |
 | `taxonomy/skills.json` | Skill slugs with labels, aliases (spellings searched in JDs and CVs), category and parents |
 | `topics/<topic>/{vi,en}.md` | Topic text, shared by every roadmap that uses the topic |
 | `roadmaps/<slug>/roadmap.json` | Sections and topics of one roadmap, with the skill slugs each topic stands for |

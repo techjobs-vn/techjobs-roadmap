@@ -3,9 +3,12 @@
 import bundleJson from "../../dist/roadmaps.json";
 import type {
   Bundle,
+  BundleCertification,
   BundleRoadmap,
+  CertificationEvidence,
   Citation,
   Locale,
+  RoadmapCertifications,
   SeniorityBand,
   TopicContent,
   TopicDemand,
@@ -117,6 +120,24 @@ export function boardData(roadmap: BundleRoadmap, locale: Locale): BoardData {
     sections,
     topics,
   };
+}
+
+export type CertificationView = CertificationEvidence & BundleCertification;
+
+export interface CertificationsData extends Omit<RoadmapCertifications, "professional" | "language"> {
+  professional: CertificationView[];
+  language: CertificationView[];
+}
+
+export function certificationsData(roadmap: BundleRoadmap): CertificationsData | null {
+  if (!roadmap.certifications) return null;
+  const named = (items: CertificationEvidence[]) =>
+    items.flatMap((item) => {
+      const certification = bundle.certifications?.[item.id];
+      return certification ? [{ ...item, ...certification }] : [];
+    });
+  const { professional, language, ...counts } = roadmap.certifications;
+  return { ...counts, professional: named(professional), language: named(language) };
 }
 
 /** Site path for a page; Vietnamese lives at the root, English under /en/. */

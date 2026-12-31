@@ -8,6 +8,7 @@ import {
   LOCALES,
   RESOURCE_TYPES,
   type AbroadFile,
+  type Certification,
   type Locale,
   type Localized,
   type Resource,
@@ -25,6 +26,7 @@ export const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..", "..")
 export const paths = {
   roles: join(ROOT, "roles.json"),
   taxonomy: join(ROOT, "taxonomy", "skills.json"),
+  certifications: join(ROOT, "certifications.json"),
   roadmaps: join(ROOT, "roadmaps"),
   topics: join(ROOT, "topics"),
   evidence: join(ROOT, "evidence"),
@@ -48,6 +50,10 @@ export function findRole(slug: string): RoleDef {
 
 export function loadTaxonomy(): Taxonomy {
   return new Taxonomy(readJson<TaxonomyFile>(paths.taxonomy));
+}
+
+export function loadCertifications(): Certification[] {
+  return readJson<{ certifications: Certification[] }>(paths.certifications).certifications;
 }
 
 /** Slugs of roadmaps that have been written (have a roadmap.json). */

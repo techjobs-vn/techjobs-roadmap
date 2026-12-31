@@ -19,6 +19,13 @@
   "jobs_by_role": {
     "Robotics Software Engineer": 96
   },
+  "certifications": {
+    "jobs": 96,
+    "jobs_any": 0,
+    "rare": true,
+    "professional": [],
+    "language": []
+  },
   "topics": {
     "cpp": {
       "skills": [

@@ -21,6 +21,156 @@
   "jobs_by_role": {
     "Site Reliability Engineer (SRE)": 109
   },
+  "certifications": {
+    "jobs": 109,
+    "jobs_any": 15,
+    "rare": false,
+    "professional": [
+      {
+        "id": "cka",
+        "jobs": 10,
+        "jobs_plus": 7,
+        "companies": 8,
+        "citations": [
+          {
+            "job_id": 3228387,
+            "company_slug": "vnpay",
+            "company_name": "VNPAY",
+            "external_id": "724",
+            "title": "Platform Engineer (Site Reliability Engineer)",
+            "url": "https://techjobs.vn/companies/vnpay/jobs/724",
+            "apply_url": "https://tuyendung.vnpay.vn/tuyen-dung/platform-engineer-site-reliability-engineer.html",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-11-11",
+            "quote": "Có các chứng chỉ như LPI, CKA,... là điểm cộng."
+          },
+          {
+            "job_id": 4006316,
+            "company_slug": "base",
+            "company_name": "Base.vn",
+            "external_id": "56247",
+            "title": "[HN/HCM] Senior Site Reliability Engineer (SRE) &#124; Flexible Onboarding",
+            "url": "https://techjobs.vn/companies/base/jobs/56247",
+            "apply_url": "https://careers.base.vn/job/hnhcm-senior-site-reliability-engineer-sre-flexible-onboarding-56247",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-11-04",
+            "quote": "CKA/CKAD, Google Professional Cloud DevOps Engineer."
+          },
+          {
+            "job_id": 3965023,
+            "company_slug": "techcombank",
+            "company_name": "Techcombank",
+            "external_id": "60790944",
+            "title": "Site Reliability Engineer (SRE) (TP. Ha Noi, VN)",
+            "url": "https://techjobs.vn/companies/techcombank/jobs/60790944",
+            "apply_url": "https://www.techcombankjobs.com/job/TP_-Ha-Noi-Site-Reliability-Engineer-%28SRE%29/60790944/",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-10-19",
+            "quote": "Certified Kubernetes Administrator (CKA)"
+          }
+        ]
+      },
+      {
+        "id": "aws",
+        "jobs": 8,
+        "jobs_plus": 4,
+        "companies": 6,
+        "citations": [
+          {
+            "job_id": 4095300,
+            "company_slug": "one-mount",
+            "company_name": "One Mount",
+            "external_id": "1184",
+            "title": "Site Reliability Engineer (SRE), Expert",
+            "url": "https://techjobs.vn/companies/one-mount/jobs/1184",
+            "apply_url": "https://careers.onemount.com/jobs/1184",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-09",
+            "quote": "Public cloud certifications (GCP/ AWS/ Azure)"
+          },
+          {
+            "job_id": 4071492,
+            "company_slug": "opswat",
+            "company_name": "OPSWAT",
+            "external_id": "4034329005",
+            "title": "Junior Site Reliability Engineer",
+            "url": "https://techjobs.vn/companies/opswat/jobs/4034329005",
+            "apply_url": "https://www.opswat.com/jobs/4034329005?gh_jid=4034329005",
+            "kind": "must",
+            "seniority": "junior",
+            "seen_at": "2026-11-29",
+            "quote": "AWS certification, CCNA, CCNP, RHCSA, RHCE, or Kubernetes certifications"
+          },
+          {
+            "job_id": 3965023,
+            "company_slug": "techcombank",
+            "company_name": "Techcombank",
+            "external_id": "60790944",
+            "title": "Site Reliability Engineer (SRE) (TP. Ha Noi, VN)",
+            "url": "https://techjobs.vn/companies/techcombank/jobs/60790944",
+            "apply_url": "https://www.techcombankjobs.com/job/TP_-Ha-Noi-Site-Reliability-Engineer-%28SRE%29/60790944/",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-10-19",
+            "quote": "AWS Certified SysOps Administrator"
+          }
+        ]
+      },
+      {
+        "id": "azure",
+        "jobs": 5,
+        "jobs_plus": 4,
+        "companies": 4,
+        "citations": [
+          {
+            "job_id": 4095300,
+            "company_slug": "one-mount",
+            "company_name": "One Mount",
+            "external_id": "1184",
+            "title": "Site Reliability Engineer (SRE), Expert",
+            "url": "https://techjobs.vn/companies/one-mount/jobs/1184",
+            "apply_url": "https://careers.onemount.com/jobs/1184",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-09",
+            "quote": "Public cloud certifications (GCP/ AWS/ Azure)"
+          },
+          {
+            "job_id": 3965945,
+            "company_slug": "gem-corp",
+            "company_name": "GEM Corporation",
+            "external_id": "sre-devops-engineer-banking",
+            "title": "Middle/Senior SRE/DevOps (Digital Banking)",
+            "url": "https://techjobs.vn/companies/gem-corp/jobs/sre-devops-engineer-banking",
+            "apply_url": "https://gem-corp.tech/careers/sre-devops-engineer-banking",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-10-19",
+            "quote": "Relevant certifications (AWS, Azure, GCP, CKA, CKS, CISSP)"
+          },
+          {
+            "job_id": 794,
+            "company_slug": "vng",
+            "company_name": "VNG",
+            "external_id": "6696",
+            "title": "Senior Platform Engineer (AI Inference & Agent Platform), GreenNode",
+            "url": "https://techjobs.vn/companies/vng/jobs/6696",
+            "apply_url": "https://career.vng.com.vn/en/job-search/detail/6696-senior-platform-engineer-ai-inference-agent-platform-greennode",
+            "kind": "must",
+            "seniority": "senior",
+            "seen_at": "2026-07-29",
+            "quote": "Relevant certifications: CKA, CKAD, CKS, AWS/GCP/Azure, or other cloud and platform credentials.",
+            "closed": true
+          }
+        ]
+      }
+    ],
+    "language": []
+  },
   "topics": {
     "linux": {
       "skills": [

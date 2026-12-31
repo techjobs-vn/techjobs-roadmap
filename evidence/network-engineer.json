@@ -19,6 +19,401 @@
   "jobs_by_role": {
     "Network Engineer": 94
   },
+  "certifications": {
+    "jobs": 94,
+    "jobs_any": 55,
+    "rare": false,
+    "professional": [
+      {
+        "id": "ccnp",
+        "jobs": 39,
+        "jobs_plus": 34,
+        "companies": 28,
+        "citations": [
+          {
+            "job_id": 4128588,
+            "company_slug": "vng",
+            "company_name": "VNG",
+            "external_id": "7020",
+            "title": "Network Intern, GreenNode",
+            "url": "https://techjobs.vn/companies/vng/jobs/7020",
+            "apply_url": "https://career.vng.com.vn/en/job-search/detail/7020-network-intern-greennode-vi",
+            "kind": "nice",
+            "seniority": "intern_fresher",
+            "seen_at": "2026-12-22",
+            "quote": "…về Network liên quan đến Routing, Switching, Security Đã tham gia chương trình đào tạo về network tương đương CCNA, CCNP là một lợi thế Có kiến thức cơ bản về hệ điều hành Linux là một lợi thế Kỹ năng: Giao tiếp, teamwork tốt Chủ động…"
+          },
+          {
+            "job_id": 4083470,
+            "company_slug": "opswat",
+            "company_name": "OPSWAT",
+            "external_id": "4760753005",
+            "title": "Senior Network Engineer",
+            "url": "https://techjobs.vn/companies/opswat/jobs/4760753005",
+            "apply_url": "https://www.opswat.com/jobs/4760753005?gh_jid=4760753005",
+            "kind": "must",
+            "seniority": "senior",
+            "seen_at": "2026-12-04",
+            "quote": "CCNP and PCNSE, or equivalent demonstrated experience."
+          },
+          {
+            "job_id": 4049264,
+            "company_slug": "ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank",
+            "company_name": "Ngan Hang Thuong Mai Tnhh Mtv Ky Nguyen Thinh Vuong Gpbank",
+            "external_id": "15301",
+            "title": "Chuyên gia NETWORK & SECURITY - Tech Leader",
+            "url": "https://techjobs.vn/companies/ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank/jobs/15301",
+            "apply_url": "https://tuyendung.gpbank.com.vn/job/chuyen-gia-network-security-tech-leader-15301",
+            "kind": "nice",
+            "seniority": "lead_plus",
+            "seen_at": "2026-11-21",
+            "quote": "Ưu tiên ứng viên sở hữu các chứng chỉ CCNP/CCIE, Cisco ACI, Fortinet, Palo Alto hoặc các chứng chỉ chuyên sâu về Network & Security tương đương."
+          }
+        ]
+      },
+      {
+        "id": "ccna",
+        "jobs": 30,
+        "jobs_plus": 24,
+        "companies": 25,
+        "citations": [
+          {
+            "job_id": 4128588,
+            "company_slug": "vng",
+            "company_name": "VNG",
+            "external_id": "7020",
+            "title": "Network Intern, GreenNode",
+            "url": "https://techjobs.vn/companies/vng/jobs/7020",
+            "apply_url": "https://career.vng.com.vn/en/job-search/detail/7020-network-intern-greennode-vi",
+            "kind": "nice",
+            "seniority": "intern_fresher",
+            "seen_at": "2026-12-22",
+            "quote": "…thức về Network liên quan đến Routing, Switching, Security Đã tham gia chương trình đào tạo về network tương đương CCNA, CCNP là một lợi thế Có kiến thức cơ bản về hệ điều hành Linux là một lợi thế Kỹ năng: Giao tiếp, teamwork tốt Chủ…"
+          },
+          {
+            "job_id": 4035804,
+            "company_slug": "hd-securities",
+            "company_name": "HD Securities (HDS)",
+            "external_id": "35ac1dbd",
+            "title": "Chuyên viên Infra & Network",
+            "url": "https://techjobs.vn/companies/hd-securities/jobs/35ac1dbd",
+            "apply_url": "https://tuyendung.hdbs.vn/viec-lam/chuyen-vien-infra-network.35ac1dbd.html",
+            "kind": "nice",
+            "seniority": "junior",
+            "seen_at": "2026-11-16",
+            "quote": "Có chứng chỉ chuyên môn như CCNA, CompTIA Network+ hoặc các chứng chỉ tương đương."
+          },
+          {
+            "job_id": 2933804,
+            "company_slug": "shopee",
+            "company_name": "Shopee",
+            "external_id": "J02189041",
+            "title": "Associate Network Operations Engineer - IT, Shopee",
+            "url": "https://techjobs.vn/companies/shopee/jobs/J02189041",
+            "apply_url": "https://careers.shopee.vn/job-detail/136619",
+            "kind": "nice",
+            "seniority": "junior",
+            "seen_at": "2026-09-17",
+            "quote": "Has CCNA certification or equivalent. CCNP / CCIE or any equivalent is a plus"
+          }
+        ]
+      },
+      {
+        "id": "ccie",
+        "jobs": 20,
+        "jobs_plus": 12,
+        "companies": 14,
+        "citations": [
+          {
+            "job_id": 4049264,
+            "company_slug": "ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank",
+            "company_name": "Ngan Hang Thuong Mai Tnhh Mtv Ky Nguyen Thinh Vuong Gpbank",
+            "external_id": "15301",
+            "title": "Chuyên gia NETWORK & SECURITY - Tech Leader",
+            "url": "https://techjobs.vn/companies/ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank/jobs/15301",
+            "apply_url": "https://tuyendung.gpbank.com.vn/job/chuyen-gia-network-security-tech-leader-15301",
+            "kind": "nice",
+            "seniority": "lead_plus",
+            "seen_at": "2026-11-21",
+            "quote": "Ưu tiên ứng viên sở hữu các chứng chỉ CCNP/CCIE, Cisco ACI, Fortinet, Palo Alto hoặc các chứng chỉ chuyên sâu về Network & Security tương đương."
+          },
+          {
+            "job_id": 3974571,
+            "company_slug": "elcom",
+            "company_name": "ELCOM Corporation",
+            "external_id": "senior-network-engineer-service-provideripmpls-46508",
+            "title": "Senior Network Engineer (Service Provider,IP,MPLS)",
+            "url": "https://techjobs.vn/companies/elcom/jobs/senior-network-engineer-service-provideripmpls-46508",
+            "apply_url": "https://www.elcom.com.vn/tuyen-dung/senior-network-engineer-service-provideripmpls-46508",
+            "kind": "must",
+            "seniority": "senior",
+            "seen_at": "2026-10-23",
+            "quote": "CCNP SP, CCIE Service Provider, JNCIE-SP."
+          },
+          {
+            "job_id": 2933804,
+            "company_slug": "shopee",
+            "company_name": "Shopee",
+            "external_id": "J02189041",
+            "title": "Associate Network Operations Engineer - IT, Shopee",
+            "url": "https://techjobs.vn/companies/shopee/jobs/J02189041",
+            "apply_url": "https://careers.shopee.vn/job-detail/136619",
+            "kind": "nice",
+            "seniority": "junior",
+            "seen_at": "2026-09-17",
+            "quote": "Has CCNA certification or equivalent. CCNP / CCIE or any equivalent is a plus"
+          }
+        ]
+      },
+      {
+        "id": "juniper",
+        "jobs": 14,
+        "jobs_plus": 12,
+        "companies": 11,
+        "citations": [
+          {
+            "job_id": 3974571,
+            "company_slug": "elcom",
+            "company_name": "ELCOM Corporation",
+            "external_id": "senior-network-engineer-service-provideripmpls-46508",
+            "title": "Senior Network Engineer (Service Provider,IP,MPLS)",
+            "url": "https://techjobs.vn/companies/elcom/jobs/senior-network-engineer-service-provideripmpls-46508",
+            "apply_url": "https://www.elcom.com.vn/tuyen-dung/senior-network-engineer-service-provideripmpls-46508",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-10-23",
+            "quote": "CCNP / JNCIP-SP hoặc các chứng chỉ tương đương."
+          },
+          {
+            "job_id": 286670,
+            "company_slug": "vnpay",
+            "company_name": "VNPAY",
+            "external_id": "644",
+            "title": "Chuyên Viên Quản Trị Hệ Thống Mạng (Network Engineer)",
+            "url": "https://techjobs.vn/companies/vnpay/jobs/644",
+            "apply_url": "https://tuyendung.vnpay.vn/tuyen-dung/chuyen-vien-quan-tri-he-thong-mang-network-engineer.html",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-08-05",
+            "quote": "Có chứng chỉ JNCIA/JNCIS/JNCIP; có JNCIE hoặc tương đương là lợi thế."
+          },
+          {
+            "job_id": 4131309,
+            "company_slug": "etc-technology-systems",
+            "company_name": "Etc Technology Systems",
+            "external_id": "ky-su-trien-khai-du-an-mang-bao-mat",
+            "title": "Kỹ Sư Triển Khai Dự Án Mạng - Bảo Mật (Postsales NetSec)",
+            "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/ky-su-trien-khai-du-an-mang-bao-mat",
+            "apply_url": "https://etc.vn/jobs/ky-su-trien-khai-du-an-mang-bao-mat",
+            "kind": "nice",
+            "seniority": "junior",
+            "seen_at": "2024-07-10",
+            "quote": "Ưu tiên có chứng chỉ CCNA, CCNP, JNCIA…;"
+          }
+        ]
+      },
+      {
+        "id": "aws",
+        "jobs": 5,
+        "jobs_plus": 4,
+        "companies": 4,
+        "citations": [
+          {
+            "job_id": 4049203,
+            "company_slug": "cong-ty-co-phan-thanh-toan-so-mobifone",
+            "company_name": "Cong Ty Co Phan Thanh Toan So Mobifone",
+            "external_id": "SV9XNO",
+            "title": "Senior/Expert Network Infrastructure Engineer",
+            "url": "https://techjobs.vn/companies/cong-ty-co-phan-thanh-toan-so-mobifone/jobs/SV9XNO",
+            "apply_url": "https://mdpc.vn/jobs/seniorexpert-network-infrastructure-engineer",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-11-21",
+            "quote": "AWS / Azure / Google Cloud Networking certifications",
+            "closed": true
+          },
+          {
+            "job_id": 3816323,
+            "company_slug": "timo",
+            "company_name": "Timo Digital Bank",
+            "external_id": "115243",
+            "title": "Senior Network Engineer",
+            "url": "https://techjobs.vn/companies/timo/jobs/115243",
+            "apply_url": "https://timo.vn/career/senior-network-engineer/",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-09-29",
+            "quote": "Relevant certifications: AWS Certified Advanced Networking – Specialty , Fortinet NSE 4/7 , or CCNP Enterprise/Security .",
+            "closed": true
+          },
+          {
+            "job_id": 3349257,
+            "company_slug": "vietcombank",
+            "company_name": "Vietcombank",
+            "external_id": "59784944",
+            "title": "[2026_TTVHCNTT]_CV quản trị hạ tầng CNTT - Quản trị hệ thống mạng",
+            "url": "https://techjobs.vn/companies/vietcombank/jobs/59784944",
+            "apply_url": "https://tuyendung.vietcombank.com.vn/job/H%C3%A0-N%E1%BB%99i-2026_TTVHCNTT_CV-qu%E1%BA%A3n-tr%E1%BB%8B-h%E1%BA%A1-t%E1%BA%A7ng-CNTT-Qu%E1%BA%A3n-tr%E1%BB%8B-h%E1%BB%87-th%E1%BB%91ng-m%E1%BA%A1ng/59784944/",
+            "kind": "must",
+            "seniority": "unknown",
+            "seen_at": "2026-09-22",
+            "quote": "Chứng chỉ công nghệ: Đã từng tham gia thi đạt ít nhất 1 trong các chứng chỉ CCNA/CCNP/CCIE/ JNCIA/JNCIP/JNCIE/AWS Foundational/Azure fundamentals hoặc tương đương.",
+            "closed": true
+          }
+        ]
+      },
+      {
+        "id": "network-plus",
+        "jobs": 5,
+        "jobs_plus": 5,
+        "companies": 5,
+        "citations": [
+          {
+            "job_id": 4035804,
+            "company_slug": "hd-securities",
+            "company_name": "HD Securities (HDS)",
+            "external_id": "35ac1dbd",
+            "title": "Chuyên viên Infra & Network",
+            "url": "https://techjobs.vn/companies/hd-securities/jobs/35ac1dbd",
+            "apply_url": "https://tuyendung.hdbs.vn/viec-lam/chuyen-vien-infra-network.35ac1dbd.html",
+            "kind": "nice",
+            "seniority": "junior",
+            "seen_at": "2026-11-16",
+            "quote": "Có chứng chỉ chuyên môn như CCNA, CompTIA Network+ hoặc các chứng chỉ tương đương."
+          },
+          {
+            "job_id": 4054671,
+            "company_slug": "acb",
+            "company_name": "ACB",
+            "external_id": "56337",
+            "title": "ACB Insurance - Giám Đốc Hạ Tầng Mạng Và Dịch Vụ Công Nghệ Thông Tin",
+            "url": "https://techjobs.vn/companies/acb/jobs/56337",
+            "apply_url": "https://www.acbjobs.com.vn/job/acb-insurance-giam-doc-ha-tang-mang-va-dich-vu-cong-nghe-thong-tin-56337",
+            "kind": "nice",
+            "seniority": "lead_plus",
+            "seen_at": "2026-11-23",
+            "quote": "Ưu tiên ứng viên có chứng chỉ CCNA, Network+ hoặc tương đương.",
+            "closed": true
+          },
+          {
+            "job_id": 3940512,
+            "company_slug": "cmcts",
+            "company_name": "CMC TS",
+            "external_id": "2576",
+            "title": "[HCM] Network Administrator (onsite)",
+            "url": "https://techjobs.vn/companies/cmcts/jobs/2576",
+            "apply_url": "https://careers.cmcts.com.vn/job/hcm-network-administrator-onsite-2576",
+            "kind": "nice",
+            "seniority": "junior",
+            "seen_at": "2026-10-09",
+            "quote": "Relevant certifications (e.g., CompTIA Network+, Cisco CCNA) are a plus.",
+            "closed": true
+          }
+        ]
+      }
+    ],
+    "language": [
+      {
+        "id": "toeic",
+        "jobs": 8,
+        "jobs_plus": 0,
+        "companies": 3,
+        "citations": [
+          {
+            "job_id": 4011010,
+            "company_slug": "viettel",
+            "company_name": "Viettel Group",
+            "external_id": "43996",
+            "title": "Kỹ sư Tối ưu Dịch vụ Di động (OP)",
+            "url": "https://techjobs.vn/companies/viettel/jobs/43996",
+            "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/43996",
+            "kind": "must",
+            "seniority": "unknown",
+            "seen_at": "2026-11-06",
+            "quote": "Tiếng Anh: TOEIC 650 trở lên hoặc chứng chỉ quốc tế tương đương.",
+            "closed": true
+          },
+          {
+            "job_id": 3214412,
+            "company_slug": "fpt-is",
+            "company_name": "FPT IS",
+            "external_id": "01000000-9f4b-3a44-ed0f-08df178c19c0",
+            "title": "[HCM] Network Security Engineer",
+            "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-9f4b-3a44-ed0f-08df178c19c0",
+            "apply_url": "https://careers.fptis.com/vi/jobs/y3QBWR",
+            "kind": "must",
+            "seniority": "mid",
+            "seen_at": "2026-09-21",
+            "quote": "Sử dụng tốt 4 kỹ năng tiếng Anh, TOEIC từ 650 hoặc tương đương.",
+            "closed": true
+          },
+          {
+            "job_id": 529568,
+            "company_slug": "viettel-hightech",
+            "company_name": "Viettel High Tech",
+            "external_id": "ky-su-mang-vien-thong-4g5g6g",
+            "title": "Kỹ sư mạng vô tuyến 4G 5G 6G",
+            "url": "https://techjobs.vn/companies/viettel-hightech/jobs/ky-su-mang-vien-thong-4g5g6g",
+            "apply_url": "https://viettelhightech.vn/tuyen-dung/ky-su-mang-vien-thong-4g5g6g",
+            "kind": "must",
+            "seniority": "unknown",
+            "seen_at": "2026-08-05",
+            "quote": "Tiếng Anh đạt TOEIC 550 hoặc IELTS tương đương.",
+            "closed": true
+          }
+        ]
+      },
+      {
+        "id": "ielts",
+        "jobs": 6,
+        "jobs_plus": 0,
+        "companies": 3,
+        "citations": [
+          {
+            "job_id": 3969876,
+            "company_slug": "rmit",
+            "company_name": "RMIT University",
+            "external_id": "JR51638",
+            "title": "Network Engineer",
+            "url": "https://techjobs.vn/companies/rmit/jobs/JR51638",
+            "apply_url": "https://rmit.wd3.myworkdayjobs.com/en-US/RMIT_Careers/job/Ho-Chi-Minh-City/Network-Engineer_JR51638",
+            "kind": "must",
+            "seniority": "senior",
+            "seen_at": "2026-10-20",
+            "quote": "English is the language of teaching and communication at RMIT Vietnam. For this role, the minimum requirement is IELTS with a score of at least 6.0 (or equivalent, as outlined in the Recruitment, Selection and Onboarding Guidelines)."
+          },
+          {
+            "job_id": 4011074,
+            "company_slug": "viettel",
+            "company_name": "Viettel Group",
+            "external_id": "40621",
+            "title": "Chuyên viên hạ tầng",
+            "url": "https://techjobs.vn/companies/viettel/jobs/40621",
+            "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/40621",
+            "kind": "must",
+            "seniority": "mid",
+            "seen_at": "2026-11-06",
+            "quote": "Trình độ Tiếng Anh tối thiểu TOEIC 650 điểm/IELTS 5.5 trở lên hoặc chứng chỉ khác tương đương.",
+            "closed": true
+          },
+          {
+            "job_id": 529568,
+            "company_slug": "viettel-hightech",
+            "company_name": "Viettel High Tech",
+            "external_id": "ky-su-mang-vien-thong-4g5g6g",
+            "title": "Kỹ sư mạng vô tuyến 4G 5G 6G",
+            "url": "https://techjobs.vn/companies/viettel-hightech/jobs/ky-su-mang-vien-thong-4g5g6g",
+            "apply_url": "https://viettelhightech.vn/tuyen-dung/ky-su-mang-vien-thong-4g5g6g",
+            "kind": "must",
+            "seniority": "unknown",
+            "seen_at": "2026-08-05",
+            "quote": "Tiếng Anh đạt TOEIC 550 hoặc IELTS tương đương.",
+            "closed": true
+          }
+        ]
+      }
+    ]
+  },
   "topics": {
     "networking": {
       "skills": [

@@ -19,6 +19,158 @@
   "jobs_by_role": {
     "Database Administrator": 62
   },
+  "certifications": {
+    "jobs": 62,
+    "jobs_any": 16,
+    "rare": false,
+    "professional": [
+      {
+        "id": "oracle-database",
+        "jobs": 9,
+        "jobs_plus": 9,
+        "companies": 9,
+        "citations": [
+          {
+            "job_id": 4118494,
+            "company_slug": "gap-global",
+            "company_name": "GAP GLOBAL",
+            "external_id": "190",
+            "title": "Database Administrator",
+            "url": "https://techjobs.vn/companies/gap-global/jobs/190",
+            "apply_url": "https://hrm.gapsoftware.asia/gap/job/database-administrator-190",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-18",
+            "quote": "Có chứng chỉ Oracle (OCA/OCP) hoặc AWS."
+          },
+          {
+            "job_id": 4131296,
+            "company_slug": "etc-technology-systems",
+            "company_name": "Etc Technology Systems",
+            "external_id": "quan-tri-co-so-du-lieu-junior",
+            "title": "Quản Trị Cơ Sở Dữ Liệu - Junior",
+            "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/quan-tri-co-so-du-lieu-junior",
+            "apply_url": "https://etc.vn/jobs/quan-tri-co-so-du-lieu-junior",
+            "kind": "nice",
+            "seniority": "junior",
+            "seen_at": "2026-02-02",
+            "quote": "Ưu tiên có chứng chỉ SQL Server, Oracle OCA/OCP, OCE (RAC, ASM, Data Guard)."
+          },
+          {
+            "job_id": 4046292,
+            "company_slug": "vietinbank",
+            "company_name": "Vietinbank",
+            "external_id": "TSC202504346T00401",
+            "title": "CV/CVC DBA - P.Quản lý hạ tầng CNTT",
+            "url": "https://techjobs.vn/companies/vietinbank/jobs/TSC202504346T00401",
+            "apply_url": "https://tuyendung.vietinbank.vn/thong-tin-tuyen-dung/TSC202504346T00401",
+            "kind": "nice",
+            "seniority": "junior",
+            "seen_at": "2025-04-18",
+            "quote": "…Có kinh nghiệm về lưu trữ, xử lý dữ liệu phân tán, xử lý dữ liệu lớn (IBM Cloud Pak for Data Hadoop, Cloudera, Spark, Elastic Search...) Có chứng chỉ về quản trị CSDL như của AWS, Oracle OCP,....Có khả năng giao tiếp tốt bằng tiếng Anh"
+          }
+        ]
+      },
+      {
+        "id": "aws",
+        "jobs": 7,
+        "jobs_plus": 7,
+        "companies": 6,
+        "citations": [
+          {
+            "job_id": 4118494,
+            "company_slug": "gap-global",
+            "company_name": "GAP GLOBAL",
+            "external_id": "190",
+            "title": "Database Administrator",
+            "url": "https://techjobs.vn/companies/gap-global/jobs/190",
+            "apply_url": "https://hrm.gapsoftware.asia/gap/job/database-administrator-190",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-18",
+            "quote": "Có chứng chỉ Oracle (OCA/OCP) hoặc AWS."
+          },
+          {
+            "job_id": 4046292,
+            "company_slug": "vietinbank",
+            "company_name": "Vietinbank",
+            "external_id": "TSC202504346T00401",
+            "title": "CV/CVC DBA - P.Quản lý hạ tầng CNTT",
+            "url": "https://techjobs.vn/companies/vietinbank/jobs/TSC202504346T00401",
+            "apply_url": "https://tuyendung.vietinbank.vn/thong-tin-tuyen-dung/TSC202504346T00401",
+            "kind": "nice",
+            "seniority": "junior",
+            "seen_at": "2025-04-18",
+            "quote": "…Có kinh nghiệm về lưu trữ, xử lý dữ liệu phân tán, xử lý dữ liệu lớn (IBM Cloud Pak for Data Hadoop, Cloudera, Spark, Elastic Search...) Có chứng chỉ về quản trị CSDL như của AWS, Oracle OCP,....Có khả năng giao tiếp tốt bằng tiếng Anh"
+          },
+          {
+            "job_id": 3955195,
+            "company_slug": "mcredit",
+            "company_name": "Mcredit",
+            "external_id": "01000000-310f-dadb-632f-08df28cfc47c",
+            "title": "Chuyên viên cao cấp Cơ sở dữ liệu (DBA) - Senior Database Officer (SQL, Oracle, PostgreSql, ETL)",
+            "url": "https://techjobs.vn/companies/mcredit/jobs/01000000-310f-dadb-632f-08df28cfc47c",
+            "apply_url": "https://tuyendungmcredit.iviec.vn/vi/jobs/R0Qr3q",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-10-13",
+            "quote": "Chứng chỉ (Ưu tiên): Oracle OCA/OCP, Microsoft Azure Database Administrator, AWS Certified Database – Specialty, PostgreSQL Certified hoặc các chứng chỉ tương đương.",
+            "closed": true
+          }
+        ]
+      },
+      {
+        "id": "azure",
+        "jobs": 5,
+        "jobs_plus": 3,
+        "companies": 4,
+        "citations": [
+          {
+            "job_id": 923944,
+            "company_slug": "customized-energy-solutions",
+            "company_name": "Customized Energy Solutions",
+            "external_id": "744000130352607",
+            "title": "Senior Database Administrator",
+            "url": "https://techjobs.vn/companies/customized-energy-solutions/jobs/744000130352607",
+            "apply_url": "https://jobs.smartrecruiters.com/CustomizedEnergySolutions/744000130352607",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-06-05",
+            "quote": "Relevant certifications such as Microsoft Azure Database Administrator, AWS Database Specialty, PostgreSQL, Oracle, or Databricks certifications are a plus"
+          },
+          {
+            "job_id": 3955195,
+            "company_slug": "mcredit",
+            "company_name": "Mcredit",
+            "external_id": "01000000-310f-dadb-632f-08df28cfc47c",
+            "title": "Chuyên viên cao cấp Cơ sở dữ liệu (DBA) - Senior Database Officer (SQL, Oracle, PostgreSql, ETL)",
+            "url": "https://techjobs.vn/companies/mcredit/jobs/01000000-310f-dadb-632f-08df28cfc47c",
+            "apply_url": "https://tuyendungmcredit.iviec.vn/vi/jobs/R0Qr3q",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-10-13",
+            "quote": "Chứng chỉ (Ưu tiên): Oracle OCA/OCP, Microsoft Azure Database Administrator, AWS Certified Database – Specialty, PostgreSQL Certified hoặc các chứng chỉ tương đương.",
+            "closed": true
+          },
+          {
+            "job_id": 3851603,
+            "company_slug": "acb",
+            "company_name": "ACB",
+            "external_id": "56030",
+            "title": "IT - Database Administrator Specialist (DBA)",
+            "url": "https://techjobs.vn/companies/acb/jobs/56030",
+            "apply_url": "https://www.acbjobs.com.vn/job/it-database-administrator-specialist-dba-56030",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-09-30",
+            "quote": "Microsoft Certified: Azure Database Administrator Associate.",
+            "closed": true
+          }
+        ]
+      }
+    ],
+    "language": []
+  },
   "topics": {
     "sql": {
       "skills": [

@@ -21,6 +21,97 @@
   "jobs_by_role": {
     "Bridge System Engineer": 106
   },
+  "certifications": {
+    "jobs": 106,
+    "jobs_any": 3,
+    "rare": true,
+    "professional": [],
+    "language": [
+      {
+        "id": "jlpt",
+        "jobs": 36,
+        "jobs_plus": 6,
+        "companies": 16,
+        "citations": [
+          {
+            "job_id": 4133176,
+            "company_slug": "bosch",
+            "company_name": "Bosch",
+            "external_id": "744000168830326",
+            "title": "[SO] Requirement Management Support (proficient Japanese + English required)",
+            "url": "https://techjobs.vn/companies/bosch/jobs/744000168830326",
+            "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000168830326",
+            "kind": "must",
+            "seniority": "mid",
+            "seen_at": "2026-12-24",
+            "quote": "Proficient in both Japanese and English speaking and writing skills. (JLPT N2 & IELTS 6.5 or above)"
+          },
+          {
+            "job_id": 4131279,
+            "company_slug": "mynavi-techtus-vietnam",
+            "company_name": "Mynavi Techtus Vietnam",
+            "external_id": "126",
+            "title": "Associate Product Owner (IT Comtor) – Remote",
+            "url": "https://techjobs.vn/companies/mynavi-techtus-vietnam/jobs/126",
+            "apply_url": "https://mynavitechtus.com/vi/jobs/associate-product-owner-remote/",
+            "kind": "must",
+            "seniority": "mid",
+            "seen_at": "2026-12-23",
+            "quote": "Trình độ tiếng Nhật tương đương JLPT N1."
+          },
+          {
+            "job_id": 4112516,
+            "company_slug": "hitachi-digital-services",
+            "company_name": "Hitachi Digital Services",
+            "external_id": "R0155308",
+            "title": "Senior Technical BrSE (in Vietnam)",
+            "url": "https://techjobs.vn/companies/hitachi-digital-services/jobs/R0155308",
+            "apply_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Ho-Chi-Minh-City-Ho-Chi-Minh-Vietnam/Senior-Technical-BrSE--in-Vietnam-_R0155308",
+            "kind": "must",
+            "seniority": "senior",
+            "seen_at": "2026-12-16",
+            "quote": "Japanese: Business/native level (JLPT N2/JLPT N1)."
+          }
+        ]
+      },
+      {
+        "id": "topik",
+        "jobs": 5,
+        "jobs_plus": 0,
+        "companies": 4,
+        "citations": [
+          {
+            "job_id": 4028937,
+            "company_slug": "gem-corp",
+            "company_name": "GEM Corporation",
+            "external_id": "korean-it-comtor",
+            "title": "Korean IT Comtor",
+            "url": "https://techjobs.vn/companies/gem-corp/jobs/korean-it-comtor",
+            "apply_url": "https://gem-corp.tech/careers/korean-it-comtor",
+            "kind": "must",
+            "seniority": "junior",
+            "seen_at": "2026-11-13",
+            "quote": "Korean proficiency at TOPIK Level 5 or higher, with strong listening, speaking, reading and writing skills. You must be able to interpret business and technical discussions in software projects accurately.",
+            "closed": true
+          },
+          {
+            "job_id": 3943572,
+            "company_slug": "vti",
+            "company_name": "VTI Group",
+            "external_id": "2756",
+            "title": "Senior Brse",
+            "url": "https://techjobs.vn/companies/vti/jobs/2756",
+            "apply_url": "https://tuyendung.vti.com.vn/vi-VN/Career/JobDetail/2756",
+            "kind": "must",
+            "seniority": "senior",
+            "seen_at": "2026-10-10",
+            "quote": "Certificate: TOPIK 6 / Opic IH.",
+            "closed": true
+          }
+        ]
+      }
+    ]
+  },
   "topics": {
     "japanese": {
       "skills": [

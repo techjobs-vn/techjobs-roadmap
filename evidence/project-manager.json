@@ -27,6 +27,534 @@
     "Release Manager": 6,
     "Scrum Master / Agile Coach": 49
   },
+  "certifications": {
+    "jobs": 757,
+    "jobs_any": 286,
+    "rare": false,
+    "professional": [
+      {
+        "id": "pmp",
+        "jobs": 250,
+        "jobs_plus": 218,
+        "companies": 101,
+        "citations": [
+          {
+            "job_id": 4136031,
+            "company_slug": "hd-securities",
+            "company_name": "HD Securities (HDS)",
+            "external_id": "35ac28ea",
+            "title": "Project Management Officer (PMO)",
+            "url": "https://techjobs.vn/companies/hd-securities/jobs/35ac28ea",
+            "apply_url": "https://tuyendung.hdbs.vn/viec-lam/project-management-officer-pmo.35ac28ea.html",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-25",
+            "quote": "Sở hữu các chứng chỉ quản trị dự án quốc tế như PMP, PMI-ACP, PRINCE2 hoặc PSM/CSM là một lợi thế lớn."
+          },
+          {
+            "job_id": 4133416,
+            "company_slug": "bss-group",
+            "company_name": "Bss Group",
+            "external_id": "12041",
+            "title": "Associate Project Manager",
+            "url": "https://techjobs.vn/companies/bss-group/jobs/12041",
+            "apply_url": "https://bssgroup.vn/job/associate-project-manager/",
+            "kind": "nice",
+            "seniority": "junior",
+            "seen_at": "2026-12-24",
+            "quote": "Project Management Professional (PMP) certification is a plus"
+          },
+          {
+            "job_id": 4133686,
+            "company_slug": "ghn-logistics",
+            "company_name": "GHN Logistics (Giao Hàng Nặng)",
+            "external_id": "hcm-solution-design-manager-truong-phong-thiet-ke-giai-phap-van-ha",
+            "title": "[HCM] Solution Design Manager - Trưởng Phòng Thiết Kế Giải Pháp Vận Hành",
+            "url": "https://techjobs.vn/companies/ghn-logistics/jobs/hcm-solution-design-manager-truong-phong-thiet-ke-giai-phap-van-ha",
+            "apply_url": "https://giaohangnang.com/blogs/tuyen-dung/hcm-solution-design-manager-truong-phong-thiet-ke-giai-phap-van-ha",
+            "kind": "nice",
+            "seniority": "lead_plus",
+            "seen_at": "2026-12-24",
+            "quote": "PMP or other project management certification is a strong advantage."
+          }
+        ]
+      },
+      {
+        "id": "pmi-acp",
+        "jobs": 75,
+        "jobs_plus": 61,
+        "companies": 48,
+        "citations": [
+          {
+            "job_id": 4136031,
+            "company_slug": "hd-securities",
+            "company_name": "HD Securities (HDS)",
+            "external_id": "35ac28ea",
+            "title": "Project Management Officer (PMO)",
+            "url": "https://techjobs.vn/companies/hd-securities/jobs/35ac28ea",
+            "apply_url": "https://tuyendung.hdbs.vn/viec-lam/project-management-officer-pmo.35ac28ea.html",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-25",
+            "quote": "Sở hữu các chứng chỉ quản trị dự án quốc tế như PMP, PMI-ACP, PRINCE2 hoặc PSM/CSM là một lợi thế lớn."
+          },
+          {
+            "job_id": 4131419,
+            "company_slug": "ngan-hang-tmcp-sai-gon-ha-noi-shb",
+            "company_name": "Ngan Hang Tmcp Sai Gon Ha Noi Shb",
+            "external_id": "35ac2846",
+            "title": "Scrum Master - Khối Ngân hàng số",
+            "url": "https://techjobs.vn/companies/ngan-hang-tmcp-sai-gon-ha-noi-shb/jobs/35ac2846",
+            "apply_url": "https://tuyendung.shb.com.vn/viec-lam/scrum-master-khoi-ngan-hang-so.35ac2846.html",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-23",
+            "quote": "Chứng chỉ PSM, CSM, PMI-ACP, PMP hoặc tương đương"
+          },
+          {
+            "job_id": 4115832,
+            "company_slug": "sacombank",
+            "company_name": "Sacombank",
+            "external_id": "62448644",
+            "title": "CHUYÊN GIA QUẢN TRỊ DANH MỤC DỰ ÁN - PHÒNG QUẢN TRỊ DỰ ÁN - KHỐI CÔNG NGHỆ THÔNG TIN (Thành phố Hồ Chí Minh, VN)",
+            "url": "https://techjobs.vn/companies/sacombank/jobs/62448644",
+            "apply_url": "https://sacombankcareer.com/job/Th%C3%A0nh-ph%E1%BB%91-H%E1%BB%93-Ch%C3%AD-Minh-CHUY%C3%8AN-GIA-QU%E1%BA%A2N-TR%E1%BB%8A-DANH-M%E1%BB%A4C-D%E1%BB%B0-%C3%81N-PH%C3%92NG-QU%E1%BA%A2N-TR%E1%BB%8A-D%E1%BB%B0-%C3%81N-KH%E1%BB%90I-C%C3%94NG-NGH%E1%BB%86-TH%C3%94NG-TIN/62448644/",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-17",
+            "quote": "Có một trong các chứng chỉ sau là lợi thế: Project Management Professional (PMP), PMI Agile Certified Practitioner (PMI-ACP), Certified Scrum Master (CSM), Certified Scrum Professional (CSP), Professional Scrum Master (PSM)."
+          }
+        ]
+      },
+      {
+        "id": "csm",
+        "jobs": 73,
+        "jobs_plus": 57,
+        "companies": 45,
+        "citations": [
+          {
+            "job_id": 4133670,
+            "company_slug": "cardoctor",
+            "company_name": "Cardoctor",
+            "external_id": "scrum-master",
+            "title": "Scrum Master",
+            "url": "https://techjobs.vn/companies/cardoctor/jobs/scrum-master",
+            "apply_url": "https://cardoctor.com.vn/vi/co-hoi-nghe-nghiep/?job_title=Scrum%20Master",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-24",
+            "quote": "Có chứng chỉ Certified Scrum Master là một lợi thế"
+          },
+          {
+            "job_id": 4130820,
+            "company_slug": "bosch",
+            "company_name": "Bosch",
+            "external_id": "744000168678094",
+            "title": "[EAA] Technical Project Manager (TPM - Embedded Domain)",
+            "url": "https://techjobs.vn/companies/bosch/jobs/744000168678094",
+            "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000168678094",
+            "kind": "must",
+            "seniority": "senior",
+            "seen_at": "2026-12-23",
+            "quote": "PMP, PRINCE2, or Agile certification (e.g., CSM)"
+          },
+          {
+            "job_id": 4131419,
+            "company_slug": "ngan-hang-tmcp-sai-gon-ha-noi-shb",
+            "company_name": "Ngan Hang Tmcp Sai Gon Ha Noi Shb",
+            "external_id": "35ac2846",
+            "title": "Scrum Master - Khối Ngân hàng số",
+            "url": "https://techjobs.vn/companies/ngan-hang-tmcp-sai-gon-ha-noi-shb/jobs/35ac2846",
+            "apply_url": "https://tuyendung.shb.com.vn/viec-lam/scrum-master-khoi-ngan-hang-so.35ac2846.html",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-23",
+            "quote": "Chứng chỉ PSM, CSM, PMI-ACP, PMP hoặc tương đương"
+          }
+        ]
+      },
+      {
+        "id": "psm",
+        "jobs": 73,
+        "jobs_plus": 59,
+        "companies": 43,
+        "citations": [
+          {
+            "job_id": 4136031,
+            "company_slug": "hd-securities",
+            "company_name": "HD Securities (HDS)",
+            "external_id": "35ac28ea",
+            "title": "Project Management Officer (PMO)",
+            "url": "https://techjobs.vn/companies/hd-securities/jobs/35ac28ea",
+            "apply_url": "https://tuyendung.hdbs.vn/viec-lam/project-management-officer-pmo.35ac28ea.html",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-25",
+            "quote": "Sở hữu các chứng chỉ quản trị dự án quốc tế như PMP, PMI-ACP, PRINCE2 hoặc PSM/CSM là một lợi thế lớn."
+          },
+          {
+            "job_id": 4131419,
+            "company_slug": "ngan-hang-tmcp-sai-gon-ha-noi-shb",
+            "company_name": "Ngan Hang Tmcp Sai Gon Ha Noi Shb",
+            "external_id": "35ac2846",
+            "title": "Scrum Master - Khối Ngân hàng số",
+            "url": "https://techjobs.vn/companies/ngan-hang-tmcp-sai-gon-ha-noi-shb/jobs/35ac2846",
+            "apply_url": "https://tuyendung.shb.com.vn/viec-lam/scrum-master-khoi-ngan-hang-so.35ac2846.html",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-23",
+            "quote": "Chứng chỉ PSM, CSM, PMI-ACP, PMP hoặc tương đương"
+          },
+          {
+            "job_id": 4115832,
+            "company_slug": "sacombank",
+            "company_name": "Sacombank",
+            "external_id": "62448644",
+            "title": "CHUYÊN GIA QUẢN TRỊ DANH MỤC DỰ ÁN - PHÒNG QUẢN TRỊ DỰ ÁN - KHỐI CÔNG NGHỆ THÔNG TIN (Thành phố Hồ Chí Minh, VN)",
+            "url": "https://techjobs.vn/companies/sacombank/jobs/62448644",
+            "apply_url": "https://sacombankcareer.com/job/Th%C3%A0nh-ph%E1%BB%91-H%E1%BB%93-Ch%C3%AD-Minh-CHUY%C3%8AN-GIA-QU%E1%BA%A2N-TR%E1%BB%8A-DANH-M%E1%BB%A4C-D%E1%BB%B0-%C3%81N-PH%C3%92NG-QU%E1%BA%A2N-TR%E1%BB%8A-D%E1%BB%B0-%C3%81N-KH%E1%BB%90I-C%C3%94NG-NGH%E1%BB%86-TH%C3%94NG-TIN/62448644/",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-17",
+            "quote": "Có một trong các chứng chỉ sau là lợi thế: Project Management Professional (PMP), PMI Agile Certified Practitioner (PMI-ACP), Certified Scrum Master (CSM), Certified Scrum Professional (CSP), Professional Scrum Master (PSM)."
+          }
+        ]
+      },
+      {
+        "id": "prince2",
+        "jobs": 40,
+        "jobs_plus": 36,
+        "companies": 26,
+        "citations": [
+          {
+            "job_id": 4136031,
+            "company_slug": "hd-securities",
+            "company_name": "HD Securities (HDS)",
+            "external_id": "35ac28ea",
+            "title": "Project Management Officer (PMO)",
+            "url": "https://techjobs.vn/companies/hd-securities/jobs/35ac28ea",
+            "apply_url": "https://tuyendung.hdbs.vn/viec-lam/project-management-officer-pmo.35ac28ea.html",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-25",
+            "quote": "Sở hữu các chứng chỉ quản trị dự án quốc tế như PMP, PMI-ACP, PRINCE2 hoặc PSM/CSM là một lợi thế lớn."
+          },
+          {
+            "job_id": 4130820,
+            "company_slug": "bosch",
+            "company_name": "Bosch",
+            "external_id": "744000168678094",
+            "title": "[EAA] Technical Project Manager (TPM - Embedded Domain)",
+            "url": "https://techjobs.vn/companies/bosch/jobs/744000168678094",
+            "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000168678094",
+            "kind": "must",
+            "seniority": "senior",
+            "seen_at": "2026-12-23",
+            "quote": "PMP, PRINCE2, or Agile certification (e.g., CSM)"
+          },
+          {
+            "job_id": 4118512,
+            "company_slug": "hitachi-digital-services",
+            "company_name": "Hitachi Digital Services",
+            "external_id": "R0152242",
+            "title": "Senior PMO Specialist",
+            "url": "https://techjobs.vn/companies/hitachi-digital-services/jobs/R0152242",
+            "apply_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Bac-Ninh-Bc-Ninh-Vietnam/Senior-PMO-Specialist_R0152242",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-18",
+            "quote": "Strong knowledge of Waterfall, Agile, and Scrum methodologies; PMP, PRINCE2, or equivalent certification is highly desirable."
+          }
+        ]
+      },
+      {
+        "id": "safe",
+        "jobs": 20,
+        "jobs_plus": 16,
+        "companies": 14,
+        "citations": [
+          {
+            "job_id": 4046217,
+            "company_slug": "vietinbank",
+            "company_name": "Vietinbank",
+            "external_id": "TSC202611707T00824",
+            "title": "CVCC/CVC Scrum Master/ Senior Scrum Master",
+            "url": "https://techjobs.vn/companies/vietinbank/jobs/TSC202611707T00824",
+            "apply_url": "https://tuyendung.vietinbank.vn/thong-tin-tuyen-dung/TSC202611707T00824",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-11-17",
+            "quote": "Ưu tiên các ứng viên có có ít nhất một trong các chứng chỉ quốc tế: Certified Scrum Professional (CSP), Certified Agile Coach (ICP-ACC / ICP-CAT), SAFe Agilist (SA), Professional Scrum Master II/III (PSM II/III), PMP, PMI."
+          },
+          {
+            "job_id": 102991,
+            "company_slug": "one-mount",
+            "company_name": "One Mount",
+            "external_id": "1065",
+            "title": "Scrum Master/Scrum Coach",
+            "url": "https://techjobs.vn/companies/one-mount/jobs/1065",
+            "apply_url": "https://careers.onemount.com/jobs/1065",
+            "kind": "must",
+            "seniority": "senior",
+            "seen_at": "2026-11-13",
+            "quote": "Mandatory advanced Scrum certifications (e.g., PSM II, A-CSM) or Scaling Agile certifications (e.g., SAFe SM, LeSS, Nexus)."
+          },
+          {
+            "job_id": 4025894,
+            "company_slug": "hd-securities",
+            "company_name": "HD Securities (HDS)",
+            "external_id": "35ac1d0d",
+            "title": "Chuyên viên PMO",
+            "url": "https://techjobs.vn/companies/hd-securities/jobs/35ac1d0d",
+            "apply_url": "https://tuyendung.hdbs.vn/viec-lam/chuyen-vien-pmo.35ac1d0d.html",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-11-12",
+            "quote": "Có chứng chỉ PMP, CAPM, PRINCE2, PSM hoặc SAFe."
+          }
+        ]
+      },
+      {
+        "id": "capm",
+        "jobs": 15,
+        "jobs_plus": 15,
+        "companies": 11,
+        "citations": [
+          {
+            "job_id": 4109941,
+            "company_slug": "gem-corp",
+            "company_name": "GEM Corporation",
+            "external_id": "project-manager-japan-market",
+            "title": "Project Manager (Japan market)",
+            "url": "https://techjobs.vn/companies/gem-corp/jobs/project-manager-japan-market",
+            "apply_url": "https://gem-corp.tech/careers/project-manager-japan-market",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-15",
+            "quote": "Project management certifications (PMP, PMI-ACP, PSM, CAPM, etc.)"
+          },
+          {
+            "job_id": 625132,
+            "company_slug": "crossian",
+            "company_name": "Crossian",
+            "external_id": "bac059fc-459a-41db-b76e-ab61a3e31e8d",
+            "title": "Project Coordinator (Supply Chain Operations)",
+            "url": "https://techjobs.vn/companies/crossian/jobs/bac059fc-459a-41db-b76e-ab61a3e31e8d",
+            "apply_url": "https://talent.cake.hr/jobs/bac059fc-459a-41db-b76e-ab61a3e31e8d",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-09",
+            "quote": "Certified Project Management Professional (PMP, PMI-ACP, CAPM, PfPM, PgPM...) is a plus."
+          },
+          {
+            "job_id": 4089996,
+            "company_slug": "amaris",
+            "company_name": "Amaris Consulting",
+            "external_id": "45986",
+            "title": "Project Manager | On-site",
+            "url": "https://techjobs.vn/companies/amaris/jobs/45986",
+            "apply_url": "https://careers.amaris.com/jobs/45986",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-07",
+            "quote": "PMP, CAPM, PfMP, or an equivalent project management certification."
+          }
+        ]
+      },
+      {
+        "id": "aws",
+        "jobs": 8,
+        "jobs_plus": 6,
+        "companies": 7,
+        "citations": [
+          {
+            "job_id": 4078659,
+            "company_slug": "ntq-solution",
+            "company_name": "NTQ Solution",
+            "external_id": "project-manager-jp",
+            "title": "Project Manager JP",
+            "url": "https://techjobs.vn/companies/ntq-solution/jobs/project-manager-jp",
+            "apply_url": "https://career.ntq.com.vn/career/project-manager-jp",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-02",
+            "quote": "Có chứng chỉ AWS / Claude là 1 lợi thế là một lợi thế."
+          },
+          {
+            "job_id": 3962295,
+            "company_slug": "vinova",
+            "company_name": "Vinova",
+            "external_id": "6fe8cf6a-6cfe-408b-8e26-ffd5c57f987e",
+            "title": "Delivery Manager",
+            "url": "https://techjobs.vn/companies/vinova/jobs/6fe8cf6a-6cfe-408b-8e26-ffd5c57f987e",
+            "apply_url": "https://vinova.careers-page.com/jobs/6fe8cf6a-6cfe-408b-8e26-ffd5c57f987e",
+            "kind": "nice",
+            "seniority": "lead_plus",
+            "seen_at": "2026-10-16",
+            "quote": "Certifications: PMP, PMI-ACP, PSM/CSM, PRINCE2, or AWS/Azure architecture certifications."
+          },
+          {
+            "job_id": 834336,
+            "company_slug": "tyme",
+            "company_name": "Tyme / GoTymeX",
+            "external_id": "2C79F98C4B",
+            "title": "Technical Scrum Master",
+            "url": "https://techjobs.vn/companies/tyme/jobs/2C79F98C4B",
+            "apply_url": "https://apply.workable.com/j/2C79F98C4B",
+            "kind": "must",
+            "seniority": "mid",
+            "seen_at": "2026-08-12",
+            "quote": "AWS Cloud essential, AWS Certified Practitioner"
+          }
+        ]
+      }
+    ],
+    "language": [
+      {
+        "id": "ielts",
+        "jobs": 34,
+        "jobs_plus": 6,
+        "companies": 11,
+        "citations": [
+          {
+            "job_id": 4125937,
+            "company_slug": "rmit",
+            "company_name": "RMIT University",
+            "external_id": "JR52886",
+            "title": "Coordinator, Events and Communication",
+            "url": "https://techjobs.vn/companies/rmit/jobs/JR52886",
+            "apply_url": "https://rmit.wd3.myworkdayjobs.com/en-US/RMIT_Careers/job/Ho-Chi-Minh-City/Coordinator--Events-and-Communication_JR52886",
+            "kind": "must",
+            "seniority": "mid",
+            "seen_at": "2026-12-21",
+            "quote": "For this role, the minimum requirement is IELTS (General) with a score of at least 6.0 (or equivalent, as outlined in the Recruitment, Selection and Onboarding Guidelines)."
+          },
+          {
+            "job_id": 625132,
+            "company_slug": "crossian",
+            "company_name": "Crossian",
+            "external_id": "bac059fc-459a-41db-b76e-ab61a3e31e8d",
+            "title": "Project Coordinator (Supply Chain Operations)",
+            "url": "https://techjobs.vn/companies/crossian/jobs/bac059fc-459a-41db-b76e-ab61a3e31e8d",
+            "apply_url": "https://talent.cake.hr/jobs/bac059fc-459a-41db-b76e-ab61a3e31e8d",
+            "kind": "must",
+            "seniority": "mid",
+            "seen_at": "2026-12-09",
+            "quote": "Proficiency in English is essential (IELTS 7+)."
+          },
+          {
+            "job_id": 4046197,
+            "company_slug": "trung-tam-cong-nghe-thong-tin-mobifone",
+            "company_name": "Trung Tam Cong Nghe Thong Tin Mobifone",
+            "external_id": "1362445",
+            "title": "Chuyên viên quản lý dự án phần mềm",
+            "url": "https://techjobs.vn/companies/trung-tam-cong-nghe-thong-tin-mobifone/jobs/1362445",
+            "apply_url": "https://it.mobifone.vn/tuyen_dung/project-manager-2",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-11-20",
+            "quote": "Tiếng Anh trình độ B. Ưu tiên thí sinh có chứng chỉ tiếng Anh quốc tế: TOEIC, IELTS,… và các chứng chỉ quốc tế khác"
+          }
+        ]
+      },
+      {
+        "id": "jlpt",
+        "jobs": 17,
+        "jobs_plus": 3,
+        "companies": 11,
+        "citations": [
+          {
+            "job_id": 4109941,
+            "company_slug": "gem-corp",
+            "company_name": "GEM Corporation",
+            "external_id": "project-manager-japan-market",
+            "title": "Project Manager (Japan market)",
+            "url": "https://techjobs.vn/companies/gem-corp/jobs/project-manager-japan-market",
+            "apply_url": "https://gem-corp.tech/careers/project-manager-japan-market",
+            "kind": "must",
+            "seniority": "senior",
+            "seen_at": "2026-12-15",
+            "quote": "Experience working with Japanese clients; Japanese proficiency equivalent to JLPT N2 or above, or good English communication skills"
+          },
+          {
+            "job_id": 4020613,
+            "company_slug": "ominext",
+            "company_name": "Ominext",
+            "external_id": "project-manager-jlpt-n2-n1",
+            "title": "Project Manager (JLPT N2/N1)",
+            "url": "https://techjobs.vn/companies/ominext/jobs/project-manager-jlpt-n2-n1",
+            "apply_url": "https://tuyendung.omigroup.vn/r/project-manager-jlpt-n2-n1.html",
+            "kind": "must",
+            "seniority": "lead_plus",
+            "seen_at": "2026-11-10",
+            "quote": "Project Manager (JLPT N2/N1)"
+          },
+          {
+            "job_id": 3952556,
+            "company_slug": "smartosc",
+            "company_name": "SmartOSC",
+            "external_id": "33248",
+            "title": "Senior Project Manager (Japanese)",
+            "url": "https://techjobs.vn/companies/smartosc/jobs/33248",
+            "apply_url": "https://careers.smartosc.com/job/senior-project-manager-japanese/",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-10-12",
+            "quote": "Business-level Japanese (JLPT N2 or above; N1 strongly preferred) – able to lead client meetings, negotiate, and report in Japanese."
+          }
+        ]
+      },
+      {
+        "id": "toeic",
+        "jobs": 6,
+        "jobs_plus": 2,
+        "companies": 5,
+        "citations": [
+          {
+            "job_id": 4046197,
+            "company_slug": "trung-tam-cong-nghe-thong-tin-mobifone",
+            "company_name": "Trung Tam Cong Nghe Thong Tin Mobifone",
+            "external_id": "1362445",
+            "title": "Chuyên viên quản lý dự án phần mềm",
+            "url": "https://techjobs.vn/companies/trung-tam-cong-nghe-thong-tin-mobifone/jobs/1362445",
+            "apply_url": "https://it.mobifone.vn/tuyen_dung/project-manager-2",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-11-20",
+            "quote": "Tiếng Anh trình độ B. Ưu tiên thí sinh có chứng chỉ tiếng Anh quốc tế: TOEIC, IELTS,… và các chứng chỉ quốc tế khác"
+          },
+          {
+            "job_id": 3912579,
+            "company_slug": "elcom",
+            "company_name": "ELCOM Corporation",
+            "external_id": "project-manager-si-project-1742451834",
+            "title": "Project Manager (SI Project)",
+            "url": "https://techjobs.vn/companies/elcom/jobs/project-manager-si-project-1742451834",
+            "apply_url": "https://www.elcom.com.vn/tuyen-dung/project-manager-si-project-1742451834",
+            "kind": "must",
+            "seniority": "junior",
+            "seen_at": "2026-10-01",
+            "quote": "Tiếng Anh giao tiếp (tối thiểu TOEIC 600)",
+            "closed": true
+          },
+          {
+            "job_id": 3220179,
+            "company_slug": "hblab",
+            "company_name": "HBLAB",
+            "external_id": "front-project-manager-song-ngu-nhat-anh",
+            "title": "Front Project Manager (song ngữ Nhật – Anh)",
+            "url": "https://techjobs.vn/companies/hblab/jobs/front-project-manager-song-ngu-nhat-anh",
+            "apply_url": "https://hblab.vn/job/front-project-manager-song-ngu-nhat-anh",
+            "kind": "must",
+            "seniority": "unknown",
+            "seen_at": "2026-09-21",
+            "quote": "Tiếng Nhật JLPT N1 và tiếng Anh TOEIC từ 850 trở lên hoặc năng lực tương đương; sử dụng được hai ngôn ngữ trong công việc;",
+            "closed": true
+          }
+        ]
+      }
+    ]
+  },
   "topics": {
     "project-management": {
       "skills": [
@@ -4134,192 +4662,6 @@
           "seniority": "mid",
           "seen_at": "2026-11-19",
           "quote": "This is a hands-on individual contributor role requiring both strong technical skills and proven program management capabilities in the advanced manufacturing industry."
-        }
-      ]
-    },
-    "pm-certifications": {
-      "skills": [
-        "pm-certifications"
-      ],
-      "tier": "optional",
-      "tier_by_level": {
-        "junior": "optional",
-        "mid": "recommended",
-        "senior": "recommended",
-        "lead_plus": "optional"
-      },
-      "demand": {
-        "jobs_must": 12,
-        "jobs_nice": 76,
-        "jobs_any": 88,
-        "pct_must": 0.016,
-        "pct_any": 0.116,
-        "by_seniority": {
-          "intern_fresher": 0,
-          "junior": 4,
-          "mid": 25,
-          "senior": 37,
-          "lead_plus": 19,
-          "unknown": 3
-        },
-        "must_by_seniority": {
-          "intern_fresher": 0,
-          "junior": 0,
-          "mid": 3,
-          "senior": 7,
-          "lead_plus": 1,
-          "unknown": 1
-        },
-        "by_role": {
-          "Project Manager": 73,
-          "Program Manager / PMO": 11,
-          "Scrum Master / Agile Coach": 4
-        },
-        "top_cities": [
-          {
-            "city": "hanoi",
-            "jobs": 40
-          },
-          {
-            "city": "ho-chi-minh-city",
-            "jobs": 34
-          },
-          {
-            "city": "da-nang",
-            "jobs": 4
-          }
-        ]
-      },
-      "citations": [
-        {
-          "job_id": 4047410,
-          "company_slug": "vti",
-          "company_name": "VTI Group",
-          "external_id": "2866",
-          "title": "Senior Managing Project Manager",
-          "url": "https://techjobs.vn/companies/vti/jobs/2866",
-          "apply_url": "https://tuyendung.vti.com.vn/vi-VN/Career/JobDetail/2866",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-20",
-          "quote": "Hiểu biết sâu sắc về các phương pháp quản lý dự án (ví dụ: Agile, Waterfall, PRINCE2)."
-        },
-        {
-          "job_id": 4133416,
-          "company_slug": "bss-group",
-          "company_name": "Bss Group",
-          "external_id": "12041",
-          "title": "Associate Project Manager",
-          "url": "https://techjobs.vn/companies/bss-group/jobs/12041",
-          "apply_url": "https://bssgroup.vn/job/associate-project-manager/",
-          "kind": "nice",
-          "seniority": "junior",
-          "seen_at": "2026-12-24",
-          "quote": "Project Management Professional (PMP) certification is a plus"
-        },
-        {
-          "job_id": 4130820,
-          "company_slug": "bosch",
-          "company_name": "Bosch",
-          "external_id": "744000168678094",
-          "title": "[EAA] Technical Project Manager (TPM - Embedded Domain)",
-          "url": "https://techjobs.vn/companies/bosch/jobs/744000168678094",
-          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000168678094",
-          "kind": "nice",
-          "seniority": "senior",
-          "seen_at": "2026-12-23",
-          "quote": "PMP, PRINCE2, or Agile certification (e.g., CSM)"
-        },
-        {
-          "job_id": 4118023,
-          "company_slug": "hitachi-digital-services",
-          "company_name": "Hitachi Digital Services",
-          "external_id": "R0155964",
-          "title": "Project Director",
-          "url": "https://techjobs.vn/companies/hitachi-digital-services/jobs/R0155964",
-          "apply_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Ho-Chi-Minh-City-Ho-Chi-Minh-Vietnam/Project-Director_R0155964",
-          "kind": "nice",
-          "seniority": "lead_plus",
-          "seen_at": "2026-12-18",
-          "quote": "Strong understanding of various project management methodologies (e.g., Agile, Waterfall, Scrum). PMP or equivalent certification highly desirable."
-        },
-        {
-          "job_id": 4115607,
-          "company_slug": "hitachi-vantara-vn",
-          "company_name": "Hitachi Vantara Vietnam",
-          "external_id": "R0147506",
-          "title": "Project Manager MEP Construction",
-          "url": "https://techjobs.vn/companies/hitachi-vantara-vn/jobs/R0147506",
-          "apply_url": "https://careers.hitachi.com/jobs/project-manager-mep-construction/job/R0147506",
-          "kind": "nice",
-          "seniority": "mid",
-          "seen_at": "2026-12-17",
-          "quote": "PMP certification is prefered; additional certifications in construction management, contract administration, or sustainability are highly advantageous."
-        },
-        {
-          "job_id": 4112274,
-          "company_slug": "vinova",
-          "company_name": "Vinova",
-          "external_id": "893d78de-39c9-4874-b77f-4f4d57d5fd3a",
-          "title": "PMO Lead",
-          "url": "https://techjobs.vn/companies/vinova/jobs/893d78de-39c9-4874-b77f-4f4d57d5fd3a",
-          "apply_url": "https://vinova.careers-page.com/jobs/893d78de-39c9-4874-b77f-4f4d57d5fd3a",
-          "kind": "nice",
-          "seniority": "lead_plus",
-          "seen_at": "2026-12-16",
-          "quote": "PMP, PRINCE2, or other recognized project management certifications."
-        },
-        {
-          "job_id": 4112750,
-          "company_slug": "ntt-limited",
-          "company_name": "NTT Ltd",
-          "external_id": "R-153887-1",
-          "title": "Project Manager (Japanese & English Speaking)",
-          "url": "https://techjobs.vn/companies/ntt-limited/jobs/R-153887-1",
-          "apply_url": "https://nttlimited.wd3.myworkdayjobs.com/en-US/NTT_Careers/job/Ho-Chi-Minh-Vietnam/Project-Manager--Japanese---English-Speaking-_R-153887-1",
-          "kind": "nice",
-          "seniority": "senior",
-          "seen_at": "2026-12-16",
-          "quote": "Project management certifications (e.g., PMP) are preferred."
-        },
-        {
-          "job_id": 4109954,
-          "company_slug": "gem-corp",
-          "company_name": "GEM Corporation",
-          "external_id": "project-manager-korean-speaking",
-          "title": "Project Manager (Korean-Speaking)",
-          "url": "https://techjobs.vn/companies/gem-corp/jobs/project-manager-korean-speaking",
-          "apply_url": "https://gem-corp.tech/careers/project-manager-korean-speaking",
-          "kind": "nice",
-          "seniority": "mid",
-          "seen_at": "2026-12-15",
-          "quote": "PMP certificate"
-        },
-        {
-          "job_id": 4097624,
-          "company_slug": "kyanon-digital",
-          "company_name": "Kyanon Digital",
-          "external_id": "project-manager",
-          "title": "Project Manager",
-          "url": "https://techjobs.vn/companies/kyanon-digital/jobs/project-manager",
-          "apply_url": "https://kyanon.digital/careers/project-manager/",
-          "kind": "nice",
-          "seniority": "mid",
-          "seen_at": "2026-12-10",
-          "quote": "Certification in Agile / PMP"
-        },
-        {
-          "job_id": 4095098,
-          "company_slug": "manulife-vietnam",
-          "company_name": "Manulife Vietnam",
-          "external_id": "JR26120551",
-          "title": "IT Project Manager",
-          "url": "https://techjobs.vn/companies/manulife-vietnam/jobs/JR26120551",
-          "apply_url": "https://careers.manulife.com/vn/vi/job/JR26120551",
-          "kind": "nice",
-          "seniority": "senior",
-          "seen_at": "2026-12-09",
-          "quote": "PMP certifications"
         }
       ]
     },

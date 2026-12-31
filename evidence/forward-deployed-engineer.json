@@ -33,6 +33,13 @@
     "LLM / Generative AI Engineer": 1,
     "Abroad": 126
   },
+  "certifications": {
+    "jobs": 13,
+    "jobs_any": 0,
+    "rare": true,
+    "professional": [],
+    "language": []
+  },
   "topics": {
     "python": {
       "skills": [

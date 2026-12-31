@@ -156,6 +156,43 @@ export interface Citation {
   closed?: true;
 }
 
+/** One entry of certifications.json. */
+export interface Certification {
+  id: string;
+  name: string;
+  issuer: string;
+  /** The issuer's own page. */
+  url: string;
+  kind: "professional" | "language";
+  /** Spellings searched in the JDs, case-sensitive. */
+  terms: string[];
+  /** The terms also name a skill or a framework (AWS, ITIL): count them only next to "certified", "chứng chỉ"… */
+  needs_word?: true;
+  /** The issuer no longer offers it, though JDs still name it. */
+  retired?: true;
+}
+
+export interface CertificationEvidence {
+  id: string;
+  /** Jobs naming it as something the candidate has. */
+  jobs: number;
+  /** Those of them whose JD calls it a plus. The rest do not say, so they are not all strict requirements. */
+  jobs_plus: number;
+  companies: number;
+  citations: Citation[];
+}
+
+export interface RoadmapCertifications {
+  /** Jobs whose text was searched: the denominator. */
+  jobs: number;
+  /** Jobs naming any professional certification in certifications.json. */
+  jobs_any: number;
+  /** So few JDs name one that a reader need not sit an exam to apply. */
+  rare: boolean;
+  professional: CertificationEvidence[];
+  language: CertificationEvidence[];
+}
+
 export interface TopicDemand {
   jobs_must: number;
   jobs_nice: number;
@@ -203,6 +240,8 @@ export interface RoadmapEvidence {
   /** Levels with enough jobs of their own to rank topics. */
   ranked_levels: SeniorityBand[];
   jobs_by_role: Record<string, number>;
+  /** Missing from evidence written before certifications were counted. */
+  certifications?: RoadmapCertifications;
   topics: Record<string, TopicEvidence>;
 }
 
@@ -238,7 +277,11 @@ export interface BundleRoadmap {
   jobs_by_role: Record<string, number>;
   sections: BundleSection[];
   choices: RoadmapChoice[];
+  certifications?: RoadmapCertifications;
 }
+
+/** What readers need to show a certification; the search terms stay here. */
+export type BundleCertification = Pick<Certification, "name" | "issuer" | "url" | "retired">;
 
 export interface Bundle {
   schema_version: number;
@@ -247,4 +290,6 @@ export interface Bundle {
   roadmaps: BundleRoadmap[];
   topics: Record<string, Record<Locale, TopicContent>>;
   taxonomy: Record<string, TaxonomySkill>;
+  /** The certifications the roadmaps list, by id. */
+  certifications?: Record<string, BundleCertification>;
 }

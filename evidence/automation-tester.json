@@ -25,6 +25,61 @@
     "Automation Tester": 354,
     "Performance / Load Tester": 10
   },
+  "certifications": {
+    "jobs": 488,
+    "jobs_any": 63,
+    "rare": false,
+    "professional": [
+      {
+        "id": "istqb",
+        "jobs": 61,
+        "jobs_plus": 50,
+        "companies": 42,
+        "citations": [
+          {
+            "job_id": 4133676,
+            "company_slug": "emesoft",
+            "company_name": "Emesoft",
+            "external_id": "quality-control-engineer-middle",
+            "title": "QC Engineer (Middle)",
+            "url": "https://techjobs.vn/companies/emesoft/jobs/quality-control-engineer-middle",
+            "apply_url": "https://www.emesoft.net/careers/quality-control-engineer-middle/",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-24",
+            "quote": "ISTQB Foundation certification or equivalent."
+          },
+          {
+            "job_id": 4107945,
+            "company_slug": "vinrobotics",
+            "company_name": "VinRobotics",
+            "external_id": "test-automation-engineer",
+            "title": "Test Automation Engineer",
+            "url": "https://techjobs.vn/companies/vinrobotics/jobs/test-automation-engineer",
+            "apply_url": "https://vinrobotics.net/career/test-automation-engineer",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-14",
+            "quote": "Certification in software testing (ISTQB, Certified Test Engineer, etc.)."
+          },
+          {
+            "job_id": 4075916,
+            "company_slug": "ntq-solution",
+            "company_name": "NTQ Solution",
+            "external_id": "qa-automation-engineer",
+            "title": "QA AUTOMATION ENGINEER",
+            "url": "https://techjobs.vn/companies/ntq-solution/jobs/qa-automation-engineer",
+            "apply_url": "https://career.ntq.com.vn/career/qa-automation-engineer",
+            "kind": "must",
+            "seniority": "mid",
+            "seen_at": "2026-12-01",
+            "quote": "Chứng chỉ bắt buộc: ISTQB"
+          }
+        ]
+      }
+    ],
+    "language": []
+  },
   "topics": {
     "manual-testing": {
       "skills": [

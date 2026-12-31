@@ -3,7 +3,7 @@ FROM node:22-bookworm-slim
 WORKDIR /app
 ENV NODE_ENV=production
 
-COPY package.json roles.json ./
+COPY package.json roles.json certifications.json ./
 COPY scripts ./scripts
 COPY taxonomy ./taxonomy
 COPY topics ./topics

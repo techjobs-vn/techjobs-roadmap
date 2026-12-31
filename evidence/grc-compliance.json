@@ -26,6 +26,487 @@
     "Compliance Officer / Analyst": 146,
     "IT Auditor / IT Risk Manager": 135
   },
+  "certifications": {
+    "jobs": 363,
+    "jobs_any": 115,
+    "rare": false,
+    "professional": [
+      {
+        "id": "cisa",
+        "jobs": 66,
+        "jobs_plus": 53,
+        "companies": 38,
+        "citations": [
+          {
+            "job_id": 4128366,
+            "company_slug": "bosch",
+            "company_name": "Bosch",
+            "external_id": "744000168457429",
+            "title": "[ICS] Internal Audit Lead",
+            "url": "https://techjobs.vn/companies/bosch/jobs/744000168457429",
+            "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000168457429",
+            "kind": "must",
+            "seniority": "lead_plus",
+            "seen_at": "2026-12-22",
+            "quote": "Professional certification such as Certified Internal Auditor (CIA), Certified Public Accountant (CPA), or Certified Information Systems Auditor (CISA) is highly prefer"
+          },
+          {
+            "job_id": 4125674,
+            "company_slug": "amaris",
+            "company_name": "Amaris Consulting",
+            "external_id": "46138",
+            "title": "IT Auditor | Information Security & ISO 27001",
+            "url": "https://techjobs.vn/companies/amaris/jobs/46138",
+            "apply_url": "https://careers.amaris.com/jobs/46138",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-21",
+            "quote": "Current ISO/IEC 27001 Lead Auditor and Lead Implementer certifications, plus current CISA certification."
+          },
+          {
+            "job_id": 4112696,
+            "company_slug": "vietcap",
+            "company_name": "Vietcap Securities",
+            "external_id": "giam-doc-truong-phong-quan-tri-tinh-lien-tuc-kinh-doanh",
+            "title": "GIÁM ĐỐC/ TRƯỞNG PHÒNG QUẢN TRỊ TÍNH LIÊN TỤC KINH DOANH",
+            "url": "https://techjobs.vn/companies/vietcap/jobs/giam-doc-truong-phong-quan-tri-tinh-lien-tuc-kinh-doanh",
+            "apply_url": "https://www.vietcap.com.vn/co-hoi-nghe-nghiep/giam-doc-truong-phong-quan-tri-tinh-lien-tuc-kinh-doanh",
+            "kind": "must",
+            "seniority": "lead_plus",
+            "seen_at": "2026-12-16",
+            "quote": "Bắt buộc (ít nhất một): MBCI/MBCP, ISO 22301 Lead Auditor, ISO/IEC 27001 LI/LA, CRISC, CISA, PMP, ITIL 4."
+          }
+        ]
+      },
+      {
+        "id": "cissp",
+        "jobs": 34,
+        "jobs_plus": 31,
+        "companies": 25,
+        "citations": [
+          {
+            "job_id": 4110821,
+            "company_slug": "one-mount",
+            "company_name": "One Mount",
+            "external_id": "1193",
+            "title": "Chuyên gia Quản trị rủi ro Công nghệ",
+            "url": "https://techjobs.vn/companies/one-mount/jobs/1193",
+            "apply_url": "https://careers.onemount.com/jobs/1193",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-15",
+            "quote": "Chứng chỉ chuyên môn: Ứng viên sở hữu một trong các chứng chỉ sau là một lợi thế lớn: CRISC , CISA , CISM , CISSP, CIA hoặc các chứng chỉ tương đương."
+          },
+          {
+            "job_id": 3983802,
+            "company_slug": "cake",
+            "company_name": "Cake",
+            "external_id": "211",
+            "title": "Senior Security Engineer (Compliance, GRC)",
+            "url": "https://techjobs.vn/companies/cake/jobs/211",
+            "apply_url": "https://cake.vn/tuyen-dung/jobs/Security-Engineer-Compliance",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-11",
+            "quote": "Preferred Certifications: ISO 27001 LA/LI, CISA, CISSP, CISM, or equivalent."
+          },
+          {
+            "job_id": 952308,
+            "company_slug": "ey",
+            "company_name": "EY",
+            "external_id": "1148853001",
+            "title": "Senior - Technology Assurance - Hanoi Office",
+            "url": "https://techjobs.vn/companies/ey/jobs/1148853001",
+            "apply_url": "https://careers.ey.com/ey/job/Ha-Noi-Senior-Technology-Assurance-Hanoi-Office/1148853001/",
+            "kind": "must",
+            "seniority": "senior",
+            "seen_at": "2026-12-10",
+            "quote": "Achieve or working toward following certification: CISA, CISM, CISSP, CIA or ISO27001"
+          }
+        ]
+      },
+      {
+        "id": "cism",
+        "jobs": 29,
+        "jobs_plus": 26,
+        "companies": 23,
+        "citations": [
+          {
+            "job_id": 4110821,
+            "company_slug": "one-mount",
+            "company_name": "One Mount",
+            "external_id": "1193",
+            "title": "Chuyên gia Quản trị rủi ro Công nghệ",
+            "url": "https://techjobs.vn/companies/one-mount/jobs/1193",
+            "apply_url": "https://careers.onemount.com/jobs/1193",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-15",
+            "quote": "Chứng chỉ chuyên môn: Ứng viên sở hữu một trong các chứng chỉ sau là một lợi thế lớn: CRISC , CISA , CISM , CISSP, CIA hoặc các chứng chỉ tương đương."
+          },
+          {
+            "job_id": 3983802,
+            "company_slug": "cake",
+            "company_name": "Cake",
+            "external_id": "211",
+            "title": "Senior Security Engineer (Compliance, GRC)",
+            "url": "https://techjobs.vn/companies/cake/jobs/211",
+            "apply_url": "https://cake.vn/tuyen-dung/jobs/Security-Engineer-Compliance",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-11",
+            "quote": "Preferred Certifications: ISO 27001 LA/LI, CISA, CISSP, CISM, or equivalent."
+          },
+          {
+            "job_id": 952308,
+            "company_slug": "ey",
+            "company_name": "EY",
+            "external_id": "1148853001",
+            "title": "Senior - Technology Assurance - Hanoi Office",
+            "url": "https://techjobs.vn/companies/ey/jobs/1148853001",
+            "apply_url": "https://careers.ey.com/ey/job/Ha-Noi-Senior-Technology-Assurance-Hanoi-Office/1148853001/",
+            "kind": "must",
+            "seniority": "senior",
+            "seen_at": "2026-12-10",
+            "quote": "Achieve or working toward following certification: CISA, CISM, CISSP, CIA or ISO27001"
+          }
+        ]
+      },
+      {
+        "id": "iso-27001",
+        "jobs": 27,
+        "jobs_plus": 26,
+        "companies": 23,
+        "citations": [
+          {
+            "job_id": 4125674,
+            "company_slug": "amaris",
+            "company_name": "Amaris Consulting",
+            "external_id": "46138",
+            "title": "IT Auditor | Information Security & ISO 27001",
+            "url": "https://techjobs.vn/companies/amaris/jobs/46138",
+            "apply_url": "https://careers.amaris.com/jobs/46138",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-21",
+            "quote": "Current ISO/IEC 27001 Lead Auditor and Lead Implementer certifications, plus current CISA certification."
+          },
+          {
+            "job_id": 4112696,
+            "company_slug": "vietcap",
+            "company_name": "Vietcap Securities",
+            "external_id": "giam-doc-truong-phong-quan-tri-tinh-lien-tuc-kinh-doanh",
+            "title": "GIÁM ĐỐC/ TRƯỞNG PHÒNG QUẢN TRỊ TÍNH LIÊN TỤC KINH DOANH",
+            "url": "https://techjobs.vn/companies/vietcap/jobs/giam-doc-truong-phong-quan-tri-tinh-lien-tuc-kinh-doanh",
+            "apply_url": "https://www.vietcap.com.vn/co-hoi-nghe-nghiep/giam-doc-truong-phong-quan-tri-tinh-lien-tuc-kinh-doanh",
+            "kind": "must",
+            "seniority": "lead_plus",
+            "seen_at": "2026-12-16",
+            "quote": "Bắt buộc (ít nhất một): MBCI/MBCP, ISO 22301 Lead Auditor, ISO/IEC 27001 LI/LA, CRISC, CISA, PMP, ITIL 4."
+          },
+          {
+            "job_id": 3983802,
+            "company_slug": "cake",
+            "company_name": "Cake",
+            "external_id": "211",
+            "title": "Senior Security Engineer (Compliance, GRC)",
+            "url": "https://techjobs.vn/companies/cake/jobs/211",
+            "apply_url": "https://cake.vn/tuyen-dung/jobs/Security-Engineer-Compliance",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-11",
+            "quote": "Preferred Certifications: ISO 27001 LA/LI, CISA, CISSP, CISM, or equivalent."
+          }
+        ]
+      },
+      {
+        "id": "crisc",
+        "jobs": 25,
+        "jobs_plus": 22,
+        "companies": 23,
+        "citations": [
+          {
+            "job_id": 4112696,
+            "company_slug": "vietcap",
+            "company_name": "Vietcap Securities",
+            "external_id": "giam-doc-truong-phong-quan-tri-tinh-lien-tuc-kinh-doanh",
+            "title": "GIÁM ĐỐC/ TRƯỞNG PHÒNG QUẢN TRỊ TÍNH LIÊN TỤC KINH DOANH",
+            "url": "https://techjobs.vn/companies/vietcap/jobs/giam-doc-truong-phong-quan-tri-tinh-lien-tuc-kinh-doanh",
+            "apply_url": "https://www.vietcap.com.vn/co-hoi-nghe-nghiep/giam-doc-truong-phong-quan-tri-tinh-lien-tuc-kinh-doanh",
+            "kind": "must",
+            "seniority": "lead_plus",
+            "seen_at": "2026-12-16",
+            "quote": "Bắt buộc (ít nhất một): MBCI/MBCP, ISO 22301 Lead Auditor, ISO/IEC 27001 LI/LA, CRISC, CISA, PMP, ITIL 4."
+          },
+          {
+            "job_id": 4110821,
+            "company_slug": "one-mount",
+            "company_name": "One Mount",
+            "external_id": "1193",
+            "title": "Chuyên gia Quản trị rủi ro Công nghệ",
+            "url": "https://techjobs.vn/companies/one-mount/jobs/1193",
+            "apply_url": "https://careers.onemount.com/jobs/1193",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-15",
+            "quote": "Chứng chỉ chuyên môn: Ứng viên sở hữu một trong các chứng chỉ sau là một lợi thế lớn: CRISC , CISA , CISM , CISSP, CIA hoặc các chứng chỉ tương đương."
+          },
+          {
+            "job_id": 4049309,
+            "company_slug": "techcom-securities",
+            "company_name": "Techcom Securities",
+            "external_id": "ha-noi-it-audit",
+            "title": "IT Audit",
+            "url": "https://techjobs.vn/companies/techcom-securities/jobs/ha-noi-it-audit",
+            "apply_url": "https://www.tcbs.com.vn/ve-chung-toi-cate/tuyen-dung/ha-noi-it-audit/",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-11-21",
+            "quote": "Ưu tiên: có chứng chỉ chuyên môn chuyên nghiệp (như CISA, CISSP, CISM, CRISC, CDPSE, CEH, CompTIA, GIAC,…)."
+          }
+        ]
+      },
+      {
+        "id": "acca",
+        "jobs": 23,
+        "jobs_plus": 18,
+        "companies": 10,
+        "citations": [
+          {
+            "job_id": 3757449,
+            "company_slug": "uob-vietnam",
+            "company_name": "UOB Vietnam",
+            "external_id": "JR96835",
+            "title": "VP2, Internal Audit",
+            "url": "https://techjobs.vn/companies/uob-vietnam/jobs/JR96835",
+            "apply_url": "https://uobgroup.wd3.myworkdayjobs.com/en-US/UOBExternal/job/Ho-Chi-Minh-City-Area/VP2--Internal-Audit_JR96835",
+            "kind": "nice",
+            "seniority": "unknown",
+            "seen_at": "2026-09-28",
+            "quote": "Bachelor’s degree in Finance/Banking/Auditing or equivalent. Related certifications (CPA, ACCA, CIA or similar) would be preferred."
+          },
+          {
+            "job_id": 1461933,
+            "company_slug": "deloitte-vietnam",
+            "company_name": "Deloitte Vietnam",
+            "external_id": "1364138366",
+            "title": "A&A - VN - Audit (Senior - Assistant Manager) (Hanoi, Hanoi, VN)",
+            "url": "https://techjobs.vn/companies/deloitte-vietnam/jobs/1364138366",
+            "apply_url": "https://jobs.sea.deloitte.com/job/Hanoi-A&A-VN-Audit-%28Senior-Assistant-Manager%29-Hano/1364138366/",
+            "kind": "must",
+            "seniority": "senior",
+            "seen_at": "2026-08-22",
+            "quote": "Professional qualifications (CPAVN, ACCA, CPAA, ICAEW) is preference"
+          },
+          {
+            "job_id": 1408616,
+            "company_slug": "crossian",
+            "company_name": "Crossian",
+            "external_id": "45f02bbe-2e4c-42af-938a-1b6149c1da58",
+            "title": "Senior Internal Auditor",
+            "url": "https://techjobs.vn/companies/crossian/jobs/45f02bbe-2e4c-42af-938a-1b6149c1da58",
+            "apply_url": "https://talent.cake.hr/jobs/45f02bbe-2e4c-42af-938a-1b6149c1da58",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-08-21",
+            "quote": "CIA, CPA or ACCA (obtained or actively in progress). An IT audit certification (CISA) is a plus."
+          }
+        ]
+      },
+      {
+        "id": "itil",
+        "jobs": 16,
+        "jobs_plus": 15,
+        "companies": 8,
+        "citations": [
+          {
+            "job_id": 4117996,
+            "company_slug": "ocb",
+            "company_name": "OCB - Ngân hàng TMCP Phương Đông",
+            "external_id": "01000000-93c3-f6b2-3636-08df5cbe304a",
+            "title": "IT – Middle Technology Compliance (Operations & Infrastructure Focus)",
+            "url": "https://techjobs.vn/companies/ocb/jobs/01000000-93c3-f6b2-3636-08df5cbe304a",
+            "apply_url": "https://tuyendung.ocb.com.vn/vi/jobs/qXWaZR",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-18",
+            "quote": "Ưu tiên chứng chỉ COBIT, ITIL, ISO/IEC 27001, NIST hoặc tương đương."
+          },
+          {
+            "job_id": 4049281,
+            "company_slug": "ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank",
+            "company_name": "Ngan Hang Thuong Mai Tnhh Mtv Ky Nguyen Thinh Vuong Gpbank",
+            "external_id": "12013",
+            "title": "Governance – Risk – Compliance (GRC) - Level Middle, Senior (Quản lý Rủi Ro & Tuân Thủ) - An ninh Thông tin)",
+            "url": "https://techjobs.vn/companies/ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank/jobs/12013",
+            "apply_url": "https://tuyendung.gpbank.com.vn/job/governance-risk-compliance-grc-level-middle-senior-quan-ly-rui-ro-tuan-thu-an-ninh-thong-tin-12013",
+            "kind": "must",
+            "seniority": "mid",
+            "seen_at": "2026-11-21",
+            "quote": "Preference will be given to candidates with knowledge or certifications related to ISO, ITIL, or COBIT frameworks."
+          },
+          {
+            "job_id": 4046252,
+            "company_slug": "vietinbank",
+            "company_name": "Vietinbank",
+            "external_id": "TSC202604517T00582",
+            "title": "Chuyên viên Quản lý rủi ro CNTT",
+            "url": "https://techjobs.vn/companies/vietinbank/jobs/TSC202604517T00582",
+            "apply_url": "https://tuyendung.vietinbank.vn/thong-tin-tuyen-dung/TSC202604517T00582",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-04-15",
+            "quote": "Ưu tiên có các chứng chỉ quốc tế về CNTT, an ninh bảo mật như COBIT5, ITIL, CISSP, CISA;"
+          }
+        ]
+      },
+      {
+        "id": "frm",
+        "jobs": 15,
+        "jobs_plus": 14,
+        "companies": 4,
+        "citations": [
+          {
+            "job_id": 4075663,
+            "company_slug": "hd-securities",
+            "company_name": "HD Securities (HDS)",
+            "external_id": "35ac214d",
+            "title": "Head of Risk Management",
+            "url": "https://techjobs.vn/companies/hd-securities/jobs/35ac214d",
+            "apply_url": "https://tuyendung.hdbs.vn/viec-lam/head-of-risk-management.35ac214d.html",
+            "kind": "nice",
+            "seniority": "lead_plus",
+            "seen_at": "2026-12-01",
+            "quote": "Có chứng chỉ FRM, CFA hoặc chứng chỉ chuyên môn về chứng khoán phù hợp với phạm vi công việc."
+          },
+          {
+            "job_id": 2998195,
+            "company_slug": "one-mount",
+            "company_name": "One Mount",
+            "external_id": "1122",
+            "title": "Director, Risk Management",
+            "url": "https://techjobs.vn/companies/one-mount/jobs/1122",
+            "apply_url": "https://careers.onemount.com/jobs/1122",
+            "kind": "nice",
+            "seniority": "lead_plus",
+            "seen_at": "2026-09-18",
+            "quote": "Bachelor's degree or above in Finance, Banking, Economics, Information Technology or related fields. Professional certifications such as FRM, CRM or equivalent are a plus.",
+            "closed": true
+          },
+          {
+            "job_id": 339938,
+            "company_slug": "vpbank",
+            "company_name": "VPBank",
+            "external_id": "1364202966",
+            "title": "Trưởng phòng cao cấp Quản lý chiến lược & Chính sách RRTH (Hà Nội, VN)",
+            "url": "https://techjobs.vn/companies/vpbank/jobs/1364202966",
+            "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-Tr%C6%B0%E1%BB%9Fng-ph%C3%B2ng-cao-c%E1%BA%A5p-Qu%E1%BA%A3n-l%C3%BD-chi%E1%BA%BFn-l%C6%B0%E1%BB%A3c-&-Ch%C3%ADnh-s%C3%A1ch-RRTH/1364202966/",
+            "kind": "nice",
+            "seniority": "lead_plus",
+            "seen_at": "2026-08-06",
+            "quote": "Tốt nghiệp đại học các chuyên ngành Tài chính - Ngân hàng, Toán Tài chính, Kinh tế đối ngoại hoặc các chuyên ngành liên quan; ưu tiên ứng viên có chứng chỉ FRM/CFA.",
+            "closed": true
+          }
+        ]
+      }
+    ],
+    "language": [
+      {
+        "id": "ielts",
+        "jobs": 18,
+        "jobs_plus": 0,
+        "companies": 9,
+        "citations": [
+          {
+            "job_id": 1436,
+            "company_slug": "vnggames",
+            "company_name": "VNGGames",
+            "external_id": "6732",
+            "title": "Senior Game Licensing and Compliance Executive, VNGGames",
+            "url": "https://techjobs.vn/companies/vnggames/jobs/6732",
+            "apply_url": "https://career.vng.com.vn/en/job-search/detail/6732-senior-game-licensing-and-compliance-executive-vnggames",
+            "kind": "must",
+            "seniority": "senior",
+            "seen_at": "2026-07-29",
+            "quote": "Ngôn ngữ: Tiếng Anh tốt (IELTS 6.5 trở lên), có khả năng đọc hiểu các văn bản pháp luật quốc tế và giao tiếp tốt với đối tác nước ngoài."
+          },
+          {
+            "job_id": 920326,
+            "company_slug": "uniqlo",
+            "company_name": "Uniqlo",
+            "external_id": "R00000004175175",
+            "title": "Information Security Manager",
+            "url": "https://techjobs.vn/companies/uniqlo/jobs/R00000004175175",
+            "apply_url": "https://fastretailing.wd3.myworkdayjobs.com/en-US/headquarter_roles_vn_Uniqlo/job/UQ-Head-office-Vietnam/Information-Security-Manager_R00000004175175",
+            "kind": "must",
+            "seniority": "lead_plus",
+            "seen_at": "2026-07-14",
+            "quote": "English: Business level (written & verbal). IELTS 6.5+ or equivalent Certificate is preferrable."
+          },
+          {
+            "job_id": 4046251,
+            "company_slug": "vietinbank",
+            "company_name": "Vietinbank",
+            "external_id": "TSC202604519T00583",
+            "title": "CV/CVC/CVCC Kiểm toán CNTT",
+            "url": "https://techjobs.vn/companies/vietinbank/jobs/TSC202604519T00583",
+            "apply_url": "https://tuyendung.vietinbank.vn/thong-tin-tuyen-dung/TSC202604519T00583",
+            "kind": "must",
+            "seniority": "mid",
+            "seen_at": "2026-04-15",
+            "quote": "Tiếng Anh tương đương IELTS ≥ 5.5 hoặc TOEIC ≥ 700; có khả năng đọc hiểu tài liệu chuyên ngành."
+          }
+        ]
+      },
+      {
+        "id": "toeic",
+        "jobs": 17,
+        "jobs_plus": 0,
+        "companies": 8,
+        "citations": [
+          {
+            "job_id": 4112732,
+            "company_slug": "techcombank",
+            "company_name": "Techcombank",
+            "external_id": "62384144",
+            "title": "Expert, Technology and Digital Risk Management (40000875) (TP. Ha Noi, VN)",
+            "url": "https://techjobs.vn/companies/techcombank/jobs/62384144",
+            "apply_url": "https://www.techcombankjobs.com/job/TP_-Ha-Noi-Expert%2C-Technology-and-Digital-Risk-Management-%2840000875%29/62384144/",
+            "kind": "must",
+            "seniority": "lead_plus",
+            "seen_at": "2026-12-16",
+            "quote": "English: TOEIC 500 or equivalent"
+          },
+          {
+            "job_id": 920316,
+            "company_slug": "uniqlo",
+            "company_name": "Uniqlo",
+            "external_id": "R00000004178488",
+            "title": "[Production Office] Information Security Specialist (ISO)",
+            "url": "https://techjobs.vn/companies/uniqlo/jobs/R00000004178488",
+            "apply_url": "https://fastretailing.wd3.myworkdayjobs.com/en-US/headquarter_roles_vn_Uniqlo/job/Vietnam-Production-office/XMLNAME--Production-Office--Information-Security-Specialist--ISO-_R00000004178488",
+            "kind": "must",
+            "seniority": "senior",
+            "seen_at": "2026-08-13",
+            "quote": "Business English equivalent to TOEIC 700."
+          },
+          {
+            "job_id": 4046251,
+            "company_slug": "vietinbank",
+            "company_name": "Vietinbank",
+            "external_id": "TSC202604519T00583",
+            "title": "CV/CVC/CVCC Kiểm toán CNTT",
+            "url": "https://techjobs.vn/companies/vietinbank/jobs/TSC202604519T00583",
+            "apply_url": "https://tuyendung.vietinbank.vn/thong-tin-tuyen-dung/TSC202604519T00583",
+            "kind": "must",
+            "seniority": "mid",
+            "seen_at": "2026-04-15",
+            "quote": "Tiếng Anh tương đương IELTS ≥ 5.5 hoặc TOEIC ≥ 700; có khả năng đọc hiểu tài liệu chuyên ngành."
+          }
+        ]
+      }
+    ]
+  },
   "topics": {
     "information-security": {
       "skills": [

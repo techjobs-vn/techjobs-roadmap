@@ -22,6 +22,195 @@
   "jobs_by_role": {
     "Pre-sales Engineer": 134
   },
+  "certifications": {
+    "jobs": 134,
+    "jobs_any": 20,
+    "rare": false,
+    "professional": [
+      {
+        "id": "aws",
+        "jobs": 12,
+        "jobs_plus": 9,
+        "companies": 10,
+        "citations": [
+          {
+            "job_id": 4130823,
+            "company_slug": "fpt-ai",
+            "company_name": "FPT AI",
+            "external_id": "13873",
+            "title": "AI Solution Consultant (SEA Market)",
+            "url": "https://techjobs.vn/companies/fpt-ai/jobs/13873",
+            "apply_url": "https://fptsmartcloud.com/job_opportunity/ai-solution-consultant-sea-market/",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-23",
+            "quote": "AI, Cloud, or PMP certifications are advantageous (e.g. AWS/Azure/GCP certifications)."
+          },
+          {
+            "job_id": 4092354,
+            "company_slug": "qode",
+            "company_name": "Qode",
+            "external_id": "5D775A96E4",
+            "title": "Senior Solutions Architect (AWS) - Technical Sales",
+            "url": "https://techjobs.vn/companies/qode/jobs/5D775A96E4",
+            "apply_url": "https://apply.workable.com/j/5D775A96E4",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-08",
+            "quote": "Security certifications (e.g., CISSP, AWS Certified Security Specialty) are a plus."
+          },
+          {
+            "job_id": 3906951,
+            "company_slug": "fpt-is",
+            "company_name": "FPT IS",
+            "external_id": "01000000-5b3b-ce66-c5a0-08decde20ebe",
+            "title": "Chuyên Viên Tư Vấn Hệ Thống (System Presales)",
+            "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-5b3b-ce66-c5a0-08decde20ebe",
+            "apply_url": "https://careers.fptis.com/vi/jobs/yEwlXR",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-10-01",
+            "quote": "+ Có chứng chỉ và kinh nghiệm về Cloud của các hãng như VMware, AWS, Azure,... là một lợi thế.",
+            "closed": true
+          }
+        ]
+      },
+      {
+        "id": "azure",
+        "jobs": 5,
+        "jobs_plus": 4,
+        "companies": 4,
+        "citations": [
+          {
+            "job_id": 4130823,
+            "company_slug": "fpt-ai",
+            "company_name": "FPT AI",
+            "external_id": "13873",
+            "title": "AI Solution Consultant (SEA Market)",
+            "url": "https://techjobs.vn/companies/fpt-ai/jobs/13873",
+            "apply_url": "https://fptsmartcloud.com/job_opportunity/ai-solution-consultant-sea-market/",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-23",
+            "quote": "AI, Cloud, or PMP certifications are advantageous (e.g. AWS/Azure/GCP certifications)."
+          },
+          {
+            "job_id": 2352327,
+            "company_slug": "vng",
+            "company_name": "VNG",
+            "external_id": "6867",
+            "title": "Senior Solutions Consultant, GreenNode",
+            "url": "https://techjobs.vn/companies/vng/jobs/6867",
+            "apply_url": "https://career.vng.com.vn/en/job-search/detail/6867-senior-solutions-consultant-greennode",
+            "kind": "must",
+            "seniority": "senior",
+            "seen_at": "2026-09-07",
+            "quote": "Có chứng chỉ AWS, Azure hoặc GCP Solutions Architect, NVIDIA .",
+            "closed": true
+          }
+        ]
+      }
+    ],
+    "language": [
+      {
+        "id": "ielts",
+        "jobs": 10,
+        "jobs_plus": 3,
+        "companies": 5,
+        "citations": [
+          {
+            "job_id": 1210566,
+            "company_slug": "viettel-hightech",
+            "company_name": "Viettel High Tech",
+            "external_id": "nhan-vien-kinh-doanh-mang-sp-dan-su",
+            "title": "Nhân viên Kinh doanh (Mảng sp Dân sự)",
+            "url": "https://techjobs.vn/companies/viettel-hightech/jobs/nhan-vien-kinh-doanh-mang-sp-dan-su",
+            "apply_url": "https://viettelhightech.vn/tuyen-dung/nhan-vien-kinh-doanh-mang-sp-dan-su",
+            "kind": "must",
+            "seniority": "mid",
+            "seen_at": "2026-08-17",
+            "quote": "Trình độ Tiếng Anh tối thiểu TOEIC 650 điểm/IELTS 5.5 trở lên hoặc chứng chỉ khác tương đương, thành thạo các phần mềm tin học văn phòng."
+          },
+          {
+            "job_id": 4011081,
+            "company_slug": "viettel",
+            "company_name": "Viettel Group",
+            "external_id": "39385",
+            "title": "Chuyên viên Tư vấn giải pháp và dịch vụ CNTT",
+            "url": "https://techjobs.vn/companies/viettel/jobs/39385",
+            "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/39385",
+            "kind": "must",
+            "seniority": "senior",
+            "seen_at": "2026-11-06",
+            "quote": "Tiếng anh đạt mức tối thiểu IIG 650 điểm trở lên hoặc các chứng chỉ tương đương khác IELTS...",
+            "closed": true
+          },
+          {
+            "job_id": 1512872,
+            "company_slug": "hblab",
+            "company_name": "HBLAB",
+            "external_id": "pre-sales-thi-truong-global",
+            "title": "Pre-Sales thị trường Global",
+            "url": "https://techjobs.vn/companies/hblab/jobs/pre-sales-thi-truong-global",
+            "apply_url": "https://hblab.vn/job/pre-sales-thi-truong-global",
+            "kind": "must",
+            "seniority": "mid",
+            "seen_at": "2026-08-23",
+            "quote": "Tiếng Anh giao tiếp tốt ( tương đương IELTS 7.0 trở lên)",
+            "closed": true
+          }
+        ]
+      },
+      {
+        "id": "toeic",
+        "jobs": 7,
+        "jobs_plus": 3,
+        "companies": 4,
+        "citations": [
+          {
+            "job_id": 3943624,
+            "company_slug": "viettel-cyber-security",
+            "company_name": "Viettel Cyber Security",
+            "external_id": "3912",
+            "title": "Technical Presales",
+            "url": "https://techjobs.vn/companies/viettel-cyber-security/jobs/3912",
+            "apply_url": "https://tuyendung.viettelsecurity.com/job/technical-presales/",
+            "kind": "must",
+            "seniority": "unknown",
+            "seen_at": "2026-10-10",
+            "quote": "English proficiency equivalent to TOEIC 650 or higher"
+          },
+          {
+            "job_id": 1210566,
+            "company_slug": "viettel-hightech",
+            "company_name": "Viettel High Tech",
+            "external_id": "nhan-vien-kinh-doanh-mang-sp-dan-su",
+            "title": "Nhân viên Kinh doanh (Mảng sp Dân sự)",
+            "url": "https://techjobs.vn/companies/viettel-hightech/jobs/nhan-vien-kinh-doanh-mang-sp-dan-su",
+            "apply_url": "https://viettelhightech.vn/tuyen-dung/nhan-vien-kinh-doanh-mang-sp-dan-su",
+            "kind": "must",
+            "seniority": "mid",
+            "seen_at": "2026-08-17",
+            "quote": "Trình độ Tiếng Anh tối thiểu TOEIC 650 điểm/IELTS 5.5 trở lên hoặc chứng chỉ khác tương đương, thành thạo các phần mềm tin học văn phòng."
+          },
+          {
+            "job_id": 4011088,
+            "company_slug": "viettel",
+            "company_name": "Viettel Group",
+            "external_id": "37006",
+            "title": "Tư vấn giải pháp và dịch vụ CNTT - Chuyên viên Tư vấn giải pháp và dịch vụ CNTT",
+            "url": "https://techjobs.vn/companies/viettel/jobs/37006",
+            "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/37006",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-11-06",
+            "quote": "Có khả năng đọc hiểu tài liệu tiếng Anh. Ưu tiên có chứng chỉ TOEIC, TOEFL hoặc IELTS tương đương với điểm TOEIC – 650 điểm trở lên.",
+            "closed": true
+          }
+        ]
+      }
+    ]
+  },
   "topics": {
     "solution-consulting": {
       "skills": [

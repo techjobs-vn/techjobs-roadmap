@@ -23,6 +23,13 @@
     "Enterprise Application Developer (CRM)": 82,
     "ERP Consultant": 96
   },
+  "certifications": {
+    "jobs": 178,
+    "jobs_any": 5,
+    "rare": true,
+    "professional": [],
+    "language": []
+  },
   "topics": {
     "erp": {
       "skills": [

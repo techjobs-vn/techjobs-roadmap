@@ -3,6 +3,7 @@
 import { existsSync, readFileSync } from "node:fs";
 import {
   findRole,
+  loadCertifications,
   loadEvidence,
   loadRoadmap,
   loadRoadmapIntro,
@@ -87,12 +88,15 @@ export function buildBundle(
       jobs_by_role: evidence.jobs_by_role,
       sections,
       choices: file.choices ?? [],
+      ...(evidence.certifications ? { certifications: evidence.certifications } : {}),
     });
   }
 
   // Order roadmaps as roles.json lists them, so families stay grouped.
   const order = new Map(roles.roadmaps.map((r, i) => [r.slug, i]));
   roadmaps.sort((a, b) => (order.get(a.slug) ?? 0) - (order.get(b.slug) ?? 0));
+
+  const listed = new Set(roadmaps.flatMap((r) => [...(r.certifications?.professional ?? []), ...(r.certifications?.language ?? [])]).map((c) => c.id));
 
   // The whole taxonomy ships: techjobs.vn uses its aliases to read CV skills, not only the roadmap ones.
   return {
@@ -102,6 +106,11 @@ export function buildBundle(
     roadmaps,
     topics: Object.fromEntries(Object.entries(topics).sort(([a], [b]) => a.localeCompare(b))),
     taxonomy: taxonomy.skills,
+    certifications: Object.fromEntries(
+      loadCertifications()
+        .filter((c) => listed.has(c.id))
+        .map(({ id, name, issuer, url, retired }) => [id, { name, issuer, url, ...(retired ? { retired } : {}) }]),
+    ),
   };
 }
 

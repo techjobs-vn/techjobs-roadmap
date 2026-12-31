@@ -25,6 +25,206 @@
     "Product Manager": 561,
     "Product": 6
   },
+  "certifications": {
+    "jobs": 567,
+    "jobs_any": 17,
+    "rare": true,
+    "professional": [
+      {
+        "id": "pmp",
+        "jobs": 8,
+        "jobs_plus": 6,
+        "companies": 7,
+        "citations": [
+          {
+            "job_id": 4095002,
+            "company_slug": "techvify",
+            "company_name": "Techvify Corporation",
+            "external_id": "164",
+            "title": "Product Engineer (AI-augmented)",
+            "url": "https://techjobs.vn/companies/techvify/jobs/164",
+            "apply_url": "https://careers.techvify.com/jobs/product-engineer-ai-augmented",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-09",
+            "quote": "Relevant certifications such as CSPO, PSPO, or PMP (preferred)."
+          },
+          {
+            "job_id": 4046192,
+            "company_slug": "trung-tam-cong-nghe-thong-tin-mobifone",
+            "company_name": "Trung Tam Cong Nghe Thong Tin Mobifone",
+            "external_id": "1364995",
+            "title": "Chuyên gia phát triển sản phẩm/giải pháp CNTT",
+            "url": "https://techjobs.vn/companies/trung-tam-cong-nghe-thong-tin-mobifone/jobs/1364995",
+            "apply_url": "https://it.mobifone.vn/tuyen_dung/productsolution-specialist",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-11-20",
+            "quote": "Chứng chỉ: Ưu tiên chứng chỉ quản lý dự án (PMP/Prince2) hoặc các khóa đào tạo quản trị sản phẩm chuyên nghiệp (Product Manager, Scrum Master…). Chứng chỉ công nghệ (AWS, Azure, Google Cloud, v.v.) là lợi thế."
+          },
+          {
+            "job_id": 4107757,
+            "company_slug": "prudential",
+            "company_name": "Prudential",
+            "external_id": "26120230",
+            "title": "Customer Program Delivery Senior Manager",
+            "url": "https://techjobs.vn/companies/prudential/jobs/26120230",
+            "apply_url": "https://prudential.wd3.myworkdayjobs.com/en-US/prudential/job/Thnh-ph-H-Ch-Minh/Customer-Program-Delivery-Senior-Manager_26120230",
+            "kind": "nice",
+            "seniority": "lead_plus",
+            "seen_at": "2026-12-14",
+            "quote": "PMP, PRINCE2, Agile/Scrum, business analysis or change management certification is an advantage,",
+            "closed": true
+          }
+        ]
+      },
+      {
+        "id": "cspo",
+        "jobs": 6,
+        "jobs_plus": 4,
+        "companies": 5,
+        "citations": [
+          {
+            "job_id": 4095002,
+            "company_slug": "techvify",
+            "company_name": "Techvify Corporation",
+            "external_id": "164",
+            "title": "Product Engineer (AI-augmented)",
+            "url": "https://techjobs.vn/companies/techvify/jobs/164",
+            "apply_url": "https://careers.techvify.com/jobs/product-engineer-ai-augmented",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-09",
+            "quote": "Relevant certifications such as CSPO, PSPO, or PMP (preferred)."
+          },
+          {
+            "job_id": 4011017,
+            "company_slug": "viettel",
+            "company_name": "Viettel Group",
+            "external_id": "43471",
+            "title": "Chuyên viên Quản lý sản phẩm Cloud",
+            "url": "https://techjobs.vn/companies/viettel/jobs/43471",
+            "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/43471",
+            "kind": "must",
+            "seniority": "senior",
+            "seen_at": "2026-11-06",
+            "quote": "PSPO, CSPO, PMP hoặc chứng chỉ tương đương.",
+            "closed": true
+          },
+          {
+            "job_id": 3925724,
+            "company_slug": "tyme",
+            "company_name": "Tyme / GoTymeX",
+            "external_id": "49A7BA608B",
+            "title": "Product Manager | Service Interactions",
+            "url": "https://techjobs.vn/companies/tyme/jobs/49A7BA608B",
+            "apply_url": "https://apply.workable.com/j/49A7BA608B",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-10-05",
+            "quote": "A product management qualification (CSPO, SAFe PO/PM, or equivalent) is advantageous",
+            "closed": true
+          }
+        ]
+      }
+    ],
+    "language": [
+      {
+        "id": "toeic",
+        "jobs": 14,
+        "jobs_plus": 2,
+        "companies": 8,
+        "citations": [
+          {
+            "job_id": 4094215,
+            "company_slug": "elcom",
+            "company_name": "ELCOM Corporation",
+            "external_id": "thuc-tap-sinh-phat-trien-san-pham-e-gen-talent-program-49981",
+            "title": "Product Development Intern (E-GEN Talent Program)",
+            "url": "https://techjobs.vn/companies/elcom/jobs/thuc-tap-sinh-phat-trien-san-pham-e-gen-talent-program-49981",
+            "apply_url": "https://www.elcom.com.vn/tuyen-dung/thuc-tap-sinh-phat-trien-san-pham-e-gen-talent-program-49981",
+            "kind": "must",
+            "seniority": "intern_fresher",
+            "seen_at": "2026-12-09",
+            "quote": "Tiếng Anh khá, tương đương TOEIC từ 700 trở lên"
+          },
+          {
+            "job_id": 4008781,
+            "company_slug": "tpbank",
+            "company_name": "TPBank - Ngân hàng TMCP Tiên Phong",
+            "external_id": "01000000-8222-46db-8bc9-08df3b15dd16",
+            "title": "Chuyên gia/CVCC Quản lý sản phẩm (Product Manager) - Khối Công nghệ thông tin",
+            "url": "https://techjobs.vn/companies/tpbank/jobs/01000000-8222-46db-8bc9-08df3b15dd16",
+            "apply_url": "https://tuyendung.tpb.vn/vi/jobs/PW3J2P",
+            "kind": "must",
+            "seniority": "senior",
+            "seen_at": "2026-11-05",
+            "quote": "Tiếng Anh TOEIC 500+ hoặc tương đương; thành thạo Word, Excel, PowerPoint."
+          },
+          {
+            "job_id": 529572,
+            "company_slug": "viettel-hightech",
+            "company_name": "Viettel High Tech",
+            "external_id": "chuyen-vien-chien-luoc-cong-nghe",
+            "title": "Chuyên viên Chiến lược Công nghệ",
+            "url": "https://techjobs.vn/companies/viettel-hightech/jobs/chuyen-vien-chien-luoc-cong-nghe",
+            "apply_url": "https://viettelhightech.vn/tuyen-dung/chuyen-vien-chien-luoc-cong-nghe",
+            "kind": "must",
+            "seniority": "senior",
+            "seen_at": "2026-08-08",
+            "quote": "Trình độ Tiếng Anh tối thiểu TOEIC 650 điểm/IELTS 5.5 trở lên hoặc chứng chỉ khác tương đương."
+          }
+        ]
+      },
+      {
+        "id": "ielts",
+        "jobs": 7,
+        "jobs_plus": 2,
+        "companies": 7,
+        "citations": [
+          {
+            "job_id": 4043847,
+            "company_slug": "vti",
+            "company_name": "VTI Group",
+            "external_id": "2863",
+            "title": "Senior Marketing",
+            "url": "https://techjobs.vn/companies/vti/jobs/2863",
+            "apply_url": "https://tuyendung.vti.com.vn/vi-VN/Career/JobDetail/2863",
+            "kind": "must",
+            "seniority": "senior",
+            "seen_at": "2026-11-19",
+            "quote": "Khả năng tiếng anh tốt (tương đương IELTS 7.0 trở lên)"
+          },
+          {
+            "job_id": 4011004,
+            "company_slug": "viettel",
+            "company_name": "Viettel Group",
+            "external_id": "44449",
+            "title": "Chuyên viên Dịch vụ nội dung và Công nghệ số",
+            "url": "https://techjobs.vn/companies/viettel/jobs/44449",
+            "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/44449",
+            "kind": "must",
+            "seniority": "senior",
+            "seen_at": "2026-11-06",
+            "quote": "Tiếng Anh tốt, từ 7.5 IELTS hoặc tương đương, có khả năng làm việc, trao đổi và đàm phán với đối tác quốc tế."
+          },
+          {
+            "job_id": 529572,
+            "company_slug": "viettel-hightech",
+            "company_name": "Viettel High Tech",
+            "external_id": "chuyen-vien-chien-luoc-cong-nghe",
+            "title": "Chuyên viên Chiến lược Công nghệ",
+            "url": "https://techjobs.vn/companies/viettel-hightech/jobs/chuyen-vien-chien-luoc-cong-nghe",
+            "apply_url": "https://viettelhightech.vn/tuyen-dung/chuyen-vien-chien-luoc-cong-nghe",
+            "kind": "must",
+            "seniority": "senior",
+            "seen_at": "2026-08-08",
+            "quote": "Trình độ Tiếng Anh tối thiểu TOEIC 650 điểm/IELTS 5.5 trở lên hoặc chứng chỉ khác tương đương."
+          }
+        ]
+      }
+    ]
+  },
   "topics": {
     "product-management": {
       "skills": [

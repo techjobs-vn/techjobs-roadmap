@@ -22,6 +22,252 @@
   "jobs_by_role": {
     "Product Owner": 240
   },
+  "certifications": {
+    "jobs": 240,
+    "jobs_any": 23,
+    "rare": true,
+    "professional": [
+      {
+        "id": "cspo",
+        "jobs": 13,
+        "jobs_plus": 11,
+        "companies": 12,
+        "citations": [
+          {
+            "job_id": 4112497,
+            "company_slug": "sacombank",
+            "company_name": "Sacombank",
+            "external_id": "62381244",
+            "title": "PRODUCT OWNER - PHÒNG QUẢN TRỊ DỰ ÁN - KHỐI CÔNG NGHỆ THÔNG TIN (Thành phố Hồ Chí Minh, VN)",
+            "url": "https://techjobs.vn/companies/sacombank/jobs/62381244",
+            "apply_url": "https://sacombankcareer.com/job/Th%C3%A0nh-ph%E1%BB%91-H%E1%BB%93-Ch%C3%AD-Minh-PRODUCT-OWNER-PH%C3%92NG-QU%E1%BA%A2N-TR%E1%BB%8A-D%E1%BB%B0-%C3%81N-KH%E1%BB%90I-C%C3%94NG-NGH%E1%BB%86-TH%C3%94NG-TIN/62381244/",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-16",
+            "quote": "Có một trong các chứng chỉ PSPO, CSPO, Pragmatic Product Management hoặc SAFe Product Owner/Product Manager là lợi thế."
+          },
+          {
+            "job_id": 4097834,
+            "company_slug": "sunstudio",
+            "company_name": "SUN.STUDIO",
+            "external_id": "457d7b10-16c6-4e51-b893-3a6cbae3a930",
+            "title": "Technical Product Owner",
+            "url": "https://techjobs.vn/companies/sunstudio/jobs/457d7b10-16c6-4e51-b893-3a6cbae3a930",
+            "apply_url": "https://jobs.lever.co/sunstudio/457d7b10-16c6-4e51-b893-3a6cbae3a930",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-10",
+            "quote": "Relevant Product Owner certifications such as CSPO, PSPO, or equivalent."
+          },
+          {
+            "job_id": 4049277,
+            "company_slug": "ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank",
+            "company_name": "Ngan Hang Thuong Mai Tnhh Mtv Ky Nguyen Thinh Vuong Gpbank",
+            "external_id": "12018",
+            "title": "Product Owner Expert - Digital Banking",
+            "url": "https://techjobs.vn/companies/ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank/jobs/12018",
+            "apply_url": "https://tuyendung.gpbank.com.vn/job/product-owner-expert-digital-banking-12018",
+            "kind": "must",
+            "seniority": "senior",
+            "seen_at": "2026-11-21",
+            "quote": "+ PSPO I/CSPO (Professional Scrum Product Owner)"
+          }
+        ]
+      },
+      {
+        "id": "pspo",
+        "jobs": 13,
+        "jobs_plus": 11,
+        "companies": 10,
+        "citations": [
+          {
+            "job_id": 4112497,
+            "company_slug": "sacombank",
+            "company_name": "Sacombank",
+            "external_id": "62381244",
+            "title": "PRODUCT OWNER - PHÒNG QUẢN TRỊ DỰ ÁN - KHỐI CÔNG NGHỆ THÔNG TIN (Thành phố Hồ Chí Minh, VN)",
+            "url": "https://techjobs.vn/companies/sacombank/jobs/62381244",
+            "apply_url": "https://sacombankcareer.com/job/Th%C3%A0nh-ph%E1%BB%91-H%E1%BB%93-Ch%C3%AD-Minh-PRODUCT-OWNER-PH%C3%92NG-QU%E1%BA%A2N-TR%E1%BB%8A-D%E1%BB%B0-%C3%81N-KH%E1%BB%90I-C%C3%94NG-NGH%E1%BB%86-TH%C3%94NG-TIN/62381244/",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-16",
+            "quote": "Có một trong các chứng chỉ PSPO, CSPO, Pragmatic Product Management hoặc SAFe Product Owner/Product Manager là lợi thế."
+          },
+          {
+            "job_id": 4097834,
+            "company_slug": "sunstudio",
+            "company_name": "SUN.STUDIO",
+            "external_id": "457d7b10-16c6-4e51-b893-3a6cbae3a930",
+            "title": "Technical Product Owner",
+            "url": "https://techjobs.vn/companies/sunstudio/jobs/457d7b10-16c6-4e51-b893-3a6cbae3a930",
+            "apply_url": "https://jobs.lever.co/sunstudio/457d7b10-16c6-4e51-b893-3a6cbae3a930",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-12-10",
+            "quote": "Relevant Product Owner certifications such as CSPO, PSPO, or equivalent."
+          },
+          {
+            "job_id": 4049267,
+            "company_slug": "ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank",
+            "company_name": "Ngan Hang Thuong Mai Tnhh Mtv Ky Nguyen Thinh Vuong Gpbank",
+            "external_id": "13970",
+            "title": "Business Analyst (Payment, Card)",
+            "url": "https://techjobs.vn/companies/ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank/jobs/13970",
+            "apply_url": "https://tuyendung.gpbank.com.vn/job/business-analyst-payment-card-13970",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-11-21",
+            "quote": "Certifications such as PSPO I/II, CBAP, SAFe POPM, or PMI-ACP are advantageous."
+          }
+        ]
+      },
+      {
+        "id": "pmp",
+        "jobs": 8,
+        "jobs_plus": 6,
+        "companies": 6,
+        "citations": [
+          {
+            "job_id": 4049277,
+            "company_slug": "ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank",
+            "company_name": "Ngan Hang Thuong Mai Tnhh Mtv Ky Nguyen Thinh Vuong Gpbank",
+            "external_id": "12018",
+            "title": "Product Owner Expert - Digital Banking",
+            "url": "https://techjobs.vn/companies/ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank/jobs/12018",
+            "apply_url": "https://tuyendung.gpbank.com.vn/job/product-owner-expert-digital-banking-12018",
+            "kind": "must",
+            "seniority": "senior",
+            "seen_at": "2026-11-21",
+            "quote": "+ PMP (Project Management Professional)"
+          },
+          {
+            "job_id": 3830348,
+            "company_slug": "gem-corp",
+            "company_name": "GEM Corporation",
+            "external_id": "senior-product-owner",
+            "title": "Senior Product Owner – HR & Payroll",
+            "url": "https://techjobs.vn/companies/gem-corp/jobs/senior-product-owner",
+            "apply_url": "https://gem-corp.tech/careers/senior-product-owner",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-09-29",
+            "quote": "Product management certifications such as CSPO, PSPO, SAFe POPM, or PMP;"
+          },
+          {
+            "job_id": 4001566,
+            "company_slug": "qode",
+            "company_name": "Qode",
+            "external_id": "EAC5F12EF4",
+            "title": "Senior Product Owner (ERP/Campaign)",
+            "url": "https://techjobs.vn/companies/qode/jobs/EAC5F12EF4",
+            "apply_url": "https://apply.workable.com/j/EAC5F12EF4",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-11-02",
+            "quote": "PMP, Scrum Master, or Agile certifications are a plus.",
+            "closed": true
+          }
+        ]
+      },
+      {
+        "id": "pmi-acp",
+        "jobs": 6,
+        "jobs_plus": 4,
+        "companies": 3,
+        "citations": [
+          {
+            "job_id": 4049267,
+            "company_slug": "ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank",
+            "company_name": "Ngan Hang Thuong Mai Tnhh Mtv Ky Nguyen Thinh Vuong Gpbank",
+            "external_id": "13970",
+            "title": "Business Analyst (Payment, Card)",
+            "url": "https://techjobs.vn/companies/ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank/jobs/13970",
+            "apply_url": "https://tuyendung.gpbank.com.vn/job/business-analyst-payment-card-13970",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-11-21",
+            "quote": "Certifications such as PSPO I/II, CBAP, SAFe POPM, or PMI-ACP are advantageous."
+          },
+          {
+            "job_id": 2137319,
+            "company_slug": "vinfast",
+            "company_name": "VinFast",
+            "external_id": "789504000037291333",
+            "title": "Senior Product Owner",
+            "url": "https://techjobs.vn/companies/vinfast/jobs/789504000037291333",
+            "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000037291333",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-09-03",
+            "quote": "· Certifications (CSM/PSPO, PMI-ACP, PMP, SAFe) are welcome but do not substitute for this evidence.",
+            "closed": true
+          },
+          {
+            "job_id": 1393541,
+            "company_slug": "acb",
+            "company_name": "ACB",
+            "external_id": "55734",
+            "title": "IT - Product Owner",
+            "url": "https://techjobs.vn/companies/acb/jobs/55734",
+            "apply_url": "https://www.acbjobs.com.vn/job/it-product-owner-55734",
+            "kind": "nice",
+            "seniority": "unknown",
+            "seen_at": "2026-08-20",
+            "quote": "PMI Agile Certified Practitioner (PMI-ACP)",
+            "closed": true
+          }
+        ]
+      },
+      {
+        "id": "safe",
+        "jobs": 6,
+        "jobs_plus": 6,
+        "companies": 5,
+        "citations": [
+          {
+            "job_id": 4112497,
+            "company_slug": "sacombank",
+            "company_name": "Sacombank",
+            "external_id": "62381244",
+            "title": "PRODUCT OWNER - PHÒNG QUẢN TRỊ DỰ ÁN - KHỐI CÔNG NGHỆ THÔNG TIN (Thành phố Hồ Chí Minh, VN)",
+            "url": "https://techjobs.vn/companies/sacombank/jobs/62381244",
+            "apply_url": "https://sacombankcareer.com/job/Th%C3%A0nh-ph%E1%BB%91-H%E1%BB%93-Ch%C3%AD-Minh-PRODUCT-OWNER-PH%C3%92NG-QU%E1%BA%A2N-TR%E1%BB%8A-D%E1%BB%B0-%C3%81N-KH%E1%BB%90I-C%C3%94NG-NGH%E1%BB%86-TH%C3%94NG-TIN/62381244/",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-16",
+            "quote": "Có một trong các chứng chỉ PSPO, CSPO, Pragmatic Product Management hoặc SAFe Product Owner/Product Manager là lợi thế."
+          },
+          {
+            "job_id": 4049267,
+            "company_slug": "ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank",
+            "company_name": "Ngan Hang Thuong Mai Tnhh Mtv Ky Nguyen Thinh Vuong Gpbank",
+            "external_id": "13970",
+            "title": "Business Analyst (Payment, Card)",
+            "url": "https://techjobs.vn/companies/ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank/jobs/13970",
+            "apply_url": "https://tuyendung.gpbank.com.vn/job/business-analyst-payment-card-13970",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-11-21",
+            "quote": "Certifications such as PSPO I/II, CBAP, SAFe POPM, or PMI-ACP are advantageous."
+          },
+          {
+            "job_id": 3830348,
+            "company_slug": "gem-corp",
+            "company_name": "GEM Corporation",
+            "external_id": "senior-product-owner",
+            "title": "Senior Product Owner – HR & Payroll",
+            "url": "https://techjobs.vn/companies/gem-corp/jobs/senior-product-owner",
+            "apply_url": "https://gem-corp.tech/careers/senior-product-owner",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-09-29",
+            "quote": "Product management certifications such as CSPO, PSPO, SAFe POPM, or PMP;"
+          }
+        ]
+      }
+    ],
+    "language": []
+  },
   "topics": {
     "product-management": {
       "skills": [

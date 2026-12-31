@@ -33,6 +33,261 @@
     "AI Engineer": 29,
     "NLP Engineer": 4
   },
+  "certifications": {
+    "jobs": 659,
+    "jobs_any": 28,
+    "rare": true,
+    "professional": [
+      {
+        "id": "aws",
+        "jobs": 15,
+        "jobs_plus": 12,
+        "companies": 13,
+        "citations": [
+          {
+            "job_id": 4054860,
+            "company_slug": "tpbank",
+            "company_name": "TPBank - Ngân hàng TMCP Tiên Phong",
+            "external_id": "01000000-5da8-128b-fc6f-08df492f21d5",
+            "title": "Chuyên viên Cao cấp/Chuyên viên chính AIOps Engineer - Khối Công nghệ thông tin",
+            "url": "https://techjobs.vn/companies/tpbank/jobs/01000000-5da8-128b-fc6f-08df492f21d5",
+            "apply_url": "https://tuyendung.tpb.vn/vi/jobs/Ra6KNq",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-11-23",
+            "quote": "Có chứng chỉ CKA/CKAD, AWS, Red Hat."
+          },
+          {
+            "job_id": 4001513,
+            "company_slug": "vmo",
+            "company_name": "VMO Group",
+            "external_id": "6ae84e79be25d5b51550f383",
+            "title": "AI Engineer (Data Scientist)_Onsite_Banking Domain",
+            "url": "https://techjobs.vn/companies/vmo/jobs/6ae84e79be25d5b51550f383",
+            "apply_url": "https://vmogroup.com/recruitment/ai-engineer-data-scientist-_onsite_banking-domain",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-11-02",
+            "quote": "AWS certifications are an advantage."
+          },
+          {
+            "job_id": 3965024,
+            "company_slug": "techcombank",
+            "company_name": "Techcombank",
+            "external_id": "60790144",
+            "title": "AI ML Ops (TP. Ha Noi, VN)",
+            "url": "https://techjobs.vn/companies/techcombank/jobs/60790144",
+            "apply_url": "https://www.techcombankjobs.com/job/TP_-Ha-Noi-AI-ML-Ops/60790144/",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-10-19",
+            "quote": "AWS certifications such as:"
+          }
+        ]
+      },
+      {
+        "id": "azure",
+        "jobs": 10,
+        "jobs_plus": 8,
+        "companies": 8,
+        "citations": [
+          {
+            "job_id": 4118679,
+            "company_slug": "vnpt",
+            "company_name": "VNPT",
+            "external_id": "6496",
+            "title": "Kỹ sư Thiết kế GenAI Workflow",
+            "url": "https://techjobs.vn/companies/vnpt/jobs/6496",
+            "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/ky-su-thiet-ke-genai-workflow-jid6496.html",
+            "kind": "nice",
+            "seniority": "junior",
+            "seen_at": "2026-12-18",
+            "quote": "Có chứng chỉ cloud/ML tương đương Google ML Engineer, Azure DP-100"
+          },
+          {
+            "job_id": 2479527,
+            "company_slug": "opswat",
+            "company_name": "OPSWAT",
+            "external_id": "4576567005",
+            "title": "Senior AI Engineer",
+            "url": "https://techjobs.vn/companies/opswat/jobs/4576567005",
+            "apply_url": "https://www.opswat.com/jobs/4576567005?gh_jid=4576567005",
+            "kind": "must",
+            "seniority": "senior",
+            "seen_at": "2026-09-09",
+            "quote": "Certifications in AWS or Azure architecture."
+          },
+          {
+            "job_id": 4046225,
+            "company_slug": "vietinbank",
+            "company_name": "Vietinbank",
+            "external_id": "TSC202610661T00764",
+            "title": "CV/CVC/CVCC Machine Learning Engineer",
+            "url": "https://techjobs.vn/companies/vietinbank/jobs/TSC202610661T00764",
+            "apply_url": "https://tuyendung.vietinbank.vn/thong-tin-tuyen-dung/TSC202610661T00764",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-06-10",
+            "quote": "Ưu tiên ứng viên có Thạc sĩ hoặc chứng chỉ quốc tế về AI/ML/Cloud (AWS ML, GCP ML, Azure ML…)."
+          }
+        ]
+      },
+      {
+        "id": "google-cloud",
+        "jobs": 6,
+        "jobs_plus": 6,
+        "companies": 4,
+        "citations": [
+          {
+            "job_id": 4046225,
+            "company_slug": "vietinbank",
+            "company_name": "Vietinbank",
+            "external_id": "TSC202610661T00764",
+            "title": "CV/CVC/CVCC Machine Learning Engineer",
+            "url": "https://techjobs.vn/companies/vietinbank/jobs/TSC202610661T00764",
+            "apply_url": "https://tuyendung.vietinbank.vn/thong-tin-tuyen-dung/TSC202610661T00764",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-06-10",
+            "quote": "Ưu tiên ứng viên có Thạc sĩ hoặc chứng chỉ quốc tế về AI/ML/Cloud (AWS ML, GCP ML, Azure ML…)."
+          }
+        ]
+      },
+      {
+        "id": "cka",
+        "jobs": 5,
+        "jobs_plus": 5,
+        "companies": 3,
+        "citations": [
+          {
+            "job_id": 4054860,
+            "company_slug": "tpbank",
+            "company_name": "TPBank - Ngân hàng TMCP Tiên Phong",
+            "external_id": "01000000-5da8-128b-fc6f-08df492f21d5",
+            "title": "Chuyên viên Cao cấp/Chuyên viên chính AIOps Engineer - Khối Công nghệ thông tin",
+            "url": "https://techjobs.vn/companies/tpbank/jobs/01000000-5da8-128b-fc6f-08df492f21d5",
+            "apply_url": "https://tuyendung.tpb.vn/vi/jobs/Ra6KNq",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-11-23",
+            "quote": "Có chứng chỉ CKA/CKAD, AWS, Red Hat."
+          },
+          {
+            "job_id": 1092055,
+            "company_slug": "vinfast",
+            "company_name": "VinFast",
+            "external_id": "789504000033985121",
+            "title": "Senior DevOps/ MLOps Engineer",
+            "url": "https://techjobs.vn/companies/vinfast/jobs/789504000033985121",
+            "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000033985121",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-07-14",
+            "quote": "AWS Certified DevOps Engineer or Kubernetes certifications (CKA/CKAD) are highly advantageous.",
+            "closed": true
+          }
+        ]
+      },
+      {
+        "id": "databricks",
+        "jobs": 5,
+        "jobs_plus": 5,
+        "companies": 4,
+        "citations": [
+          {
+            "job_id": 4125965,
+            "company_slug": "gem-corp",
+            "company_name": "GEM Corporation",
+            "external_id": "senior-ai-engineer-2",
+            "title": "Senior AI Engineer",
+            "url": "https://techjobs.vn/companies/gem-corp/jobs/senior-ai-engineer-2",
+            "apply_url": "https://gem-corp.tech/careers/senior-ai-engineer-2",
+            "kind": "nice",
+            "seniority": "senior",
+            "seen_at": "2026-12-21",
+            "quote": "Cloud or Databricks AI certifications."
+          },
+          {
+            "job_id": 3489818,
+            "company_slug": "ocb",
+            "company_name": "OCB - Ngân hàng TMCP Phương Đông",
+            "external_id": "01000000-a49b-ba47-3082-08df1a0cc874",
+            "title": "Trung tâm Quản trị & Phân tích dữ liệu, Hội sở - Trưởng nhóm Vận hành dữ liệu",
+            "url": "https://techjobs.vn/companies/ocb/jobs/01000000-a49b-ba47-3082-08df1a0cc874",
+            "apply_url": "https://tuyendung.ocb.com.vn/vi/jobs/qzVgkq",
+            "kind": "nice",
+            "seniority": "lead_plus",
+            "seen_at": "2026-09-24",
+            "quote": "Có chứng chỉ liên quan đến Databricks, Cloud, FinOps hoặc ITIL là một lợi thế.",
+            "closed": true
+          },
+          {
+            "job_id": 1267652,
+            "company_slug": "manulife-vietnam",
+            "company_name": "Manulife Vietnam",
+            "external_id": "JR26080600",
+            "title": "AI Engineer",
+            "url": "https://techjobs.vn/companies/manulife-vietnam/jobs/JR26080600",
+            "apply_url": "https://careers.manulife.com/vn/vi/job/JR26080600",
+            "kind": "nice",
+            "seniority": "mid",
+            "seen_at": "2026-08-18",
+            "quote": "Databricks Certified Generative Engineering Associate",
+            "closed": true
+          }
+        ]
+      }
+    ],
+    "language": [
+      {
+        "id": "toeic",
+        "jobs": 7,
+        "jobs_plus": 2,
+        "companies": 6,
+        "citations": [
+          {
+            "job_id": 4091697,
+            "company_slug": "elcom",
+            "company_name": "ELCOM Corporation",
+            "external_id": "tts-ky-su-tri-tue-nhan-tao-e-gen-talent-program-49963",
+            "title": "AI Engineer Intern (E-GEN Talent program)",
+            "url": "https://techjobs.vn/companies/elcom/jobs/tts-ky-su-tri-tue-nhan-tao-e-gen-talent-program-49963",
+            "apply_url": "https://www.elcom.com.vn/tuyen-dung/tts-ky-su-tri-tue-nhan-tao-e-gen-talent-program-49963",
+            "kind": "must",
+            "seniority": "intern_fresher",
+            "seen_at": "2026-12-08",
+            "quote": "Tiếng Anh khá, tương đương TOEIC từ 600 trở lên"
+          },
+          {
+            "job_id": 4039823,
+            "company_slug": "viettel-ai",
+            "company_name": "Viettel AI",
+            "external_id": "34",
+            "title": "Machine Learning Engineer (Model Optimization)",
+            "url": "https://techjobs.vn/companies/viettel-ai/jobs/34",
+            "apply_url": "https://viettelai.vn/tim-job/34",
+            "kind": "must",
+            "seniority": "mid",
+            "seen_at": "2026-11-17",
+            "quote": "- Tiếng Anh tốt (TOEIC 550+ hoặc tương đương)."
+          },
+          {
+            "job_id": 3943631,
+            "company_slug": "viettel-cyber-security",
+            "company_name": "Viettel Cyber Security",
+            "external_id": "3772",
+            "title": "AI RESEARCH",
+            "url": "https://techjobs.vn/companies/viettel-cyber-security/jobs/3772",
+            "apply_url": "https://tuyendung.viettelsecurity.com/job/ai-research-2/",
+            "kind": "must",
+            "seniority": "senior",
+            "seen_at": "2026-10-10",
+            "quote": "English proficiency equivalent to TOEIC 650 or higher"
+          }
+        ]
+      }
+    ]
+  },
   "topics": {
     "python": {
       "skills": [
